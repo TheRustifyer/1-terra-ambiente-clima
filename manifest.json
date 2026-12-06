@@ -2,7 +2,7 @@
   "schema": 1,
   "recipe": "40e2166d1009f1064eff23b4b4e768b84b32a094f51d59d20ea9b4e533bb125e",
   "engine": "Argos Translate",
-  "sourceCommit": "f09e1c04bcf7163fe6209d5c9978b41aa4415c4f",
+  "sourceCommit": "c1aec0ca62d18c27370a71080cad539b30b85a1e",
   "documents": [
     {
       "path": "01 Sistema climático y registro del clima/01 Ejercicios resueltos — Sistema climático y registro del clima.md",
@@ -14,7 +14,15 @@
     },
     {
       "path": "01 Sistema climático y registro del clima/01 Sistema climático y registro del clima.md",
-      "sourceHash": "4cb5b3f4f9b1a0183f40fc0a38c3900c5da0ed89f4cf63d6dddd7d03d4432964"
+      "sourceHash": "3d26691a9a8a39b748905c13eb91271e5a6184cbea84b06df62cc25f8d7ea253"
+    },
+    {
+      "path": "01 Sistema climático y registro del clima/Componentes del Sistema Climático.md",
+      "sourceHash": "b7f14107dd8ae168ab9cb5e2fa08575242f29e68325c40f92308c5edd3a7cd17"
+    },
+    {
+      "path": "01 Sistema climático y registro del clima/wiki/Albedo.md",
+      "sourceHash": "73884f46ee4eceafb53b070aa5a66986ad80303b8d368d1624dd9cd9d9a5cc87"
     },
     {
       "path": "02 Balance radiativo y atmósfera — preparación.md",
@@ -22,7 +30,7 @@
     },
     {
       "path": "02 Balance radiativo y atmósfera.md",
-      "sourceHash": "af7e8d54a1434793fc941af1445a5d3a51ee96c2f05dee5cad2a2739ad6aa584"
+      "sourceHash": "003b27837bb76cef33598b88e2603299fe1908d65a7d5a34a47866be146718aa"
     },
     {
       "path": "02 Ejercicios resueltos — Balance radiativo y atmósfera.md",
@@ -30,11 +38,15 @@
     },
     {
       "path": "03 Circulación atmosférica y oceánica.md",
-      "sourceHash": "a762813c0d3cf02ebb970a2fa23716bbdfde38f7eff952700371032c934d36fb"
+      "sourceHash": "424c75670f18f1dcdcaed43c821b74a8d0a3b0fd114598d2ea82afaeedf87145"
     },
     {
       "path": "04 Dinámica de la geosfera.md",
-      "sourceHash": "601dbe9bb0751c94a6d378599e5830e417dae39ef56c1ac3034bf5d2da12d4c0"
+      "sourceHash": "e9d74f9ab4f4901e9d23634e95fa523664a833824501bab58b7473bb55b121a7"
+    },
+    {
+      "path": "04 Ejercicios resueltos — Dinámica de la geosfera.md",
+      "sourceHash": "2fa82f70860f7a2a594c609bafa71273f73dc77ba06036e53ab4a235d9791a5f"
     },
     {
       "path": "Preparación del examen — Terra, Ambiente e Clima.md",
@@ -43,18 +55,78 @@
     {
       "path": "index.md",
       "sourceHash": "b02820384ff9a976712c971571606eaf7b201be8df5184d5e5ff2e3e98b172c4"
+    },
+    {
+      "path": "Untitled.md",
+      "sourceHash": "b7f14107dd8ae168ab9cb5e2fa08575242f29e68325c40f92308c5edd3a7cd17"
+    },
+    {
+      "path": "wiki/Aerosoles volcánicos estratosféricos.md",
+      "sourceHash": "fed3628a41e3c238cefb572cadab36b57f99cab5a0805c9e7480d7e1168752cf"
+    },
+    {
+      "path": "wiki/Ajuste isostático.md",
+      "sourceHash": "7ed9ea23d3720d9b40474f578bf4cd97004b755b25531abda15891d39b04f753"
+    },
+    {
+      "path": "wiki/Astenosfera.md",
+      "sourceHash": "81b9a5208c2da8e7e8f1d72138b65bb71e7d6edd4edb4a15a76433b577869350"
+    },
+    {
+      "path": "wiki/Deriva continental.md",
+      "sourceHash": "d263fd1ce610b4d78285ec697762593e09790da824a02d289510365930f89e3e"
+    },
+    {
+      "path": "wiki/Expansión del fondo oceánico.md",
+      "sourceHash": "2fd4de67fa27019aef3801a0408918206ed55db7d8c8117863548458673c79cc"
+    },
+    {
+      "path": "wiki/Isostasia.md",
+      "sourceHash": "3bf08bedef839c6e6b62b941545370318cc93fb9baab6bbc4d88077c469620be"
+    },
+    {
+      "path": "wiki/Litosfera.md",
+      "sourceHash": "823bb2c41ce8518a76f1253e07f4e652376e9bd102963857c5bfae35e6150af0"
+    },
+    {
+      "path": "wiki/Meteorización química de silicatos.md",
+      "sourceHash": "2f0cbdfb7da5ed5db8c1d05f75ec91c83f4e7fdf0117d944de6bcb37e40fa284"
+    },
+    {
+      "path": "wiki/Meteorización.md",
+      "sourceHash": "ba1ef154a344f2fee5322814c6fca3e3f0d98207c5db7071b543d468a381fd6f"
+    },
+    {
+      "path": "wiki/Modelo de Airy.md",
+      "sourceHash": "ce4f9f3d2b9048eccc1b73ed84100cc588418183b5415534024d0af6cca37fba"
+    },
+    {
+      "path": "wiki/Modelo de Pratt.md",
+      "sourceHash": "f1eed5d83810057813971de0aad2547088d11a534ead701a41ebe998c15ae91f"
+    },
+    {
+      "path": "wiki/Subducción.md",
+      "sourceHash": "46b70432d83c29d88241a4cef8a4e3dc0f1debef7467354b09cbe37193dfd6cf"
+    },
+    {
+      "path": "wiki/Tectónica de placas.md",
+      "sourceHash": "5adab323a2db11456f05129271db6a1f42ac702ddf9a1f198d1a52ad1e0f1a47"
+    },
+    {
+      "path": "wiki/Vulcanismo.md",
+      "sourceHash": "6d0a9f0ec078f2d0f5394d76c95a67c61d1b84349342c7f1aecd5e9832cc9a44"
     }
   ],
   "stats": {
     "en": {
-      "translated": 0,
-      "reused": 2890,
-      "total": 2890
+      "translated": 2886,
+      "reused": 2197,
+      "total": 5083
     },
     "pt": {
-      "translated": 0,
-      "reused": 2890,
-      "total": 2890
+      "translated": 2886,
+      "reused": 2197,
+      "total": 5083
     }
   }
 }

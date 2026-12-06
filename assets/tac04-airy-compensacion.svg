@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480">
+<title>Igualdad de presiones entre dos columnas del modelo de Airy</title>
+<rect width="720" height="480" rx="14" fill="#ffffff"/>
+<text x="86" y="20" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="23" fill="#172435">Columna 1 · Montaña</text>
+<text x="410" y="20" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="23" fill="#172435">Columna 2 · Referencia</text>
+<rect x="80" y="105" width="227" height="213" fill="#ffe4c6" stroke="#9d562c" stroke-width="2"/>
+<rect x="80" y="318" width="227" height="40" fill="#dcefe9" stroke="#37625d" stroke-width="2"/>
+<rect x="406" y="150" width="227" height="112" fill="#ffe4c6" stroke="#9d562c" stroke-width="2"/>
+<rect x="406" y="262" width="227" height="56" fill="#dcefe9" stroke="#37625d" stroke-width="2"/>
+<rect x="406" y="318" width="227" height="40" fill="#dcefe9" stroke="#37625d" stroke-width="2"/>
+<line x1="48" y1="150" x2="674" y2="150" stroke="#607187" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="48" y1="318" x2="674" y2="318" stroke="#293955" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="68" y1="105" x2="68" y2="150" stroke="#9d562c" stroke-width="2"/>
+<line x1="68" y1="150" x2="68" y2="262" stroke="#9d562c" stroke-width="2"/>
+<line x1="68" y1="262" x2="68" y2="318" stroke="#9d562c" stroke-width="2"/>
+<line x1="644" y1="262" x2="644" y2="318" stroke="#37625d" stroke-width="2"/>
+<text x="47" y="116" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#804220">h</text>
+<text x="47" y="193" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#804220">H</text>
+<text x="47" y="281" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#804220">b</text>
+<text x="652" y="281" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#245550">b</text>
+<text x="112" y="175" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#58341d">Corteza · densidad ρc</text>
+<text x="433" y="175" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#58341d">Corteza · densidad ρc</text>
+<text x="112" y="280" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#58341d">Raíz cortical</text>
+<text x="433" y="280" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#245550">Manto · densidad ρm</text>
+<ellipse cx="196.0" cy="318.0" rx="9.0" ry="9.0" fill="#293955"/>
+<ellipse cx="519.0" cy="318.0" rx="9.0" ry="9.0" fill="#293955"/>
+<text x="188" y="331" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="16" fill="#293955">1</text>
+<text x="512" y="331" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="16" fill="#293955">2</text>
+<text x="168" y="381" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="21" fill="#293955">Mismo nivel de compensación · P₁ = P₂</text>
+<text x="203" y="419" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="20" fill="#293955">(h + H + b)ρc g = Hρc g + bρm g</text>
+</svg>

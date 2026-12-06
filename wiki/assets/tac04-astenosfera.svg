@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288">
+<title>La placa ocupa la capa rígida; la astenosfera que yace debajo puede deformarse lentamente.</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#405f76"/></marker></defs>
+<rect width="720" height="288" rx="14" fill="#fff"/>
+<rect x="86" y="45" width="366" height="45" fill="#e8c99d" stroke="#506984" stroke-width="2"/>
+<text x="128" y="59" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Corteza</text>
+<rect x="86" y="90" width="366" height="58" fill="#efdcb8" stroke="#506984" stroke-width="2"/>
+<text x="128" y="110" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Manto superior rígido</text>
+<rect x="86" y="148" width="366" height="80" fill="#daeee8" stroke="#506984" stroke-width="2"/>
+<text x="128" y="173" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Astenosfera deformable</text>
+<polyline points="465,45 479,45 479,148 465,148" fill="none" stroke="#405f76" stroke-width="2"/>
+<text x="491" y="87" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="18" fill="#193247">Litosfera</text>
+<polyline points="65,148 476,148" fill="none" stroke="#405f76" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="113,211 404,211" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="496" y="174" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="16" fill="#193247">Flujo lento</text>
+</svg>

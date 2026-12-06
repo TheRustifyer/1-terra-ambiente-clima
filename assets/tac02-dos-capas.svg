@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="463" viewBox="0 0 800 463" role="img" aria-labelledby="title">
+<title id="title">Equilibrio radiativo con dos capas opacas</title>
+<rect width="800" height="463" fill="white" rx="16"/>
+<text x="32" y="51" fill="#172d3d" font-family="Arial,sans-serif" font-size="24">Equilibrio radiativo con dos capas opacas</text>
+<text x="32" y="80" fill="#172d3d" font-family="Arial,sans-serif" font-size="15">Q = flujo solar absorbido por unidad de área</text>
+<path d="M 184 179 H 758" stroke="#63839a" stroke-width="2"/>
+<text x="32" y="186" fill="#172d3d" font-family="Arial,sans-serif" font-size="17">Capa superior A</text>
+<path d="M 184 272 H 758" stroke="#63839a" stroke-width="2"/>
+<text x="32" y="279" fill="#172d3d" font-family="Arial,sans-serif" font-size="17">Capa inferior B</text>
+<path d="M 184 365 H 758" stroke="#63839a" stroke-width="2"/>
+<text x="32" y="372" fill="#172d3d" font-family="Arial,sans-serif" font-size="17">Superficie</text>
+<path d="M 235 108 V 349" fill="none" stroke="#9c5700" stroke-width="3"/>
+<path d="M 229 349 L 235 359 L 241 349 Z" fill="#9c5700"/>
+<text x="247" y="236.5" fill="#9c5700" font-family="Arial,sans-serif" font-size="15">Q</text>
+<path d="M 496 174 V 116" fill="none" stroke="#a8382b" stroke-width="3"/>
+<path d="M 490 116 L 496 106 L 502 116 Z" fill="#a8382b"/>
+<text x="508" y="143.0" fill="#a8382b" font-family="Arial,sans-serif" font-size="15">Q</text>
+<path d="M 402 184 V 256" fill="none" stroke="#a8382b" stroke-width="3"/>
+<path d="M 396 256 L 402 266 L 408 256 Z" fill="#a8382b"/>
+<text x="414" y="228.0" fill="#a8382b" font-family="Arial,sans-serif" font-size="15">Q</text>
+<path d="M 550 267 V 195" fill="none" stroke="#a8382b" stroke-width="3"/>
+<path d="M 544 195 L 550 185 L 556 195 Z" fill="#a8382b"/>
+<text x="562" y="229.0" fill="#a8382b" font-family="Arial,sans-serif" font-size="15">2Q</text>
+<path d="M 402 277 V 349" fill="none" stroke="#a8382b" stroke-width="3"/>
+<path d="M 396 349 L 402 359 L 408 349 Z" fill="#a8382b"/>
+<text x="414" y="321.0" fill="#a8382b" font-family="Arial,sans-serif" font-size="15">2Q</text>
+<path d="M 550 359 V 287" fill="none" stroke="#a8382b" stroke-width="3"/>
+<path d="M 544 287 L 550 277 L 556 287 Z" fill="#a8382b"/>
+<text x="562" y="321.0" fill="#a8382b" font-family="Arial,sans-serif" font-size="15">3Q</text>
+<text x="185" y="419" fill="#9c5700" font-family="Arial,sans-serif" font-size="15">Onda corta absorbida</text>
+<text x="445" y="419" fill="#a8382b" font-family="Arial,sans-serif" font-size="15">Infrarrojo emitido</text>
+</svg>

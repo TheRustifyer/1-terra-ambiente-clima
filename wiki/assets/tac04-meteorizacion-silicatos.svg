@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288">
+<title>El carbono pasa del aire al agua del suelo, viaja en disolución y una parte puede terminar en carbonato sedimentario.</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#405f76"/></marker></defs>
+<rect width="720" height="288" rx="14" fill="#fff"/>
+<rect x="31" y="82" width="146.5" height="78" fill="#def0f2" stroke="#506984" stroke-width="2"/>
+<text x="42" y="96" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">CO₂ atmosférico</text>
+<polyline points="178.5,114 199.5,114" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="201.5" y="82" width="146.5" height="78" fill="#e9f1fb" stroke="#506984" stroke-width="2"/>
+<text x="212.5" y="96" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">Agua del suelo y</text>
+<text x="212.5" y="115" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">silicatos</text>
+<polyline points="349.0,114 370.0,114" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="372.0" y="82" width="146.5" height="78" fill="#f7ebdc" stroke="#506984" stroke-width="2"/>
+<text x="383.0" y="96" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">Iones en los ríos</text>
+<polyline points="519.5,114 540.5,114" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="542.5" y="82" width="146.5" height="78" fill="#e4eee3" stroke="#506984" stroke-width="2"/>
+<text x="553.5" y="96" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">Carbonato</text>
+<text x="553.5" y="115" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">depositado</text>
+</svg>

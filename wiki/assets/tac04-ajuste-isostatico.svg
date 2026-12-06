@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288">
+<title>Con hielo la columna está deprimida; al perder la carga, el terreno asciende hacia otro estado de equilibrio.</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#405f76"/></marker></defs>
+<rect width="720" height="288" rx="14" fill="#fff"/>
+<rect x="115" y="120" width="181" height="96" fill="#e3ceac" stroke="#506984" stroke-width="2"/>
+<rect x="115" y="65" width="181" height="55" fill="#e0f0fb" stroke="#506984" stroke-width="2"/>
+<rect x="424" y="99" width="181" height="117" fill="#e3ceac" stroke="#506984" stroke-width="2"/>
+<text x="155" y="83" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Hielo acumulado</text>
+<text x="149" y="174" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Terreno deprimido</text>
+<text x="465" y="144" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Tras el deshielo</text>
+<polyline points="70,120 642,120" fill="none" stroke="#405f76" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="387,143 387,90" fill="none" stroke="#265b76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="330" y="151" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="13" fill="#193247">Elevación</text>
+</svg>

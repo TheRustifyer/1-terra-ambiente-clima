@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288">
+<title>Las bandas conservan la polaridad que tenía el campo al formarse. A ambos lados de la dorsal, las edades aumentan al alejarnos del eje.</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#405f76"/></marker></defs>
+<rect width="720" height="288" rx="14" fill="#fff"/>
+<rect x="86" y="109" width="66" height="59" fill="#f0d7b4" stroke="#506984" stroke-width="2"/>
+<text x="95" y="131" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="12" fill="#193247">inversa</text>
+<rect x="548" y="109" width="66" height="59" fill="#f0d7b4" stroke="#506984" stroke-width="2"/>
+<text x="557" y="131" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="12" fill="#193247">inversa</text>
+<rect x="152" y="109" width="66" height="59" fill="#c9dfeb" stroke="#506984" stroke-width="2"/>
+<text x="161" y="131" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="12" fill="#193247">normal</text>
+<rect x="482" y="109" width="66" height="59" fill="#c9dfeb" stroke="#506984" stroke-width="2"/>
+<text x="491" y="131" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="12" fill="#193247">normal</text>
+<rect x="218" y="109" width="66" height="59" fill="#f0d7b4" stroke="#506984" stroke-width="2"/>
+<text x="227" y="131" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="12" fill="#193247">inversa</text>
+<rect x="416" y="109" width="66" height="59" fill="#f0d7b4" stroke="#506984" stroke-width="2"/>
+<text x="425" y="131" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="12" fill="#193247">inversa</text>
+<rect x="284" y="109" width="66" height="59" fill="#c9dfeb" stroke="#506984" stroke-width="2"/>
+<text x="293" y="131" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="12" fill="#193247">normal</text>
+<rect x="350" y="109" width="66" height="59" fill="#c9dfeb" stroke="#506984" stroke-width="2"/>
+<text x="359" y="131" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="12" fill="#193247">normal</text>
+<polyline points="350,91 350,178" fill="none" stroke="#00496d" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="334" y="56" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#193247">Eje</text>
+<polyline points="318,93 97,93" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="382,93 603,93" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="90" y="187" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">Fondo más antiguo</text>
+<text x="293" y="187" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">Más joven</text>
+<text x="541" y="187" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">Más antiguo</text>
+</svg>

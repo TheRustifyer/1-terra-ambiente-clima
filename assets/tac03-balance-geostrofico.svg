@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<title>Fuerzas del viento geostrófico en el hemisferio norte</title>
+<rect width="720" height="300" rx="14" fill="#ffffff"/>
+<defs>
+<marker id="ar0" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#123f6e"/></marker>
+<marker id="ar1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#286b4f"/></marker>
+<marker id="ar2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#a14634"/></marker>
+</defs>
+<text x="40" y="25" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="22" fill="#162a3b">Equilibrio geostrófico · Hemisferio norte</text>
+<text x="70" y="83" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#31526c">Presión baja</text>
+<text x="70" y="225" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="17" fill="#7c3b38">Presión alta</text>
+<line x1="58" y1="110" x2="666" y2="110" stroke="#8699a8" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="58" y1="208" x2="666" y2="208" stroke="#8699a8" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="355" y1="159" x2="355" y2="66" stroke="#123f6e" stroke-width="2" marker-end="url(#ar0)"/>
+<line x1="355" y1="159" x2="355" y2="249" stroke="#a14634" stroke-width="2" marker-end="url(#ar2)"/>
+<line x1="355" y1="159" x2="527" y2="159" stroke="#286b4f" stroke-width="2" marker-end="url(#ar1)"/>
+<text x="371" y="64" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#123f6e">Fuerza del gradiente de presión</text>
+<text x="371" y="227" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#a14634">Fuerza de Coriolis</text>
+<text x="513" y="132" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#286b4f">Viento hacia el este</text>
+<text x="68" y="269" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="13" fill="#52697c">Norte arriba · Isobaras rectas</text>
+</svg>

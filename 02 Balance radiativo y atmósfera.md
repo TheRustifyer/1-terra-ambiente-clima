@@ -13,8 +13,8 @@ nivel: universitario-introductorio
 estado: borrador
 capa: curricular
 requiere:
-  - "[[01 Sistema climático y registro del clima|Sistema climático y registro del clima]]"
-fsrs_goal: Derivar la temperatura efectiva desde la geometría y el balance planetario; reconstruir los balances de una capa opaca y una capa parcialmente opaca; interpretar absorción espectral y distinguir los efectos radiativos de nubes y aerosoles con sus límites.
+  - "[[Física/Grado/1º/Terra, Ambiente e Clima/01 Sistema climático y registro del clima/01 Sistema climático y registro del clima|Sistema climático y registro del clima]]"
+fsrs_goal: Derivar la temperatura efectiva desde la geometría y el balance planetario, reconstruir los flujos de una o dos capas atmosféricas e interpretar cómo gases, nubes y aerosoles modifican el presupuesto de energía.
 tags:
   - fisica
   - clima
@@ -24,35 +24,83 @@ tags:
   - curricular
 ---
 
-
 # Balance radiativo y atmósfera
 
-La energía que mantiene activo el sistema climático llega sobre todo desde el Sol. La Tierra absorbe una parte, refleja otra y, a su vez, emite radiación térmica al espacio. La atmósfera modifica ese intercambio: deja pasar buena parte de la luz solar, absorbe ciertas longitudes de onda infrarrojas y emite radiación en todas direcciones.
+Si medimos la radiación que la Tierra emite al espacio y buscamos la temperatura a la que un cuerpo negro emitiría la misma potencia por metro cuadrado, salen unos $255\ \mathrm K$, es decir, unos $-18\ ^\circ\mathrm C$. La media junto a la superficie se acerca a $288\ \mathrm K$. Son dos medidas relacionadas con el mismo planeta, tomadas en dos sitios distintos del balance. Para entender los 33 grados que las separan hay que averiguar qué parte de la radiación que sale del suelo llega al espacio y qué parte queda absorbida por el aire que atraviesa.[^planetas][^espectro-atm]
 
-El balance radiativo conecta tres preguntas: qué radiación llega, qué parte absorben o reflejan la superficie y la atmósfera, y qué energía termina escapando al espacio. Esa contabilidad explica la temperatura efectiva del planeta y prepara los modelos sencillos del efecto invernadero. La atmósfera real añade nubes, transporte de calor y variaciones verticales que los modelos más simples dejan fuera. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 3–10, 14–17); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 2–12, 17–18, 30–39).
-
-Las aplicaciones numéricas y conceptuales de la serie se desarrollan en [[Física/Grado/1º/Terra, Ambiente e Clima/02 Ejercicios resueltos — Balance radiativo y atmósfera|Ejercicios resueltos — Balance radiativo y atmósfera]].
+La [[Física/Grado/1º/Terra, Ambiente e Clima/02 Ejercicios resueltos — Balance radiativo y atmósfera|nota de ejercicios de la Série 2]] desarrolla los cálculos del capítulo.
 
 ## La atmósfera: capas y composición
 
 ### Perfil vertical de temperatura
 
-La temperatura no disminuye de forma continua con la altura. En las capas bajas desciende, en la estratosfera vuelve a aumentar, en la mesosfera cae otra vez y en la termosfera crece con rapidez. Esa alternancia da nombre a las principales capas térmicas.
+La curva amarilla de la figura 2.1 sigue la temperatura desde el suelo. Al principio se mueve hacia la izquierda, hacia valores más bajos. En torno a la tropopausa se aplana y, unos kilómetros más arriba, gira hacia la derecha. Si siguiéramos subiendo, encontraríamos otros dos cambios. Los nombres de las capas corresponden a esos tramos y las *pausas* señalan dónde cambia la tendencia.[^perfil]
 
-> [!definicion] Capas térmicas de la atmósfera
-> La **troposfera** es la capa inferior, donde ocurre la mayor parte del tiempo meteorológico y se concentra cerca del 80 % de la masa atmosférica. La **tropopausa** la separa de la **estratosfera**, en la que el ozono absorbe radiación ultravioleta y la temperatura aumenta con la altura. La **estratopausa** marca el paso a la **mesosfera**, donde la temperatura vuelve a bajar hasta la **mesopausa**. Por encima se encuentra la **termosfera**, en la que la absorción de radiación solar por gases muy diluidos eleva la temperatura. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 1–2).
+![Perfil vertical de temperatura con la curva amarilla y las distintas capas atmosféricas](assets/tac02-fig-2-01-perfil.png)
 
-En el perfil ilustrado por el profesor, la troposfera llega aproximadamente a 10–20 km; la estratosfera se extiende hasta cerca de 50 km; la mesosfera, hasta unos 80–85 km, y la termosfera comienza por encima de unos 90 km. Son alturas orientativas. Cambian con la latitud y la estación, y la gráfica combina escalas no uniformes: una distancia dibujada no representa necesariamente el mismo intervalo de temperatura o altitud en toda la figura. El pie de figura llama tropical a un perfil que el texto describe para latitudes medias; por eso conviene leer sus valores como esquema y no como una curva de referencia única. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 1–2, fig. 2.1).
+*Figura 2.1. Temperatura en °C y altitud en km. Las dos escalas cambian de paso dentro de la figura. El pie de Trigo describe un perfil tropical y el texto introductorio habla de latitudes medias. Las altitudes se leen como orientativas.*[^perfil]
 
-En el perfil docente, la temperatura ronda 290 K cerca del suelo, alcanza unos 280 K en la estratopausa, cae hasta cerca de $-90\ ^\circ\mathrm C$ hacia los 80 km y puede superar 1000 K por encima de 200 km en la termosfera. El PDF atribuye cerca del 19,9 % de la masa atmosférica a la estratosfera, tras el aproximadamente 80 % de la troposfera. Son cifras del perfil esquemático, no valores universales para todas las latitudes y estaciones. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 1–2, fig. 2.1).
+Cerca del suelo, la temperatura del esquema ronda los $290\ \mathrm K$. La superficie absorbe energía solar y calienta el aire que tiene encima. En la **troposfera**, que reúne alrededor del 80 % de la masa atmosférica, la temperatura suele disminuir con la altura. El gradiente medio que usa Trigo es $-6{,}5\ \mathrm{K\,km^{-1}}$. La **tropopausa** aparece aproximadamente entre 10 y 20 km en el esquema y está más alta en los trópicos que en los polos.[^perfil]
 
-En la troposfera, el texto da un gradiente medio cercano a $6{,}5\ ^\circ\mathrm C\,\mathrm{km}^{-1}$. En la estratosfera, el calentamiento con la altura se relaciona con la absorción ultravioleta del ozono, concentrado sobre todo entre unos 20 y 30 km. En la termosfera, la absorción de radiación por oxígeno molecular calienta una cantidad de aire muy pequeña; por eso la temperatura puede alcanzar valores muy altos sin implicar una gran cantidad de energía térmica por unidad de volumen. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 1–2).
+En la **estratosfera** encontramos la primera inversión. El ozono absorbe radiación ultravioleta y calienta el aire en altura. Su concentración es elevada en torno a 20–30 km, y la temperatura vuelve a acercarse a $280\ \mathrm K$ en la **estratopausa**, hacia los 50 km. Después viene la **mesosfera**, donde la temperatura vuelve a bajar hasta unos $-90\ ^\circ\mathrm C$ cerca de la **mesopausa**. En la **termosfera**, por encima de unos 85–90 km, la absorción de radiación solar energética vuelve a elevar la temperatura. A más de 200 km puede superar $1000\ \mathrm K$. Hay tan pocas moléculas por unidad de volumen que esa temperatura puede coexistir con una densidad de energía térmica baja.[^perfil]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - estructura
+---
+> [!note] Pregunta
+> ¿Cómo cambia el signo del gradiente de temperatura al subir por las cuatro capas térmicas?
+
+===
+
+> [!important] Respuesta
+> La temperatura decrece en la troposfera, crece en la estratosfera, decrece en la mesosfera y vuelve a crecer en la termosfera. Las pausas marcan las transiciones.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - estructura
+---
+> [!note] Pregunta
+> ¿Por qué sube la temperatura con la altitud en la estratosfera?
+
+===
+
+> [!important] Respuesta
+> El ozono absorbe radiación ultravioleta y aporta energía al aire de esa capa.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - estructura
+---
+> [!note] Pregunta
+> ¿Cómo puede estar la termosfera a más de 1000 K y tener poca energía térmica por unidad de volumen?
+
+===
+
+> [!important] Respuesta
+> La temperatura se relaciona con la energía media por partícula. En la termosfera hay muy pocas partículas por unidad de volumen.
+```
 
 ### Gases, vapor, nubes y partículas
 
-El aire seco cerca de la superficie está compuesto principalmente por nitrógeno, oxígeno y argón. La tabla de composición incluye proporciones de los gases mayoritarios y cifras para componentes traza, pero no establece una fecha de medición común. Por ejemplo, informa $0{,}041\ \%$ de $\mathrm{CO_2}$ en la tabla y alrededor de 400 ppm en el texto, ambos valores históricos del material y no una medida actual. Lo importante para el balance no es solo cuánto abunda un gas: también cuenta qué longitudes de onda puede absorber.
+Si mirásemos solo cuánto abunda cada gas, esperaríamos que el nitrógeno y el oxígeno decidieran casi todo lo que le ocurre a la radiación. Juntos forman cerca del 99 % del aire seco. Sin embargo, para seguir el infrarrojo terrestre hay que fijarse en gases mucho menos abundantes. El vapor de agua varía con la humedad y se concentra en la baja troposfera. El ozono abunda en la estratosfera y el $\mathrm{CO_2}$ está relativamente bien mezclado por debajo de la mesopausa. Las gotas, los cristales de hielo y el polvo introducen interacciones distintas de las de los gases.[^aire][^gases]
 
-| Constituyente del aire seco | Valor tabulado en el PDF (% en volumen) |
+| Constituyente | Valor impreso en la columna «%» |
 |---|---:|
 | Nitrógeno, $\mathrm{N_2}$ | 78,084 |
 | Oxígeno, $\mathrm{O_2}$ | 20,946 |
@@ -64,64 +112,256 @@ El aire seco cerca de la superficie está compuesto principalmente por nitrógen
 | Kriptón, $\mathrm{Kr}$ | $1{,}13\times10^{-6}$ |
 | Óxido nitroso, $\mathrm{N_2O}$ | $3\times10^{-7}$ |
 | Xenón, $\mathrm{Xe}$ | $8{,}7\times10^{-8}$ |
-| Monóxido de carbono, $\mathrm{CO}$ | $5$–$20\times10^{-8}$ |
+| Monóxido de carbono, $\mathrm{CO}$ | $(5$–$20)\times10^{-8}$ |
 | Sulfuro de carbonilo, $\mathrm{OCS}$ | $5\times10^{-10}$ |
 | Ozono troposférico, $\mathrm{O_3}$ | $5\times10^{-8}$ a $4\times10^{-7}$ |
 | Ozono estratosférico, $\mathrm{O_3}$ | $1\times10^{-7}$ a $6\times10^{-6}$ |
 
-Los porcentajes traza de la tabla se reproducen tal como aparecen, no como concentraciones vigentes. La tabla rotula $\mathrm{N_2O}$ como «óxido nítrico», mientras que el texto lo llama óxido nitroso; aquí se usa el nombre correspondiente a la fórmula y al texto. Además, el porcentaje tabulado para $\mathrm{CH_4}$ no coincide con la concentración descrita más adelante, otra razón para conservar la tabla solo como registro histórico del material. El vapor de agua y el ozono son especialmente variables: el primero predomina en la baja troposfera, mientras que la mayor parte del ozono atmosférico se concentra en la estratosfera. También hay gotas líquidas y cristales de hielo en las nubes, además de polvo, sulfatos y ceniza volcánica en suspensión. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 2–3, tabla 2.I).
+*Tabla 2.I. Composición del aire seco según Trigo. La columna de gases traza contiene inconsistencias de escala. Por ejemplo, el metano tabulado como porcentaje y los 1800 ppb que cita el propio texto difieren en tres órdenes de magnitud. La fórmula $\mathrm{N_2O}$ corresponde al óxido nitroso.*[^aire][^gases]
 
-La distinción entre gases abundantes y gases radiativamente activos resulta esencial. El nitrógeno, el oxígeno y el argón constituyen casi todo el aire seco, pero sus moléculas no absorben de manera importante la radiación infrarroja terrestre. En cambio, gases mucho menos abundantes sí absorben en bandas concretas del infrarrojo. Las nubes y los aerosoles, aunque no sean gases, también alteran los flujos por reflexión, dispersión y absorción.
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - estructura
+---
+> [!note] Pregunta
+> ¿Dónde se concentra la mayor parte del vapor de agua atmosférico y dónde se concentra el ozono?
+
+===
+
+> [!important] Respuesta
+> El vapor de agua predomina en la baja troposfera. La mayor parte del ozono está en la estratosfera.
+```
 
 ## Radiación electromagnética y espectro
 
 ### Longitud de onda y energía
 
-La radiación electromagnética transporta energía. Puede describirse como una onda, caracterizada por su longitud de onda $\lambda$ y frecuencia $\nu$, o como un conjunto de fotones. La energía de un fotón es
+La luz visible ocupa solo un tramo del espectro. Una antena responde a ondas mucho más largas que las de la luz que alcanza el ojo. En el ultravioleta sucede lo contrario. La distancia entre dos crestas es la longitud de onda $\lambda$, y la frecuencia $\nu$ indica cuántas oscilaciones pasan por segundo. En el vacío, donde la velocidad de propagación es $c$, se cumple $c=\lambda\nu$. Al describir el intercambio de energía entre la radiación y una molécula conviene contar fotones. Cada uno lleva una energía $E_\gamma$ dada por la constante de Planck $h$ y su frecuencia.[^solar][^slides-rad]
 
 $$
-E_\gamma=h\nu=\frac{hc}{\lambda},
+E_\gamma=h\nu=\frac{hc}{\lambda}.
 $$
 
-donde $h$ es la constante de Planck, $c$ la velocidad de la luz y $\lambda$ la longitud de onda. A menor longitud de onda, mayor energía por fotón. La radiación gamma, ultravioleta, visible, infrarroja y de radio son regiones de un mismo espectro electromagnético; sus nombres describen rangos de longitud de onda, no naturalezas físicas distintas. Además de radiación, el Sol emite partículas cargadas que forman el viento solar; este interactúa sobre todo con las capas exteriores de las atmósferas. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 3); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 2).
+Con $\lambda$ en metros, $\nu$ en $\mathrm{Hz}$, $c$ en $\mathrm{m\,s^{-1}}$ y $h$ en $\mathrm{J\,s}$, el resultado queda en julios. Un fotón ultravioleta lleva más energía que uno infrarrojo. La potencia total de un haz depende también de cuántos fotones transporta. El Sol envía además partículas cargadas, el **viento solar**, que interaccionan sobre todo con las capas exteriores de las atmósferas planetarias.[^solar][^slides-rad]
 
-La radiación solar se concentra en longitudes de onda relativamente cortas, con un máximo en la región visible. La radiación térmica de la Tierra se concentra en longitudes de onda mayores, dentro del infrarrojo. Las diapositivas ilustran el contraste con dos cuerpos: para el Sol, $T\approx5800\ \mathrm K$ y un máximo cercano a $0{,}50\ \mu\mathrm m$; para la Tierra, cerca de $290\ \mathrm K$ y un máximo en torno a $10\ \mu\mathrm m$. Las proporciones de energía que las diapositivas asignan a ultravioleta, visible e infrarrojo —9 %, 49 % y 42 %— son cifras didácticas de ese material, no constantes universales para cualquier definición de bandas. [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 6–7).
+![Espectro solar por encima de la atmósfera y curva de cuerpo negro a 5875 K](assets/tac02-fig-2-02-sol.png)
+
+*Figura 2.2. Espectro solar en condiciones tranquilas, en trazo discontinuo, y espectro ideal a $5875\ \mathrm K$, en trazo continuo. Los ejes son logarítmicos. El parecido es mayor en el visible y el infrarrojo cercano, donde llega buena parte de la energía solar.*[^solar]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - espectro
+---
+> [!note] Pregunta
+> ¿Qué ocurre con la energía de un fotón si su longitud de onda se reduce a la mitad?
+
+===
+
+> [!important] Respuesta
+> Se duplica, porque $E_\gamma=hc/\lambda$.
+```
 
 ### Cuerpo negro y leyes de radiación
 
+En una forja, el hierro empieza a emitir en el infrarrojo antes de que veamos ponerse rojo el metal. Al calentarlo más aumenta toda la emisión y gana peso la parte visible del espectro. La figura 2.3 permite separar esos dos cambios. Si pasamos de la curva de 3000 K a la de 6000 K, el pico se mueve hacia la izquierda y el área bajo la curva crece. Una cosa es **dónde emite más** y otra **cuánto emite en total**.[^planck]
+
 > [!definicion] Cuerpo negro
-> Un **cuerpo negro ideal** absorbe toda la radiación electromagnética incidente: no refleja ni transmite energía. En equilibrio térmico también emite radiación, y su espectro depende únicamente de la temperatura. Ningún cuerpo real es un absorbente y emisor perfecto, pero el modelo describe bien muchos espectros térmicos. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 4–5); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 3–5).
+> Un **cuerpo negro** absorbe toda la radiación que incide sobre él. Su espectro de emisión térmica en equilibrio queda determinado por su temperatura. Dos cuerpos negros a la misma temperatura emiten el mismo espectro por unidad de área.[^planck]
 
-La ley de Planck describe cuánta energía emite un cuerpo negro en cada intervalo de longitud de onda. En la expresión impresa en el PDF, las constantes se dan en unidades SI mientras que el texto indica $\lambda$ en micrómetros; esa combinación no es dimensionalmente coherente. Aquí se usa una forma consistente en unidades SI, con $\lambda$ en metros. En la forma espectral por longitud de onda,
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - espectro
+---
+> [!note] Pregunta
+> ¿Qué define a un cuerpo negro y de qué depende su espectro de emisión térmica?
+
+===
+
+> [!important] Respuesta
+> Absorbe toda la radiación incidente. Su espectro de emisión por unidad de área depende de su temperatura absoluta.
+```
+
+![Curvas de emisión de un cuerpo negro a 3000, 4000, 5000 y 6000 K](assets/tac02-fig-2-03-planck.png)
+
+*Figura 2.3. Emisión espectral por longitud de onda. Las curvas corresponden, de abajo arriba, a 3000, 4000, 5000 y 6000 K. Cada máximo queda más a la izquierda que el anterior.*[^planck]
+
+La **ley de Planck** da la potencia $M_\lambda(T)$ que sale por unidad de superficie y por intervalo de longitud de onda, integrada sobre el hemisferio exterior. En la expresión, $T$ se mide en kelvin, $\lambda$ en metros, y $k_{\mathrm B}$ es la constante de Boltzmann en $\mathrm{J\,K^{-1}}$.[^planck][^openstax]
 
 $$
-M_\lambda(T)=\frac{2\pi h c^2}{\lambda^5}\,\frac{1}{\exp\!\left(\frac{hc}{\lambda k_{\mathrm B}T}\right)-1},
+M_\lambda(T)=\frac{2\pi h c^2}{\lambda^5}
+\frac{1}{\exp\!\left(\frac{hc}{\lambda k_{\mathrm B}T}\right)-1}.
+\tag{2.1}
 $$
 
-donde $M_\lambda$ es la potencia emitida por unidad de superficie y por unidad de longitud de onda, $T$ se mide en kelvin, $\lambda$ en metros, y $k_{\mathrm B}$ es la constante de Boltzmann. Si el eje de una gráfica se expresa en micrómetros, debe convertirse a metros al usar esta forma SI de la ecuación. La figura del capítulo compara curvas para 3000, 4000, 5000 y 6000 K: al aumentar la temperatura, crece el área bajo la curva y el máximo se desplaza hacia longitudes de onda menores. Como ejemplo numérico, el cuerpo a 6000 K emite 16 veces más potencia por unidad de superficie que el mismo cuerpo a 3000 K. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 4–5, fig. 2.3); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 3–5); [4](https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation).
+El exponente es adimensional y $M_\lambda$ se expresa en $\mathrm{W\,m^{-2}\,m^{-1}}$. Para usar en esta ecuación un valor leído en el eje de la figura hay que convertir $1\ \mu\mathrm m=10^{-6}\ \mathrm m$. La ecuación impresa en el PDF mezcla la unidad del eje con constantes expresadas en SI.[^planck]
 
-La ley de Stefan–Boltzmann resume el área total bajo ese espectro:
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - espectro
+---
+> [!note] Pregunta
+> ¿Qué representa el área bajo una curva de Planck $M_\lambda(T)$?
+
+===
+
+> [!important] Respuesta
+> La potencia térmica total emitida por unidad de superficie, integrada sobre todas las longitudes de onda, en $\mathrm{W\,m^{-2}}$.
+```
+
+Al sumar la emisión en todas las longitudes de onda obtenemos el flujo emitido $F$, en $\mathrm{W\,m^{-2}}$. Esta es la **ley de Stefan–Boltzmann**, con $\sigma=5{,}67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$.[^planck]
 
 $$
-F=\sigma T^4,
+F=\sigma T^4.
+\tag{2.2}
 $$
 
-donde $F$ es la irradiancia emitida por unidad de superficie, en $\mathrm{W\,m^{-2}}$, y $\sigma=5{,}67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$ es la constante de Stefan–Boltzmann. Si se duplica la temperatura absoluta, la irradiancia se multiplica por $2^4=16$. La dependencia con la cuarta potencia hace que una variación térmica modesta pueda cambiar de forma apreciable la energía emitida. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 4, ec. 2.2); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 3).
-
-> [!definicion] Longitud de onda de Wien
-> Para un espectro de cuerpo negro, el máximo de emisión por unidad de longitud de onda se encuentra en
-> $$
-> \lambda_{\max}T=b_{\mathrm W},\qquad b_{\mathrm W}\approx2{,}897\times10^{-3}\ \mathrm{m\,K}=2897\ \mu\mathrm{m\,K}.
-> $$
-> Al subir $T$, el máximo se desplaza hacia una $\lambda_{\max}$ menor. Esta relación permite estimar la región del espectro donde emite con más intensidad un cuerpo. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 5, ec. 2.3); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 5–7).
-
-Para el Sol, una temperatura fotosférica cercana a 5800 K da $\lambda_{\max}\approx0{,}50\ \mu\mathrm m$, dentro de la luz visible. Para la temperatura efectiva terrestre de 255 K, el máximo es
+Duplicar $T$ multiplica $F$ por $2^4=16$. Para localizar el máximo de la curva usamos la **ley del desplazamiento de Wien**, que se refiere al espectro por unidad de longitud de onda.[^planck]
 
 $$
-\lambda_{\max}=\frac{2897\ \mu\mathrm{m\,K}}{255\ \mathrm K}\approx11{,}4\ \mu\mathrm m.
+\lambda_{\max}T=b_{\mathrm W},\qquad
+b_{\mathrm W}\simeq2897\ \mu\mathrm{m\,K}.
+\tag{2.3}
 $$
 
-Así se entiende por qué la atmósfera interactúa con dos zonas espectrales distintas: la mayor parte de la radiación solar entrante es de onda corta y la emisión térmica terrestre es de onda larga. La atmósfera no tiene una transparencia única para ambas. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 5, 8–9); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 6–7, 17).
+Con $5800\ \mathrm K$ para el Sol, el máximo cae cerca de $0{,}50\ \mu\mathrm m$, en el visible. Un cuerpo negro a $290\ \mathrm K$ alcanza su máximo en torno a $10\ \mu\mathrm m$, en el infrarrojo térmico. La figura comparativa ayuda a ver la separación. Esa distancia entre los dos picos permite tratar la luz que entra como **onda corta** y la emisión terrestre como **onda larga**. Las bandas se solapan un poco. Las proporciones 9 % ultravioleta, 49 % visible y 42 % infrarrojo pertenecen a los intervalos elegidos en la diapositiva 7.[^slides-rad]
+
+![Máximos de los espectros solar y terrestre en el visible y el infrarrojo](assets/tac02-slide-07-onda-corta-larga.png)
+
+*Diapositiva 7. El máximo solar queda alrededor de $0{,}5\ \mu\mathrm m$ y el terrestre alrededor de $10\ \mu\mathrm m$. Las alturas de los picos se representan con escalas distintas.*[^slides-rad]
+
+El Sol se aproxima a una curva de Planck en la zona donde más irradia, porque esa radiación procede sobre todo de la **fotosfera**. La cromosfera y la corona contribuyen más en los extremos del espectro, donde la emisión se aparta de la curva ajustada y puede variar más. Eso importa, por ejemplo, para la absorción de radiación ultravioleta extrema y rayos X en la alta atmósfera.[^solar]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - espectro
+---
+> [!note] Pregunta
+> En el modelo de cuerpo negro, ¿por cuánto se multiplica el flujo emitido si la temperatura pasa de 3000 a 6000 K?
+
+===
+
+> [!important] Respuesta
+> Por 16. Al usar temperaturas absolutas, $(6000/3000)^4=2^4$.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - espectro
+---
+> [!note] Pregunta
+> ¿Cómo estimas la longitud de onda del máximo para un cuerpo negro a 5800 K?
+
+===
+
+> [!important] Respuesta
+> Aplicas Wien a la curva por longitud de onda. $\lambda_{\max}=2897/5800\simeq0{,}50\ \mu\mathrm m$, en el visible.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - espectro
+---
+> [!note] Pregunta
+> ¿Por qué el máximo del espectro térmico terrestre cae a longitudes de onda mayores que el solar?
+
+===
+
+> [!important] Respuesta
+> La Tierra está a una temperatura mucho menor. Por Wien, $\lambda_{\max}\propto 1/T$.
+```
+
+## Del Sol a la temperatura efectiva
+
+### Luminosidad solar y distancia
+
+Imaginemos dos esferas centradas en el Sol. Por la más pequeña pasa prácticamente la misma potencia total que por la grande. En la grande esa potencia queda repartida en una superficie mayor. Si duplicamos el radio de la esfera, cada metro cuadrado recibe la cuarta parte. Así se llega a la ley del inverso del cuadrado a partir de la geometría, sin tener que atribuir ninguna pérdida al trayecto.[^geometria]
+
+![Esferas concéntricas que muestran cómo se reparte la potencia solar con la distancia](assets/tac02-slide-08-distancia.png)
+
+*Diapositiva 8. La misma potencia atraviesa esferas de áreas $4\pi d^2$. La irradiancia disminuye al aumentar la distancia al Sol.*[^geometria]
+
+La **luminosidad solar** $L_\odot$ es la potencia total emitida. Con un radio solar $R_\odot\simeq6{,}96\times10^8\ \mathrm m$ y una temperatura $T_\odot\simeq5800\ \mathrm K$ se obtiene $L_\odot\simeq4\pi R_\odot^2\sigma T_\odot^4\simeq3{,}9\times10^{26}\ \mathrm W$. A una distancia $d$, la irradiancia que recibiría una placa perpendicular a los rayos es $S_d$. La superficie de la esfera sobre la que se reparte la potencia es $4\pi d^2$.[^geometria][^serie]
+
+$$
+S_d=\frac{L_\odot}{4\pi d^2}
+\qquad [S_d]=\mathrm{W\,m^{-2}}.
+$$
+
+Para la Tierra, $S_0$ designa el valor a una unidad astronómica. La Série usa $d=1{,}50\times 10^{11}\ \mathrm m$ y $L_\odot=3{,}9\times10^{26}\ \mathrm W$, con los que salen $1379\ \mathrm{W\,m^{-2}}$. La diapositiva 8 también registra $1367$ y $1361\ \mathrm{W\,m^{-2}}$. El último corresponde a la referencia de NASA/SORCE. Si el enunciado aporta constantes, el cálculo se hace con esas constantes.[^geometria][^serie][^tsi]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> ¿Qué relación hay entre la luminosidad del Sol y la irradiancia a una distancia $d$?
+
+===
+
+> [!important] Respuesta
+> La luminosidad $L_\odot$ es una potencia en W. La irradiancia perpendicular $S_d=L_\odot/(4\pi d^2)$ es potencia por unidad de área, en $\mathrm{W\,m^{-2}}$.
+```
+
+### Albedo y geometría del planeta
+
+En el borde iluminado de la Tierra los rayos llegan casi rasantes. Una misma extensión de suelo intercepta allí menos luz que cerca del punto donde el Sol está en el cenit. Para calcular la potencia total interceptada basta mirar el planeta desde el Sol. Su proyección presenta un disco de área $\pi R^2$, donde $R$ es el radio planetario. Llamemos $P_{\rm int}$ a la potencia interceptada y $P_{\rm abs}$ a la absorbida, ambas en vatios. El [[Física/Grado/1º/Terra, Ambiente e Clima/01 Sistema climático y registro del clima/wiki/Albedo|albedo planetario]] $\alpha_p$ es la fracción de la potencia solar interceptada que vuelve al espacio por reflexión y dispersión.[^geometria]
+
+![Planeta iluminado por rayos solares casi paralelos y emisión térmica en toda su superficie](assets/tac02-slide-11-balance-planeta.png)
+
+*Diapositiva 11. El planeta intercepta radiación solar por su sección y emite radiación infrarroja por toda su superficie. Las flechas que vuelven al espacio del lado iluminado representan la fracción reflejada.*[^geometria]
+
+$$
+P_{\rm int}=\pi R^2S_d
+\tag{2.4}
+$$
+$$
+P_{\rm abs}=\pi R^2S_d(1-\alpha_p).
+\tag{2.5}
+$$
+
+Para hacer un balance por metro cuadrado de superficie planetaria dividimos $P_{\rm abs}$ por $4\pi R^2$. El resultado
+$$
+Q=\frac{S_d(1-\alpha_p)}4
+$$
+es la energía solar absorbida por unidad de tiempo y área, promediada sobre todo el planeta. Antes de descontar el albedo, el promedio incidente es $S_d/4$. En la Tierra vale cerca de $340\ \mathrm{W\,m^{-2}}$. El $1/4$ es el cociente entre el área del disco y la de la esfera.[^geometria][^tsi]
 
 ```anki
 id: null
@@ -138,26 +378,68 @@ tags:
 > La Tierra intercepta luz en un disco de área $\pi R^2$ y se promedia sobre una esfera de área $4\pi R^2$.
 ```
 
-## Del Sol a la temperatura efectiva
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> En el balance de un planeta con albedo $\alpha_p$, ¿qué fracción de la potencia solar interceptada se absorbe?
 
-### Luminosidad solar y distancia
+===
 
-> [!definicion] Luminosidad y constante solar
-> La **luminosidad** $L_\odot$ es la energía que el Sol emite por unidad de tiempo, en vatios. A una distancia $d$, esa energía se reparte sobre una esfera de área $4\pi d^2$. La irradiancia solar perpendicular a los rayos es, por tanto,
-> $$
-> S(d)=\frac{L_\odot}{4\pi d^2}.
-> $$
-> La **constante solar** $S_0$ es la irradiancia media a la distancia media entre la Tierra y el Sol. Su valor depende de la precisión de la estimación y de la distancia orbital usada. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 5–6); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 8).
+> [!important] Respuesta
+> La fracción $1-\alpha_p$. La potencia absorbida es $\pi R^2S_d(1-\alpha_p)$.
+```
 
-Con la distancia redondeada de $1{,}5\times10^{11}\ \mathrm m$, el cálculo del capítulo da $1379\ \mathrm{W\,m^{-2}}$; también cita $1367\ \mathrm{W\,m^{-2}}$ como valor más preciso. Las diapositivas de 2025/26 añaden $1361\ \mathrm{W\,m^{-2}}$ como una estimación aún más precisa. En los cálculos que siguen se usa $1361\ \mathrm{W\,m^{-2}}$ cuando se busca un valor de referencia actualizado por el material docente; los valores anteriores se conservan aquí como contexto histórico de las fuentes, no como tres cantidades simultáneas. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 6); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 8).
+### Temperatura efectiva
 
-La luminosidad solar que da el capítulo es aproximadamente $3{,}9\times10^{26}\ \mathrm W$. La mayor parte de la radiación visible e infrarroja procede de la **fotosfera**, una capa de unos 300 km de espesor cuya temperatura, según el perfil del PDF, desciende aproximadamente desde 10 000 K en la base hasta 5000 K en la parte superior. Por encima se extiende la **cromosfera**, de unos 15 000 km de espesor: la fuente sitúa su temperatura desde unos 5000 K en la base hasta 500 000 K en la parte superior. La **corona** se diluye gradualmente en el espacio interplanetario y alcanza temperaturas medias de varios millones de kelvin. Estos valores describen el esquema docente; no son capas de temperatura uniforme. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 5–6).
+Desde el exterior, el planeta pierde potencia térmica por toda su superficie. Si describimos esa emisión mediante el flujo de un cuerpo negro a una sola temperatura $T_e$, podemos escribir la potencia infrarroja saliente como $P_{\rm IR}=4\pi R^2\sigma T_e^4$. En equilibrio radiativo igualamos ese término con la potencia solar absorbida. Aquí entran las tres hipótesis del ejercicio 2. La radiación solar llega en rayos prácticamente paralelos. El albedo global y una temperatura equivalente de cuerpo negro resumen la absorción y la emisión. Y tomamos un estado estacionario sin un aporte interno apreciable frente al solar.[^planetas][^serie]
 
-La fotosfera explica bien la mayor parte del espectro visible e infrarrojo, pero no todo el espectro solar. Las longitudes de onda muy cortas y muy largas reciben una contribución importante de la cromosfera superior y de la corona. Aunque la intensidad solar total varía poco, el PDF destaca cambios mucho mayores en las bandas ultravioleta y de rayos X, relacionados con variaciones de densidad y temperatura en esas capas altas; esos flujos afectan a las partes superiores de las atmósferas planetarias. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 5–6).
+$$
+P_{\rm IR}=4\pi R^2\sigma T_e^4.
+\tag{2.6}
+$$
+$$
+\underbrace{\pi R^2S_d(1-\alpha_p)}_{\text{potencia absorbida}}
+=\underbrace{4\pi R^2\sigma T_e^4}_{\text{potencia emitida}}
+\quad\Longrightarrow\quad
+T_e=\left[\frac{S_d(1-\alpha_p)}{4\sigma}\right]^{1/4}.
+\tag{2.7}
+$$
 
-La ley del inverso del cuadrado también permite comparar planetas. Si la distancia al Sol se multiplica por dos, la irradiancia se reduce a una cuarta parte. La tabla docente reúne distancias, flujos solares, albedos y temperaturas efectivas; el flujo está expresado en $\mathrm{kW\,m^{-2}}$ y la distancia en millones de kilómetros. Son cifras tabuladas en las fuentes, redondeadas para comparar tendencias.
+> [!definicion] Temperatura efectiva
+> $T_e$ es la temperatura del cuerpo negro que emitiría el mismo flujo térmico medio por unidad de área que el planeta al espacio. En el modelo en equilibrio ese flujo es $Q$. Para calcularla a partir de la emisión se usa $\sigma T_e^4=F_{\rm IR,TOA}$, donde TOA designa el tope de la atmósfera.[^planetas]
 
-| Planeta | Distancia al Sol (millones de km) | Flujo solar ($\mathrm{kW\,m^{-2}}$) | Albedo | $T_e$ (K) |
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> ¿Qué mide la temperatura efectiva $T_e$ de un planeta?
+
+===
+
+> [!important] Respuesta
+> La temperatura del cuerpo negro que igualaría el flujo infrarrojo medio observado desde el espacio. Se obtiene de $\sigma T_e^4=F_{\rm IR,TOA}$.
+```
+
+El radio desaparece porque las dos potencias son proporcionales a $R^2$. Con albedo y luminosidad fijos, $S_d\propto d^{-2}$ y $T_e\propto d^{-1/2}$. La diferencia de distancia cuenta antes de tomar la raíz cuarta, que modera su efecto en temperatura.[^geometria][^planetas]
+
+![Flujo emitido según Stefan–Boltzmann y temperaturas efectivas de los planetas](assets/tac02-fig-2-04-planetas.png)
+
+*Figura 2.4. Flujo de cuerpo negro en función de la temperatura. Los marcadores sitúan las temperaturas efectivas tabuladas en el material docente.*[^planetas]
+
+| Cuerpo | Distancia al Sol ($10^6$ km) | Flujo solar ($\mathrm{kW\,m^{-2}}$) | Albedo | $T_e$ (K) |
 |---|---:|---:|---:|---:|
 | Mercurio | 58 | 9,2 | 0,06 | 442 |
 | Venus | 108 | 2,6 | 0,71 | 244 |
@@ -169,233 +451,639 @@ La ley del inverso del cuadrado también permite comparar planetas. Si la distan
 | Neptuno | 4500 | 0,0015 | 0,84 | 32 |
 | Plutón | 5900 | 0,00089 | 0,14 | 43 |
 
-La tendencia principal es clara: los planetas más alejados reciben menos energía solar y suelen tener temperaturas efectivas menores. El albedo puede cambiar la comparación; Venus, por ejemplo, refleja una fracción grande de la radiación incidente y su temperatura efectiva resulta parecida a la terrestre pese a estar más cerca del Sol. El PDF contrasta esos 244 K efectivos con una temperatura superficial del orden de 700 K. La comparación ilustra la diferencia entre emisión planetaria y condiciones en superficie; el valor de 700 K es la aproximación redondeada que ofrece el material. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 6–8, tabla 2.2); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 12).
+*Tabla 2.2. Valores tabulados por Trigo. Plutón se incluye como planeta enano. Se conservan las cifras de la tabla, que usan otros albedos que la Série 2. Al sustituir $1{,}38\ \mathrm{kW\,m^{-2}}$ y $0{,}33$ para la Tierra se obtienen unos $253\ \mathrm K$. La combinación $1361\ \mathrm{W\,m^{-2}}$ y $0{,}30$ sí da aproximadamente $255\ \mathrm K$.*[^planetas][^serie][^tsi]
 
-### Albedo y geometría del planeta
+Mercurio absorbe una fracción grande de la intensa radiación que recibe. Venus recibe más radiación que la Tierra, pero sus nubes devuelven al espacio una fracción mucho mayor. Así se entiende que Venus y la Tierra tengan temperaturas efectivas parecidas y que, al mismo tiempo, Venus ronde $730\ \mathrm K$ junto al suelo. Marte, con una atmósfera mucho más tenue, presenta una diferencia pequeña entre las dos temperaturas. Júpiter es un buen límite para el modelo de la ecuación (2.7), porque su calor interno contribuye a la emisión observada. En la diapositiva 13 se extiende la comparación a los planetas de TRAPPIST-1, donde también importan las propiedades de la estrella y de cada atmósfera.[^planetas][^slides-planetas][^serie][^jupiter]
 
-Un planeta intercepta radiación sobre su disco, de área $\pi R^2$, pero emite desde toda su superficie, de área $4\pi R^2$. Además, solo absorbe la fracción que no refleja.
+![Perfiles verticales de temperatura de Marte, la Tierra y Venus](assets/tac02-slide-39-perfiles-planetas.png)
 
-> [!definicion] Albedo planetario
-> El **albedo** $\alpha_p$ es la fracción de la radiación solar incidente que el sistema planeta–atmósfera devuelve al espacio. En el modelo simple, la fracción absorbida es $1-\alpha_p$. Con $0\leq\alpha_p\leq1$, un albedo mayor significa menos energía solar absorbida. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 6); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 9).
+*Diapositiva 39. La comparación separa temperaturas superficiales y efectivas y muestra que su diferencia es especialmente grande en Venus.*[^capas-slides]
 
-La potencia interceptada por un planeta de radio $R$ es
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> Al obtener $T_e$, ¿por qué desaparece el radio del planeta?
 
-$$
-P_{\mathrm{abs}}=\pi R^2S_0(1-\alpha_p).
-$$
+===
 
-Si se supone que todo el planeta tiene una temperatura de emisión uniforme $T_e$ y emite como cuerpo negro, la potencia térmica emitida al espacio es
+> [!important] Respuesta
+> La potencia solar interceptada y la potencia infrarroja emitida son proporcionales a $R^2$. El factor geométrico que queda es $\pi R^2/(4\pi R^2)=1/4$.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> ¿Cómo puede Venus tener una temperatura efectiva parecida a la terrestre y una superficie mucho más caliente?
 
-$$
-P_{\mathrm{emit}}=4\pi R^2\sigma T_e^4.
-$$
+===
 
-En equilibrio radiativo planetario, ambas potencias son iguales. Al cancelar $\pi R^2$ se obtiene
+> [!important] Respuesta
+> Venus refleja mucha más radiación solar, por lo que su flujo solar absorbido por unidad de superficie es comparable al terrestre. Su atmósfera produce una diferencia mucho mayor entre la temperatura de emisión efectiva y la del suelo.
+```
 
-$$
-\frac{(1-\alpha_p)S_0}{4}=\sigma T_e^4,
-\qquad
-T_e=\left(\frac{(1-\alpha_p)S_0}{4\sigma}\right)^{1/4}.
-$$
+#### Vídeo de estudio · Del espectro al balance planetario
 
-El factor $1/4$ no es un ajuste empírico: sale de comparar el disco que intercepta la luz con la esfera sobre la que se promedia la energía. En unidades, $S_0/\sigma$ tiene dimensión $\mathrm K^4$, así que su raíz cuarta produce una temperatura absoluta. El radio desaparece; para este modelo, $T_e$ depende de la irradiancia y del albedo, no del tamaño del planeta. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 6–8, ecs. 2.4–2.7); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 9–12).
-
-> [!definicion] Temperatura efectiva
-> La **temperatura efectiva** $T_e$ es la temperatura que tendría un cuerpo negro que emitiera al espacio la misma potencia radiativa total que el planeta absorbe en equilibrio. Es una temperatura de emisión planetaria; no equivale necesariamente a la temperatura media de la superficie. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 7–8); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 10–12).
-
-Con $S_0=1361\ \mathrm{W\,m^{-2}}$ y un albedo simplificado de $0{,}30$,
-
-$$
-F_{\mathrm{abs}}=\frac{(1-0{,}30)(1361\ \mathrm{W\,m^{-2}})}{4}
-\approx238{,}2\ \mathrm{W\,m^{-2}},
-$$
-
-$$
-T_e=\left(\frac{238{,}2\ \mathrm{W\,m^{-2}}}{5{,}67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}}\right)^{1/4}
-\approx254{,}7\ \mathrm K.
-$$
-
-El valor está cerca de 255 K. La temperatura media superficial que el capítulo emplea como comparación es aproximadamente 288 K: la superficie es más cálida que la temperatura efectiva de emisión al espacio. La diferencia, unos 33 K, resume el efecto de la atmósfera en el intercambio radiativo. No demuestra por sí sola un mecanismo concreto; para explicarla hay que considerar cómo absorben y emiten la atmósfera y las nubes. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 7–8); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 10–12).
+- [Why does the Sun Matter for Earth’s Energy Budget?](https://www.youtube.com/watch?v=82jE-yvB8xU), NASA Goddard. Distingue la irradiancia solar total de su reparto por longitudes de onda.[^video-sol]
 
 ## Absorción espectral y efecto invernadero
 
 ### La ventana atmosférica
 
-La atmósfera no absorbe todas las longitudes de onda por igual. En términos generales, deja pasar buena parte de la radiación visible y absorbe con intensidad varias bandas infrarrojas. El vapor de agua es un absorbente importante; también lo son el dióxido de carbono, el ozono, el metano y otros gases minoritarios.
+Si aplicamos la ley de Wien a los $255\ \mathrm K$ de la Tierra, encontramos
+$$
+\lambda_{\max}=\frac{2897\ \mu\mathrm{m\,K}}{255\ \mathrm K}
+\simeq11{,}4\ \mu\mathrm m.
+\tag{2.8}
+$$
+Ese número permite leer la figura 2.5. Arriba, las curvas indican dónde se concentra la energía solar y dónde se concentra la terrestre. Justo debajo se ve qué fracción se pierde del haz por absorción o dispersión. Los paneles inferiores permiten reconocer qué gases explican cada banda.[^espectro-atm]
 
-La figura docente pone juntas tres cosas: el espectro solar, el espectro térmico de la Tierra y la fracción absorbida o dispersada por la atmósfera en cada longitud de onda. En el visible, gran parte de la radiación solar alcanza el suelo. En el infrarrojo, aparecen bandas de absorción asociadas a distintos gases. Entre aproximadamente 8 y 15 micrómetros hay una región de transmisión relativamente alta, llamada **ventana atmosférica**. No es un hueco perfectamente transparente: nubes y otros constituyentes pueden reducir la transmisión. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 8–9, fig. 2.5); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 17).
+![Espectros solar y terrestre, absorción y dispersión total y contribución de los principales gases](assets/tac02-fig-2-05-absorcion.png)
 
-Como $T_e\approx255\ \mathrm K$ corresponde a un máximo de emisión cercano a $11{,}4\ \mu\mathrm m$, el máximo cae dentro de esa ventana aproximada, aunque la emisión real ocupa un intervalo amplio. La figura ayuda a explicar por qué el espectro observado desde el espacio no es idéntico a la radiación que emite la superficie: algunas bandas se absorben y se vuelven a emitir desde niveles atmosféricos más fríos. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 8–9, figs. 2.5–2.6).
+*Figura 2.5. El eje horizontal indica longitud de onda. En la banda térmica destaca una región de transmisión relativamente alta, con absorción parcial de vapor de agua y una banda de ozono cerca de $9{,}6\ \mu\mathrm m$.*[^espectro-atm][^nasa-budget]
+
+Una parte grande de la luz visible atraviesa el aire despejado. En el infrarrojo térmico, en cambio, las bandas absorbentes se suceden. Entre ellas queda una **ventana atmosférica** que permite que parte del infrarrojo superficial escape directamente al espacio. El capítulo la sitúa aproximadamente entre 8 y $15\ \mu\mathrm m$, una banda amplia en torno al máximo terrestre. En una lectura más estrecha suele destacarse 8–$12\ \mu\mathrm m$. La apertura efectiva cambia con el vapor de agua, el ozono y la presencia de nubes.[^espectro-atm][^nasa-budget]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - invernadero
+---
+> [!note] Pregunta
+> ¿Qué permite la ventana atmosférica en el infrarrojo térmico?
+
+===
+
+> [!important] Respuesta
+> Que parte de la emisión de la superficie llegue directamente al espacio por una región de transmisión relativamente alta en cielo despejado. Su transmisión depende de la longitud de onda, la humedad y las nubes.
+```
 
 ### Gases de efecto invernadero y nubes
 
-> [!definicion] Gas de efecto invernadero
-> Un **gas de efecto invernadero** absorbe radiación infrarroja en determinadas bandas y puede emitir radiación infrarroja según su estado térmico. Así modifica la ruta por la que la energía superficial escapa al espacio. La absorción transfiere energía a los movimientos internos de la molécula; las colisiones redistribuyen esa energía en el aire y la emisión puede dirigirse tanto hacia arriba como hacia abajo. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 10–13); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 18, 28–29).
+Una molécula absorbe con eficacia un fotón cuando su energía $h\nu$ coincide con una transición permitida entre estados. En el infrarrojo térmico interesan especialmente las **vibraciones y rotaciones** que cambian el momento dipolar eléctrico de la molécula, es decir, la separación efectiva entre sus cargas. El $\mathrm{CO_2}$ es lineal y simétrico en reposo. Al flexionarse, sus átomos de oxígeno se apartan de esa línea y el dipolo cambia. Esta vibración se acopla a la radiación cerca de $15\ \mu\mathrm m$. El agua presenta, entre otras, una banda de flexión alrededor de $6{,}3\ \mu\mathrm m$. Las vibraciones ordinarias del $\mathrm{N_2}$ y el $\mathrm{O_2}$ mantienen la simetría y el argón es monoatómico. Por eso sus aportes a la absorción del infrarrojo terrestre son pequeños, aunque dominen la composición del aire.[^gases][^moleculas]
 
-El dióxido de carbono tiene modos de vibración que absorben cerca de 15 micrómetros, banda que coincide con parte de la emisión terrestre. El metano, el óxido nitroso, los clorofluorocarbonos y el ozono también absorben radiación infrarroja en bandas propias. El PDF estima que, a igual cantidad y en un horizonte de 20 años, el efecto radiativo directo del metano es 72 veces el del dióxido de carbono. Sus efectos dependen de la absorción espectral, concentración, distribución y tiempo de permanencia; una comparación por molécula no equivale a comparar su efecto total en la atmósfera. El metano absorbe más por molécula que el dióxido de carbono en la comparación temporal que cita el capítulo, pero su concentración es mucho menor. Como ruta de eliminación, el PDF escribe la reacción $\mathrm{CH_4+OH\rightarrow CH_3+H_2O}$. El ozono se encuentra sobre todo entre unos 15 y 35 km según el texto: reducir el ozono estratosférico debilita la protección ultravioleta, mientras que el aumento de ozono en la baja atmósfera constituye contaminación. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 10–13, fig. 2.7); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 18–24).
+![Modo de flexión de la molécula de dióxido de carbono en la banda de 15 micrómetros](assets/tac02-fig-2-07-flexion-co2.png)
 
-El capítulo describe el origen y el destino de los principales gases:
+*Figura 2.7. En el modo de flexión cambia el momento dipolar de la molécula. La radiación acoplada a esa vibración cae cerca de $15\ \mu\mathrm m$.*[^gases]
 
-| Gas | Fuentes o procesos descritos en el material | Observación física |
+![Vibraciones y rotación de una molécula de agua](assets/tac02-slide-16-agua-molecular.png)
+
+*Diapositiva 16. Al vibrar o girar, la molécula de agua cambia la orientación o el valor de su dipolo, lo que permite transiciones en el infrarrojo.*[^moleculas]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - invernadero
+---
+> [!note] Pregunta
+> ¿Cómo puede el $\mathrm{CO_2}$ absorber infrarrojo si su molécula es simétrica en reposo?
+
+===
+
+> [!important] Respuesta
+> La flexión altera la distribución de carga y hace variar el momento dipolar eléctrico. Esa transición absorbe en torno a $15\ \mu\mathrm m$.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - invernadero
+---
+> [!note] Pregunta
+> ¿Por qué $\mathrm{N_2}$ y $\mathrm{O_2}$ apenas contribuyen al efecto invernadero?
+
+===
+
+> [!important] Respuesta
+> Son moléculas diatómicas homonucleares. Sus vibraciones ordinarias conservan la simetría y no producen un dipolo eléctrico variable que se acople eficazmente al infrarrojo térmico.
+```
+
+Al absorber infrarrojo, el aire puede redistribuir esa energía mediante colisiones. También emite infrarrojo de acuerdo con su temperatura y con sus propiedades de emisión. Parte de esa radiación va hacia arriba y parte hacia la superficie. Si aumenta la opacidad en una banda, lo que el espacio recibe en ella suele proceder de niveles más altos. En la troposfera esos niveles suelen ser más fríos y emiten menos. Con la misma entrada de energía solar queda un desequilibrio hasta que el sistema se reajusta. Ahí está el mecanismo radiativo del **efecto invernadero**. El vidrio de una estufa hortícola actúa, en buena medida, limitando la circulación del aire.[^espectro-atm][^moleculas][^nasa-budget]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - invernadero
+---
+> [!note] Pregunta
+> Si aumenta la opacidad infrarroja troposférica y el perfil térmico aún no ha cambiado, ¿qué sucede con la emisión al espacio en esa banda?
+
+===
+
+> [!important] Respuesta
+> Proviene de niveles más altos y, en una troposfera que se enfría con la altura, más fríos. Por eso disminuye inicialmente.
+```
+
+| Gas | De dónde viene y cómo se retira | Qué conviene retener |
 |---|---|---|
-| $\mathrm{CO_2}$ | Combustión, respiración, procesos del suelo y liberación geológica; intercambio con océanos y vegetación | Su banda cercana a $15\ \mu\mathrm m$ coincide con emisión terrestre; su ajuste atmosférico involucra varios reservorios |
-| $\mathrm{CH_4}$ | Humedales, arrozales, digestión animal y extracción de combustibles | El capítulo cita oxidación por radicales hidroxilo como sumidero y una permanencia media del orden de una década |
-| CFC | Entre los compuestos que enumera el capítulo están CFCl$_3$ (F11) y CF$_2$Cl$_2$ (F12); usos históricos en refrigeración y aerosoles | El PDF cita una concentración total de $0{,}00000002\ \%$ en volumen y una permanencia superior a 50 años; cifras históricas de la fuente |
-| $\mathrm{N_2O}$ | Procesos del suelo y océano, fertilizantes, combustión y cambios de uso del suelo | El material cita destrucción fotoquímica estratosférica y permanencias de varias décadas |
-| $\mathrm{O_3}$ | Formación por acción de radiación ultravioleta sobre oxígeno; destrucción por reacciones químicas | El ozono estratosférico absorbe UV; el ozono troposférico también es contaminante |
-| $\mathrm{H_2O}$ | Evaporación y evapotranspiración; condensación y precipitación | Es muy variable y participa en el transporte de calor latente |
+| $\mathrm{CO_2}$ | Volcanes, respiración y suelos, con un aumento antropogénico por combustibles fósiles y cambios de uso del suelo. Océanos y biosfera absorben una parte. | La perturbación tiene varias escalas de ajuste, desde décadas hasta milenios. El valor de 400 ppm que cita el apunte corresponde al entorno de 2014. |
+| $\mathrm{CH_4}$ | Humedales, arrozales, ganadería y fugas de combustibles fósiles. El principal sumidero atmosférico es la reacción con $\mathrm{OH}$. | Su vida atmosférica es del orden de una década. El efecto comparado de una emisión de metano depende del horizonte temporal elegido. |
+| CFC | Compuestos de origen industrial usados, por ejemplo, en refrigeración y propelentes. En la estratosfera se fotodisocian y pueden liberar cloro. | El tiempo de vida depende del compuesto y puede ser de décadas. El tetracloruro de carbono también es un halocarbono, aunque su fórmula $\mathrm{CCl_4}$ carece de flúor. |
+| $\mathrm{N_2O}$ | Procesos microbianos del suelo y los océanos. El uso de fertilizantes nitrogenados aumenta las emisiones. Se elimina sobre todo en la estratosfera. | Persiste del orden de un siglo. En la tabla 2.I se reconoce por la fórmula, que corresponde al óxido nitroso. |
+| $\mathrm{O_3}$ | En la estratosfera se forma a partir del oxígeno por acción de radiación ultravioleta. En la troposfera se produce fotoquímicamente a partir de precursores. | En la estratosfera absorbe UV. Cerca del suelo es además un contaminante. También absorbe infrarrojo. |
+| $\mathrm{H_2O}$ | Entra por evaporación y sale mediante condensación y precipitación. Su tiempo de residencia medio es del orden de diez días. | Es el principal gas del efecto invernadero natural. Su distribución es muy variable y responde a la temperatura. |
 
-Las concentraciones y tiempos numéricos del PDF se refieren a literatura y estimaciones anteriores a 2014, y algunos no se pueden reducir a una única vida atmosférica. Como cifras del texto, el dióxido de carbono se sitúa entre 260 y 280 ppm desde comienzos del Holoceno hasta la industrialización y alrededor de 400 ppm en 2014; el metano pasa de menos de 700 ppb antes de la industrialización a más de 1800 ppb, un aumento descrito como superior al 150 %. El PDF atribuye al metano una permanencia aproximada de 10 años, a los CFC más de 50 años y al óxido nitroso entre 55 y 116 años. Son valores históricos citados por el material, no datos actuales. Por ejemplo, el material presenta para $\mathrm{CO_2}$ tanto un tiempo de ajuste de 50–200 años como una permanencia que puede extenderse miles de años para una fracción de las emisiones. Son escalas distintas: el intercambio con océanos y biosfera elimina parte de un pulso, mientras que otra parte persiste mucho más tiempo. El PDF estima que más de la mitad de una emisión se retira en un siglo y que cerca del 20 % puede permanecer durante muchos milenios. No deben leerse como una única constante de vida ni como valores actuales. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 10–13); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 18–29).
+*Fuentes, sumideros y escalas de tiempo de los gases descritos en el capítulo. Las cifras de concentración de los apuntes son históricas. Las contribuciones al efecto invernadero se solapan espectralmente y dependen de cómo se haga la atribución.*[^gases][^ar6-gases]
 
-El vapor de agua ocupa un lugar particular. El material lo identifica como el contribuyente más abundante al efecto invernadero natural, pero su cantidad atmosférica varía mucho y su permanencia media es breve, del orden de 10 días. Las proporciones que cita para su contribución son 36–66 % con cielo despejado y 66–85 % al incluir las nubes; dependen del método y de las condiciones atmosféricas, por lo que aquí se conservan como estimaciones de la fuente, no como porcentajes fijos. Cuando otro forzamiento calienta el aire, puede aumentar la cantidad de vapor que este contiene; como el vapor también absorbe infrarrojo, amplifica parte del calentamiento inicial. En esa relación, el vapor de agua actúa principalmente como **realimentación**, no como el forzamiento inicial persistente que aparece en la explicación del capítulo. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 12–13); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 25–26).
+![Formación fotoquímica del ozono estratosférico a partir de oxígeno molecular](assets/tac02-fig-2-08-ozono.png)
 
-Las nubes no son gases, pero absorben y emiten infrarrojo; además reflejan radiación solar. Por eso su efecto no tiene un único signo: la reflexión tiende a reducir energía solar absorbida, mientras que la absorción y emisión infrarroja modifican la pérdida de calor. Nitrógeno, oxígeno y argón no se consideran gases de efecto invernadero principales porque sus moléculas homonucleares o monoatómicas no presentan el cambio de momento dipolar vibracional que permite una absorción infrarroja significativa. El PDF menciona moléculas como CO y HCl como absorbentes, pero de contribución menor por su baja abundancia y reactividad. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 12–13); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 27–29).
+*Figura 2.8. La radiación ultravioleta disocia $\mathrm O_2$ y deja oxígeno atómico. Un átomo $\mathrm O$ puede unirse a otra molécula de $\mathrm O_2$ para formar ozono. Un tercer cuerpo $M$ retira el exceso de energía.*[^gases]
+
+Con las **nubes** hay que distinguir las dos bandas. Reflejan luz solar, lo que reduce la energía absorbida. Además, absorben infrarrojo de la superficie y emiten a su propia temperatura. Una nube alta y fría puede reducir apreciablemente el infrarrojo que llega al espacio. El resultado depende de su altura, espesor y propiedades ópticas.[^gases][^ar6]
+
+Si el aire se calienta, aumenta la presión de vapor de saturación, de acuerdo con Clausius–Clapeyron. Si la humedad relativa cambia poco, aumenta también el vapor presente. Ese vapor adicional refuerza la absorción de infrarrojo. En esta cadena el aumento del vapor es una **retroalimentación positiva** que amplifica un calentamiento previo.[^gases][^ar6]
+
+![Cadena de retroalimentación entre temperatura, evaporación, vapor y efecto invernadero](assets/tac02-slide-26-feedback-vapor.png)
+
+*Diapositiva 26. La temperatura y el vapor de agua se refuerzan mutuamente. La perturbación inicial aparece fuera del bucle.*[^moleculas]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - invernadero
+---
+> [!note] Pregunta
+> ¿Cómo afecta una nube al balance en onda corta y en onda larga?
+
+===
+
+> [!important] Respuesta
+> Refleja parte de la radiación solar y también absorbe y emite infrarrojo. El balance entre ambos efectos depende de su altura, espesor y propiedades ópticas.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - invernadero
+---
+> [!note] Pregunta
+> ¿Por qué el aumento del vapor de agua tras un calentamiento es una retroalimentación positiva?
+
+===
+
+> [!important] Respuesta
+> El calentamiento eleva la presión de vapor de saturación. Si la humedad relativa cambia poco, aumenta el vapor, que intensifica la absorción de infrarrojo y amplifica el calentamiento.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - invernadero
+---
+> [!note] Pregunta
+> ¿Qué diferencia hay entre el ajuste atmosférico del $\mathrm{CO_2}$ y el del $\mathrm{CH_4}$?
+
+===
+
+> [!important] Respuesta
+> El exceso de $\mathrm{CO_2}$ se intercambia con varios reservorios en escalas diversas y una parte persiste durante mucho tiempo. La eliminación de $\mathrm{CH_4}$ por $\mathrm{OH}$ le da una vida del orden de una década.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - invernadero
+---
+> [!note] Pregunta
+> ¿Qué paso permite formar ozono estratosférico a partir de $\mathrm O_2$?
+
+===
+
+> [!important] Respuesta
+> La radiación UV disocia $\mathrm O_2$. Luego $\mathrm O+\mathrm O_2+M\to\mathrm O_3+M$, donde $M$ retira el exceso de energía.
+```
 
 ### Forzamiento radiativo
 
-> [!definicion] Forzamiento radiativo
-> El **forzamiento radiativo** expresa un cambio impuesto al balance de energía radiativa del sistema climático, medido como flujo por unidad de superficie, en $\mathrm{W\,m^{-2}}$. En la convención usada por el material, un forzamiento positivo favorece el calentamiento y uno negativo favorece el enfriamiento. La respuesta de la temperatura puede retrasarse mientras el sistema acumula o redistribuye energía. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 13–14, fig. 2.9); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 19–24, 59).
+En el tope de la atmósfera, el flujo neto entrante se obtiene restando al solar absorbido el infrarrojo que sale. Un **forzamiento radiativo** cuantifica cuánto cambia ese flujo neto por una perturbación, con una convención que fija qué ajustes se cuentan. Se mide en $\mathrm{W\,m^{-2}}$. Si al aumentar un gas de efecto invernadero inicialmente sale menos infrarrojo, el flujo neto gana un término positivo. Durante el reajuste, el calentamiento eleva la emisión y tiende a cerrar el desequilibrio. Se llama **forzamiento radiativo efectivo** al que incluye los ajustes rápidos y separa el efecto del cambio en la temperatura superficial global.[^forzamiento][^ar6]
 
-Las figuras de forzamiento reproducidas en el PDF proceden de informes IPCC antiguos, en particular de 2007; las diapositivas comparan gráficos de 2001, 2007, 2014 y 2021. En los gráficos se muestran barras de incertidumbre y una evolución temporal de la contribución de gases. El rango de error es especialmente amplio para aerosoles. Las cifras históricas de esas figuras sirven para interpretar el concepto y la incertidumbre; no son una tabla de valores actuales. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 14, fig. 2.9); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 19–24, 59).
+![Barras históricas de forzamiento por agente y evolución del forzamiento de gases desde 1980](assets/tac02-fig-2-09-forzamiento.png)
+
+*Figura 2.9. A la izquierda, componentes positivos y negativos con sus barras de incertidumbre. A la derecha, evolución del forzamiento de gases bien mezclados desde 1980 en el conjunto histórico del material.*[^forzamiento]
+
+![Forzamiento efectivo y contribuciones a la temperatura por componentes de emisión en AR6](assets/tac02-slide-23-ar6.png)
+
+*Diapositiva 23. Comparación de cambios entre 1750 y 2019. El panel izquierdo está en $\mathrm{W\,m^{-2}}$ y el derecho en °C. Las barras expresan magnitudes físicas distintas. Las diapositivas 19–24 reúnen evaluaciones de 2001, 2007, 2014 y 2021 con métodos y periodos propios.*[^forzamiento][^ar6-ts]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> ¿Qué significa un forzamiento radiativo positivo con la convención de flujo neto hacia la Tierra?
+
+===
+
+> [!important] Respuesta
+> La perturbación aumenta la energía neta recibida por unidad de área en el tope de la atmósfera antes de la respuesta térmica global. Por ejemplo, puede reducir el infrarrojo saliente.
+```
 
 ## El presupuesto energético de la Tierra
 
 ### Un ejemplo con cien unidades
 
-Para leer el diagrama docente, imagina que el flujo solar medio entrante vale 100 unidades. Las unidades son arbitrarias: sirven para seguir la energía, no corresponden a $100\ \mathrm{W\,m^{-2}}$.
+En la figura 2.6 entran cien unidades de radiación solar. En el lado izquierdo, 33 vuelven al espacio, 22 quedan absorbidas en la atmósfera y 45 llegan a la superficie y se absorben allí. En el lado derecho aparecen los intercambios infrarrojos. Para que las cuentas salgan hay que decidir dónde trazamos el límite. Desde el espacio vemos los flujos que cruzan el tope. Junto al suelo contamos también los que circulan entre la superficie y el aire.[^presupuesto]
 
-| Trayecto de onda corta | Unidades |
-|---|---:|
-| Radiación solar entrante | 100 |
-| Reflejada al espacio por la atmósfera y las nubes | 26 |
-| Reflejada al espacio por la superficie | 7 |
-| Absorbida por la atmósfera | 22 |
-| Absorbida por el suelo | 45 |
+![Presupuesto de cien unidades de radiación solar y flujos infrarrojos y no radiativos](assets/tac02-fig-2-06-presupuesto.png)
 
-Así, 33 unidades vuelven al espacio por reflexión y 67 son absorbidas en el sistema Tierra: 22 por la atmósfera y 45 por la superficie. El balance radiativo en el techo de la atmósfera (TOA) se cierra si el planeta emite 67 unidades de radiación térmica al espacio:
+*Figura 2.6. Presupuesto medio anual de Trigo normalizado a 100 unidades solares incidentes. Las flechas de ida y vuelta entre suelo y atmósfera se cuentan al estudiar cada componente. La flecha de convección y evaporación reúne 30 unidades.*[^presupuesto]
 
-$$
-100-(26+7)-67=0.
-$$
+| Región | Entradas | Salidas en el esquema |
+|---|---|---|
+| Planeta entero | 100 de onda corta | 33 reflejadas y 67 de infrarrojo |
+| Superficie | 45 de onda corta absorbida y 98 de infrarrojo atmosférico | 113 de infrarrojo y 30 de calor latente y sensible |
+| Atmósfera | 22 de onda corta, 113 de infrarrojo superficial y 30 de calor no radiativo | 98 de infrarrojo hacia abajo y 67 hacia el espacio |
 
-En el desglose dibujado, 47 unidades se dispersan en las nubes: 26 vuelven al espacio y 21 se reenvían hacia el suelo. Otras 31 llegan directamente a la superficie; de estas, 24 se absorben y 7 se reflejan. Así, la superficie absorbe $21+24=45$ unidades y refleja otras 7. Junto con las 26 reflejadas por la atmósfera y las nubes, la reflexión total es 33. La atmósfera absorbe las 22 restantes. En el intercambio infrarrojo del esquema, el suelo emite 113 unidades; la atmósfera devuelve 98 hacia la superficie. El suelo absorbe además 45 unidades solares. Su presupuesto queda
+En el tope, $100-33-67=0$. En el suelo, $45+98-113=30$. La superficie pierde esas 30 unidades por dos vías. En el **flujo de calor latente**, el agua necesita energía para evaporarse y se la lleva del suelo o del océano. En el **flujo de calor sensible**, se transfiere energía por la diferencia de temperatura entre la superficie y el aire, sobre todo mediante la mezcla turbulenta. El balance planetario puede cerrarse por radiación aunque el de la superficie necesite transporte de calor. La cifra $113>100$ es un flujo bruto interno. La atmósfera aporta 98 unidades a ese mismo presupuesto superficial.[^presupuesto][^nasa-budget]
 
-$$
-45+98=113+30.
-$$
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> En el presupuesto de 100 unidades, ¿por qué la superficie puede emitir 113 unidades infrarrojas?
 
-La superficie recibe 143 unidades y pierde 113 por radiación infrarroja y 30 por vías no radiativas. Esas 30 unidades representan sobre todo calor latente asociado a evaporación y, en menor medida, calor sensible transferido por convección. El suelo no está en equilibrio radiativo por sí solo, aunque el sistema global sí cierra su balance en el modelo. La imagen muestra flechas para distinguir la radiación solar, la emisión infrarroja y el flujo no radiativo; leer los números como una sola suma sin seguir su destino confunde los balances de superficie y planeta. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 9–10, fig. 2.6); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 30).
+===
 
-El efecto invernadero es el aumento de la temperatura superficial que resulta de la absorción y emisión atmosférica de radiación infrarroja. La expresión histórica funciona como imagen, pero una estufa real también limita el movimiento del aire mediante sus paredes; la atmósfera no es una cubierta sólida. Por eso el mecanismo físico relevante aquí es radiativo, acompañado en la atmósfera real por convección y cambios de fase del agua. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 10); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 27, 30).
+> [!important] Respuesta
+> La superficie recibe 45 de onda corta absorbida y 98 de infrarrojo atmosférico. Parte de la energía se intercambia internamente entre superficie y atmósfera. Al espacio salen 67 unidades térmicas en el esquema.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> ¿Qué cierra el excedente radiativo de 30 unidades en la superficie?
+
+===
+
+> [!important] Respuesta
+> Los flujos no radiativos de calor latente y sensible. El excedente se obtiene de $45+98-113=30$.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - balance
+---
+> [!note] Pregunta
+> ¿Qué diferencia hay entre calor sensible y latente en el presupuesto superficial?
+
+===
+
+> [!important] Respuesta
+> El sensible se transfiere asociado a una diferencia de temperatura. El latente va ligado a un cambio de fase, como la energía que retira la evaporación del agua.
+```
+
+#### Vídeo de estudio · Presupuesto y forzamiento
+
+- [Earth’s Energy Budget Model](https://www.youtube.com/watch?v=aH98YVwvrl0), My NASA Data. Sigue las flechas de entrada y salida en el límite del planeta y compáralas con las flechas internas de la figura 2.6.[^video-balance]
 
 ## Modelos radiativos de capas atmosféricas
 
-Los modelos de capas sustituyen la atmósfera continua por una o dos capas uniformes. Son ejercicios de contabilidad de flujos. En todos, $F$ representa la radiación solar global media absorbida por unidad de superficie, en $\mathrm{W\,m^{-2}}$; $T_s$ es la temperatura superficial; y la emisión de cada cuerpo negro es $\sigma T^4$. La energía solar se supone transparente a las capas y la radiación infrarroja se trata según la opacidad asignada. El modelo no incluye transporte convectivo, calor latente ni variación espectral detallada.
+En un modelo de capas conviene dibujar primero lo que vería un observador desde el espacio. Esa salida determina $T_e$. Después bajamos por el esquema y completamos las flechas que faltan hasta llegar al suelo. Tomamos una superficie negra en infrarrojo, capas isotermas, flujo solar absorbido $Q=S_d(1-\alpha_p)/4$ íntegramente en el suelo y equilibrio sin flujos de calor sensible o latente. El albedo se aplica antes de repartir los flujos. Cada cara de una capa emite hacia su propio hemisferio.[^capa-opaca][^capas-slides]
 
 ### Una capa completamente opaca al infrarrojo
 
-> [!definicion] Modelo de una capa opaca
-> El modelo de una capa opaca supone una superficie que absorbe radiación terrestre como cuerpo negro y una capa atmosférica transparente a la radiación solar, pero que absorbe toda la radiación infrarroja emitida por la superficie. La capa emite como cuerpo negro hacia arriba y hacia abajo, con la misma temperatura $T_a$. La radiación que escapa al espacio procede de la capa. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 14–15, fig. 2.10); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 31–34).
+La capa, a temperatura $T_a$, absorbe todo el infrarrojo que emite el suelo a $T_s$. Su emisividad infrarroja también vale uno, de modo que emite $\sigma T_a^4$ por arriba y la misma cantidad por abajo. Desde fuera del sistema solo se ve la cara superior de la capa. De ahí sale el primero de los balances.[^capa-opaca]
 
-El equilibrio en el techo de la atmósfera exige que el flujo solar absorbido iguale la emisión ascendente de la capa:
+![Una capa opaca con flechas de radiación solar, emisión atmosférica y emisión superficial](assets/tac02-fig-2-10-opaca.png)
 
-$$
-F=\frac{(1-\alpha_p)S_0}{4}=\sigma T_a^4=\sigma T_e^4.
-$$
-
-Por tanto, $T_a=T_e$. La capa absorbe la emisión infrarroja superficial $\sigma T_s^4$ y emite la misma cantidad hacia cada lado. Su balance es
+*Figura 2.10. La onda corta absorbida llega al suelo. En infrarrojo, la capa absorbe toda la emisión superficial y emite por las dos caras.*[^capa-opaca]
 
 $$
-\sigma T_s^4=2\sigma T_a^4=2F.
+Q=\sigma T_a^4=\sigma T_e^4
+\quad\text{(tope)}.
+\tag{2.9}
 $$
 
-En la superficie también debe cumplirse el balance: recibe $F$ de radiación solar y $F$ de infrarrojo descendente, y emite $2F$. De aquí,
+Dentro de la capa, la emisión de las dos caras suma lo que recibe del suelo, $\sigma T_s^4=2\sigma T_a^4$.
+
+En el suelo se suman $Q$ y la flecha que baja de la capa. Como ambos flujos valen $\sigma T_e^4$, la emisión superficial tiene que ser el doble de la que sale al espacio.[^capa-opaca]
 
 $$
-T_s=2^{1/4}T_e\approx1{,}19T_e.
+Q+\sigma T_a^4=\sigma T_s^4.
+\tag{2.10}
+$$
+$$
+T_a=T_e,\qquad T_s=2^{1/4}T_e.
+\tag{2.11}
 $$
 
-Si $T_e=255\ \mathrm K$, el modelo da $T_s\approx303\ \mathrm K$. El resultado supera los 288 K que el capítulo atribuye a la temperatura media superficial observada. La diferencia indica las limitaciones del modelo: supone absorción infrarroja total, ignora que parte de la radiación escapa por la ventana atmosférica, omite que la atmósfera y las nubes absorben radiación solar y no permite que la superficie pierda energía por evaporación o calor sensible. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 14–15, ecs. 2.9–2.11); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 31–34).
+Para la Tierra idealizada con $T_e\simeq255\ \mathrm K$, este esquema da $T_s\simeq303\ \mathrm K$. En el presupuesto anterior una parte de la luz solar se absorbía en el aire y el suelo perdía energía por evaporación y calor sensible. También vimos una ventana infrarroja que una capa totalmente opaca deja fuera. Cada uno de esos mecanismos ayuda a entender de dónde viene la diferencia con los $288\ \mathrm K$ observados.[^capa-opaca][^presupuesto]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> ¿Qué ve el espacio en un modelo de una capa completamente opaca al infrarrojo?
+
+===
+
+> [!important] Respuesta
+> Solo la radiación que emite hacia arriba la capa. Al imponer $\sigma T_a^4=Q=\sigma T_e^4$, resulta $T_a=T_e$.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> ¿De dónde sale el $2^{1/4}$ en la temperatura del suelo de una capa opaca?
+
+===
+
+> [!important] Respuesta
+> El suelo absorbe $Q$ del Sol y $Q$ de la emisión descendente de la capa. En equilibrio emite $2Q=2\sigma T_e^4$ y toma la raíz cuarta.
+```
 
 ### Dos capas completamente opacas
 
-> [!definicion] Modelo de dos capas opacas
-> Se divide la atmósfera en una capa inferior de temperatura $T_1$ y otra superior de temperatura $T_2$. Ambas son transparentes a la radiación solar, opacas al infrarrojo y emiten como cuerpos negros hacia arriba y hacia abajo. En equilibrio, la capa superior emite al espacio el flujo $F$. [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 35–36).
+Sea $A$ la capa superior y $B$ la capa inferior, como en la diapositiva 35. El espacio sigue recibiendo radiación de una sola cara, ahora la de $A$. Debajo, $A$ emite igual hacia arriba y hacia abajo. Para sostener esas dos flechas debe recibir $2Q$ desde $B$. El suelo recibe $Q$ del Sol y $2Q$ de $B$, así que emite $3Q$.[^capas-slides]
 
-El balance de la capa superior da $\sigma T_2^4=F$, porque su emisión ascendente es la que sale al espacio. Por tanto, $T_2=T_e$. La capa inferior tiene $\sigma T_1^4=2F$, así que $T_1=2^{1/4}T_e$. Emite $2F$ hacia arriba y $2F$ hacia abajo. Absorbe $3F$ desde la superficie y $F$ que recibe desde arriba, de modo que su emisión total, $4F$, cierra su balance. La superficie absorbe el flujo solar $F$ y el infrarrojo descendente de la capa inferior, $2F$. Por tanto, la superficie tiene $T_s^4=3T_e^4$ y las temperaturas satisfacen $T_s>T_1>T_2=T_e$. Su balance es
+![Esquema de dos capas opacas con flujos Q, 2Q y 3Q entre el suelo, el aire y el espacio](assets/tac02-dos-capas.svg)
+
+*Balance de dos capas. Las flechas naranjas representan onda corta absorbida y las rojas, infrarrojo. Cada flecha infrarroja termina en la primera capa opaca que encuentra, en el suelo o en el espacio.* [Dibujo editable](assets/tac02-dos-capas.excalidraw.md).[^capas-slides]
 
 $$
-\sigma T_s^4=F+2F=3F,
-\qquad
-T_s=3^{1/4}T_e.
+\begin{aligned}
+\text{Tope:}\qquad &Q=\sigma T_A^4.\\
+\text{Capa }A:\qquad &\sigma T_B^4=2\sigma T_A^4.\\
+\text{Capa }B:\qquad &\sigma T_s^4+\sigma T_A^4=2\sigma T_B^4.\\
+\text{Suelo:}\qquad &Q+\sigma T_B^4=\sigma T_s^4.
+\end{aligned}
 $$
 
-Al aumentar el número de capas opacas, aumenta la temperatura superficial que necesita el modelo para que el flujo que escapa al espacio siga siendo $F$. Es una consecuencia de las hipótesis de capas negras y equilibrio radiativo, no una regla para convertir una concentración de gas en una temperatura real. [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 35–36).
+Lo que cambia es el flujo entre niveles. La salida al espacio sigue siendo $Q$. Las temperaturas son $T_A=T_e$, $T_B=2^{1/4}T_e$ y $T_s=3^{1/4}T_e$. Con $Q=238\ \mathrm{W\,m^{-2}}$ resultan, aproximadamente, 255 K, 303 K y 335 K. En la capa $B$ podemos comprobar el resultado sin recalcular ninguna temperatura. Entran $3Q$ desde abajo y $Q$ desde arriba. Salen $2Q$ por cada cara.[^capas-slides]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> ¿Cómo puedes reconstruir los flujos de emisión de dos capas opacas a partir de $Q$?
+
+===
+
+> [!important] Respuesta
+> Desde el espacio fijas $F_A=Q$. El balance de la capa superior exige $F_B=2Q$. El suelo recibe $Q+F_B$ y emite $3Q$. Cada flujo atmosférico se da por cara.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> En el modelo de dos capas completamente opacas, ¿cuáles son las temperaturas en términos de $T_e$?
+
+===
+
+> [!important] Respuesta
+> De arriba abajo, $T_A=T_e$, $T_B=2^{1/4}T_e$ y $T_s=3^{1/4}T_e$.
+```
 
 ### Una capa parcialmente opaca al infrarrojo
 
-El modelo parcial conserva la atmósfera transparente a la radiación solar, pero deja que una fracción del infrarrojo superficial atraviese la capa. Sea $a$ la absorptividad infrarroja, con $0\leq a\leq1$, y sea $\varepsilon=a$ la emisividad de la capa, como supone el modelo docente. La fracción transmitida es $1-a$. La superficie tiene temperatura $T_s$ y la capa, $T_a$.
+Podemos reabrir una salida directa desde el suelo permitiendo que una fracción de su infrarrojo atraviese la capa. Llamemos $a$ a la fracción absorbida, con $0<a\leq1$. La capa gris supone un $a$ constante en la banda térmica y no refleja infrarrojo. La transmisión vale $1-a$ y la emisividad térmica $\varepsilon=a$. Esa igualdad, en este modelo, expresa la ley de Kirchhoff. Una capa que absorbe solo una parte del infrarrojo también emite una fracción del flujo de un cuerpo negro a su temperatura.[^capa-parcial]
 
-> [!definicion] Modelo de una capa parcialmente opaca
-> En este modelo, la radiación infrarroja que llega al techo de la atmósfera es la suma de la parte superficial transmitida, $(1-a)\sigma T_s^4$, y la emisión ascendente de la capa, $a\sigma T_a^4$. La capa absorbe $a\sigma T_s^4$ desde la superficie y emite $a\sigma T_a^4$ en cada dirección. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 15–17, fig. 2.11, ecs. 2.12–2.15); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 37–39).
+![Capa semitransparente que deja pasar parte de la emisión térmica del suelo](assets/tac02-fig-2-11-parcial.png)
 
-El balance de la capa es
-
-$$
-a\sigma T_s^4=2a\sigma T_a^4.
-$$
-
-Para $a>0$ podemos dividir por $a\sigma$ y obtener $T_s^4=2T_a^4$. El balance en la superficie y el balance de salida TOA son, respectivamente,
+*Figura 2.11. Por el tope salen dos flechas distintas. Una empieza en el suelo y atraviesa la capa. La otra sale de la cara superior de la capa.*[^capa-parcial]
 
 $$
-F+a\sigma T_a^4=\sigma T_s^4,
-\qquad
-F=(1-a)\sigma T_s^4+a\sigma T_a^4.
+Q=(1-a)\sigma T_s^4+a\sigma T_a^4
+\quad\text{(tope)}.
+\tag{2.12}
 $$
 
-Usando $F=\sigma T_e^4$ y la relación $T_s^4=2T_a^4$,
+La capa absorbe $a\sigma T_s^4$ y emite $a\sigma T_a^4$ por cada cara. Por tanto, para $a>0$, el balance de la capa permite cancelar $a\sigma$ y da $T_s^4=2T_a^4$. En el suelo entran la onda corta absorbida y el infrarrojo descendente.[^capa-parcial]
 
 $$
-(2-a)\sigma T_a^4=F,
-\qquad
+Q+a\sigma T_a^4=\sigma T_s^4
+\quad\text{(suelo)}.
+\tag{2.13}
+$$
+
+Si sustituimos $T_s^4=2T_a^4$ en el balance del suelo, queda $Q=(2-a)\sigma T_a^4$. Como $\sigma T_e^4=Q$, resulta
+$$
 T_a=\left(\frac{1}{2-a}\right)^{1/4}T_e,
-\qquad
+\tag{2.14}
+$$
+$$
 T_s=\left(\frac{2}{2-a}\right)^{1/4}T_e.
+\tag{2.15}
 $$
 
-Para $T_e=255\ \mathrm K$ y $a=0{,}8$, el modelo da $T_a\approx244\ \mathrm K$ y $T_s\approx290\ \mathrm K$. Para $a=0{,}9$, da aproximadamente $T_a\approx249\ \mathrm K$ y $T_s\approx296\ \mathrm K$, en concordancia con las diapositivas. Cuando $a=1$, se recupera el modelo totalmente opaco: $T_s=2^{1/4}T_e$. [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 38–39).
+> [!attention] Qué ocurre en los extremos
+> Con $a=1$ recuperamos la capa opaca. Con $a=0$ el suelo emite directamente al espacio y $T_s=T_e$. En ese punto el balance radiativo de la capa es $0=0$ y deja libre $T_a$. El valor límite de (2.14) al acercarse a cero describe capas con $a>0$ arbitrariamente pequeño.[^capa-parcial]
 
-El límite $a=0$ requiere cuidado. La fórmula superficial sí tiende a $T_s=T_e$, pues no hay absorción infrarroja atmosférica. Pero el balance de la capa se convierte en $0=0$: una capa transparente no intercambia radiación y su temperatura $T_a$ queda indeterminada por este modelo. La expresión algebraica para $T_a$ al tomar el límite $a\to0^+$ no describe una temperatura física determinada en $a=0$. Esta salvedad corrige la lectura literal de la diapositiva 39. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 15–17); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 37–39).
+Con $Q=238\ \mathrm{W\,m^{-2}}$, pasar de $a=0{,}8$ a $a=0{,}9$ eleva $T_s$ de $289{,}2$ a $295{,}6\ \mathrm K$ con las constantes indicadas. Las diapositivas dan aproximadamente 290 y 296 K. En ambos casos la salida vuelve a ser $Q$ al finalizar el reajuste. Cambia la fracción que llega directamente del suelo y la que emite la capa.[^capa-parcial][^capas-slides][^serie]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> ¿Qué dos flujos llegan al espacio si la capa absorbe una fracción $a$ del infrarrojo?
+
+===
+
+> [!important] Respuesta
+> $(1-a)\sigma T_s^4$ sale directamente de la superficie y $a\sigma T_a^4$ lo emite hacia arriba la capa.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> ¿Cuándo se puede cancelar $a$ en el balance de una capa gris y qué se obtiene?
+
+===
+
+> [!important] Respuesta
+> Cuando $a>0$. De $a\sigma T_s^4=2a\sigma T_a^4$ se obtiene $T_s^4=2T_a^4$.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> ¿Qué temperaturas fija el modelo si la capa tiene $a=0$?
+
+===
+
+> [!important] Respuesta
+> Fija $T_s=T_e$. La capa desacoplada tiene balance $0=0$ y su $T_a$ queda indeterminada.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> Con $T_e$ fijo, ¿cómo cambia $T_s$ si aumenta $a$ en el modelo gris?
+
+===
+
+> [!important] Respuesta
+> Aumenta porque $T_s=T_e[2/(2-a)]^{1/4}$. Tras el reajuste el flujo saliente en el tope vuelve a ser $\sigma T_e^4$.
+```
+
+### Reajuste después de una perturbación
+
+Las diapositivas 33 y 34 añaden al esquema una pregunta temporal. Si una capa que absorbe infrarrojo se introduce de golpe sobre un planeta en equilibrio, el flujo saliente cae inicialmente. A la vez la emisión descendente aumenta lo que recibe el suelo. A medida que el sistema se calienta, crece la emisión térmica y se restablece el balance global. La curva de la diapositiva ilustra esa secuencia. El tiempo que tarda un planeta real depende de su capacidad de acumular calor, en especial la del océano.[^capas-slides][^nasa-budget]
+
+![Curva de respuesta idealizada con caída inicial de la emisión y recuperación gradual](assets/tac02-slide-34-reajuste.png)
+
+*Diapositiva 34. El flujo saliente cae en el instante de la perturbación y aumenta durante el reajuste. El eje temporal pertenece al ejemplo de la diapositiva.*[^capas-slides]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> ¿Por qué cae primero la emisión al espacio cuando se introduce una capa absorbente y luego aumenta?
+
+===
+
+> [!important] Respuesta
+> Cambia primero qué región emite hacia el espacio. El desequilibrio calienta el sistema y la emisión crece hasta restablecer el balance en el nuevo equilibrio.
+```
 
 ## Aerosoles y radiación
 
 ### Qué es un aerosol y de dónde procede
 
+Cuando rompe una ola, entran gotas de agua salada en el aire. Si parte del agua se evapora quedan partículas de sal. Un viento fuerte puede levantar polvo del suelo por un proceso parecido en lo esencial. En ambos casos las partículas ya se incorporan como tales. Hay otra vía que empieza con un gas, como el dióxido de azufre, y requiere reacciones y crecimiento de partículas dentro de la atmósfera. La primera vía produce **aerosoles primarios** y la segunda, **secundarios**.[^aerosoles][^particulas]
+
 > [!definicion] Aerosol
-> Un **aerosol** es un conjunto de partículas sólidas o gotas líquidas suspendidas en un gas. Su composición, tamaño, forma y altura condicionan cuánto tiempo permanece en el aire, dónde se deposita y cómo interactúa con radiación y nubes. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 17–18); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 40–48).
+> Un **aerosol** es una suspensión de partículas sólidas o gotas líquidas en un gas. Para estudiar su efecto atmosférico importan su tamaño, composición, distribución vertical y tiempo de permanencia.[^aerosoles]
 
-Los aerosoles pueden ser **primarios**, si se emiten directamente como partículas —por ejemplo, polvo levantado por erosión, sal marina o ceniza volcánica—, o **secundarios**, si se forman en la atmósfera a partir de gases mediante nucleación y crecimiento. El material distingue cuatro grupos por aspecto y tamaño aproximado:
+![Emisiones naturales de sal marina, polvo, aerosoles orgánicos y sulfatos](assets/tac02-slide-41-fuentes.png)
 
-| Grupo descrito en el curso | Estado y tamaño aproximado | Ejemplos del material |
+*Diapositiva 41. Algunas partículas se emiten directamente. Otras, como sulfatos o parte del aerosol orgánico, se forman a partir de precursores gaseosos.*[^aerosoles-slides]
+
+| Grupo | Tamaño y estado orientativos en el curso | Ejemplos |
 |---|---|---|
-| Emisiones y humos | Partículas sólidas finas; el texto cita desde 0,001 hasta 1 $\mu\mathrm m$ para emisiones y humos habitualmente menores de 10 $\mu\mathrm m$ | Combustión incompleta de carbón, petróleo o gas |
-| Polvo | Partículas sólidas, aproximadamente 1–100 $\mu\mathrm m$ | Suelo, arena, fertilizantes, carbón, cemento y polen |
-| Névoas o nieblas | Gotas líquidas menores de 10 $\mu\mathrm m$ | Gotas de agua; cuando reducen la visibilidad forman niebla |
-| Sprays | Gotas líquidas mayores de 10 $\mu\mathrm m$ | Salpicadura marina o producción humana |
+| Emisiones finas y humos | Sólidos. El curso cita $0{,}001$ a $1\ \mu\mathrm m$ para las emisiones finas y menos de $10\ \mu\mathrm m$ para humos. | Combustión incompleta de carbón, petróleo o gas. |
+| Polvo | Sólidos, aproximadamente 1–$100\ \mu\mathrm m$. | Suelo, arena, polen, carbón y cemento. |
+| Nieblas | Gotas líquidas de menos de $10\ \mu\mathrm m$ en la clasificación docente. | Gotas de agua que limitan la visibilidad. |
+| Aerosol de salpicadura (*spray*) | Gotas líquidas por encima de $10\ \mu\mathrm m$ en el esquema. | Rotura de olas o pulverización mecánica. |
 
-Los límites se solapan y las etiquetas del material responden a una clasificación didáctica, no a fronteras universales. Las diapositivas y el PDF también presentan mapas de espesor óptico de aerosoles medidos por satélite y un ejemplo de pluma de polvo transportada en altura. Esos casos muestran que la cantidad y elevación de partículas varían espacialmente; no permiten deducir por sí solos una emisión o un efecto climático numérico. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 17–18, tabla 2.3); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 40–47).
+*Clasificación orientativa de Trigo por estado, tamaño y origen. Las categorías tienen zonas de solapamiento.*[^aerosoles]
 
-El PDF atribuye cerca de tres cuartas partes de los aerosoles a fuentes naturales, como sal marina, suelo, rocas, volcanes, incendios y reacciones químicas; el resto, a fuentes humanas. Esa proporción depende del tamaño de partícula incluido, del lugar y del método de estimación. La tabla del capítulo atribuye a Raes et al. (2000) el siguiente inventario, en teragramos por año ($1\,\mathrm{Tg}=10^{12}\,\mathrm g$). Es una tabla de consulta para comparar grupos y órdenes de magnitud; al narrarla, conviene explicar su organización sin leer cada fila en voz alta:
+Trigo destaca que el salitre y el polvo aportan grandes cantidades de masa, y cita una estimación histórica de aproximadamente tres cuartas partes de origen natural. Al leer un inventario conviene distinguir la **masa emitida por año** de la **cantidad suspendida**. Las partículas pueden permanecer tiempos muy distintos en el aire, de modo que la fuente con más masa emitida no tiene por qué dominar todas las observaciones o el efecto radiativo.[^aerosoles][^particulas]
 
-| Grupo | Fracción o fuente como aparece en la tabla | Emisión (Tg/año) |
+| Grupo | Fracción o fuente | Emisión tabulada ($\mathrm{Tg\,año^{-1}}$) |
 |---|---|---:|
 | Aerosol marino | Total | 5900 |
-| Aerosol marino | 0–2 $\mu\mathrm m$ | 82,1 |
-| Aerosol marino | 2–20 $\mu\mathrm m$ | 2460 |
-| Polvo del suelo | menor de 1 $\mu\mathrm m$ | 250 |
-| Polvo del suelo | 1–10 $\mu\mathrm m$ | 1000 |
-| Polvo del suelo | 0,2–2 $\mu\mathrm m$ | 250 |
-| Polvo del suelo | 2–20 $\mu\mathrm m$ | 4875 |
+| Aerosol marino | 0–$2\ \mu\mathrm m$ | 82,1 |
+| Aerosol marino | 2–$20\ \mu\mathrm m$ | 2460 |
+| Polvo del suelo | Menor de $1\ \mu\mathrm m$ | 250 |
+| Polvo del suelo | 1–$10\ \mu\mathrm m$ | 1000 |
+| Polvo del suelo | 0,2–$2\ \mu\mathrm m$ | 250 |
+| Polvo del suelo | 2–$20\ \mu\mathrm m$ | 4875 |
 | Carbono orgánico | Total | 69 |
 | Carbono orgánico | Quema de biomasa | 54,3 |
 | Carbono orgánico | Combustibles fósiles | 28,8 |
@@ -404,120 +1092,388 @@ El PDF atribuye cerca de tres cuartas partes de los aerosoles a fuentes naturale
 | Carbono elemental | Quema de biomasa | 5,6 |
 | Carbono elemental | Combustibles fósiles | 6,6 |
 | Sulfato (como $\mathrm{H_2SO_4}$) | Total | 150 |
-| Sulfato (como $\mathrm{H_2SO_4}$) | Natural | 32 |
-| Sulfato (como $\mathrm{H_2SO_4}$) | Antropogénico | 111 |
-| Nitrato | Total | 11,3 |
-| Amonio | Total | 33,6 |
+| Sulfato | Natural | 32 |
+| Sulfato | Antropogénico | 111 |
+| Nitrato | — | 11,3 |
+| Amoníaco (rótulo del apunte) | — | 33,6 |
 
-Varios renglones no cierran aritméticamente: por ejemplo, las emisiones por tamaño de polvo superan el total general, y las fuentes de carbono orgánico superan el subtotal indicado. El total de aerosol marino tampoco concuerda con los dos intervalos de tamaño que se listan. Se reproduce la tabla para preservar el registro docente y se señalan estas incoherencias; sus números no deben emplearse en cálculos ni como inventario actual. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 18, tabla 2.3).
+*Tabla 2.3. Inventario histórico reproducido por Trigo y atribuido a Raes et al. (2000), con $1\ \mathrm{Tg}=10^{12}\ \mathrm g$. Algunos tamaños de polvo se solapan y hay desajustes entre totales y subtotales, entre ellos el de carbono orgánico. La categoría de carbono elemental agrupa productos carbonosos de la combustión incompleta. La tabla sirve para comparar órdenes de magnitud, con cautela al sumar sus filas.*[^aerosoles]
 
-El tiempo de residencia atmosférico típico citado es de unos días a una semana. Durante ese tiempo las partículas pueden coagularse, condensar material, evaporarse o reaccionar químicamente dentro de las nubes. La deposición seca ocurre por sedimentación y difusión; la deposición húmeda, por precipitación. Como muchas partículas se eliminan pronto, sus efectos suelen ser más intensos cerca de las fuentes, aunque algunas plumas pueden transportarse lejos y en altura. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 18); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 48).
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Qué diferencia a un aerosol primario de uno secundario?
+
+===
+
+> [!important] Respuesta
+> El primario se emite como partícula o gota. El secundario se forma en el aire a partir de precursores gaseosos, por reacciones, nucleación o crecimiento de partículas.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Por qué un inventario de emisiones en Tg por año no determina por sí solo cuántas partículas permanecen en el aire?
+
+===
+
+> [!important] Respuesta
+> El inventario mide masa emitida por tiempo. La carga suspendida también depende del transporte y de la rapidez con que las partículas se eliminan.
+```
+
+#### Tiempo de residencia y transporte
+
+El **tiempo de residencia** es la escala media durante la cual una partícula permanece suspendida antes de ser retirada. En una estimación estacionaria se puede dividir la masa suspendida por la tasa a la que se deposita. Para muchos aerosoles troposféricos son unos días o una semana. En ese intervalo las partículas pueden coagular, evaporarse, crecer por condensación o reaccionar dentro de una nube. La **deposición seca** incluye la sedimentación y la transferencia a superficies. La **húmeda** ocurre cuando la precipitación arrastra partículas dentro de una nube o las recoge al caer. A mayor altura, con menor frecuencia de lavado, algunas plumas recorren distancias mucho mayores. Los [[Física/Grado/1º/Terra, Ambiente e Clima/wiki/Aerosoles volcánicos estratosféricos|aerosoles volcánicos estratosféricos]] muestran ese extremo.[^aerosoles][^particulas]
+
+![Espesor óptico de aerosoles a 550 nm y muestras regionales de contribuciones](assets/tac02-slide-44-modis.png)
+
+*Diapositiva 44. Espesor óptico observado con MODIS a 550 nm. Es una medida adimensional de la atenuación óptica integrada en la columna, no un mapa directo de masa emitida. Los mapas de la diapositiva 45 comparan estaciones y años.*[^aerosoles-slides]
+
+![Pluma de polvo transportada desde África occidental hacia el Atlántico, vista por satélite](assets/tac02-slide-46-pluma.png)
+
+*Diapositiva 46. Observación satelital del transporte de polvo del 4 de marzo de 2004. La escena permite seguir la pluma lejos de la región donde se levantó.*[^aerosoles-slides]
+
+Las diapositivas muestran además el cielo anaranjado de Londres en octubre de 2017, bajo una mezcla de polvo y humo transportada. El color de una escena puede motivar una hipótesis sobre el aerosol presente. Para identificarlo ayudan el contexto meteorológico, la observación por satélite y el espesor óptico.[^aerosoles-slides]
+
+![Sol rojizo sobre Londres durante un episodio de polvo y humo transportados](assets/tac02-slide-47-londres.png)
+
+*Diapositiva 47. Episodio de octubre de 2017. El cambio de color ilustra cuánto puede cambiar la luz que alcanza el observador al atravesar una columna cargada de partículas.*[^aerosoles-slides]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Qué mide el tiempo de residencia de un aerosol y cómo se estima en régimen estacionario?
+
+===
+
+> [!important] Respuesta
+> La permanencia media antes de la retirada. Se estima dividiendo la masa suspendida por la tasa de retirada, con unidades de tiempo.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Qué distingue la deposición seca de la húmeda?
+
+===
+
+> [!important] Respuesta
+> La seca transfiere partículas a superficies sin precipitación, por ejemplo por sedimentación. La húmeda las retira mediante gotas o cristales y precipitación.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Qué describe un mapa de espesor óptico de aerosol a 550 nm?
+
+===
+
+> [!important] Respuesta
+> La atenuación óptica de la radiación a esa longitud de onda integrada en la columna. Es una magnitud adimensional.
+```
 
 ### Tamaño de partícula y dispersión
 
-La interacción de la luz con una partícula depende de la relación entre su radio $r$ y la longitud de onda incidente $\lambda$. Para una partícula aproximadamente esférica se define el parámetro adimensional
+Una parte de la luz que encuentra una partícula sigue hacia delante. Otra puede convertirse en energía interna por **absorción**, o cambiar de dirección por **dispersión**. En la dispersión elástica que interesa aquí, la frecuencia se conserva. Qué dirección gana más intensidad depende de lo grande que sea la partícula comparada con la onda que le llega.[^dispersion]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Qué ocurre con la energía de la luz cuando la interacción es dispersión elástica o cuando es absorción?
+
+===
+
+> [!important] Respuesta
+> En la dispersión elástica la luz cambia de dirección y conserva su frecuencia. En la absorción la energía se transfiere al material.
+```
+
+El parámetro de tamaño $x$, llamado $\alpha$ en el PDF, compara la circunferencia de una esfera de radio $r$ con la longitud de onda $\lambda$. Si el ejercicio da un diámetro $D$, entonces $r=D/2$. Basta usar la misma unidad de longitud arriba y abajo.[^dispersion][^serie]
 
 $$
-x=\frac{2\pi r}{\lambda}.
+x=\frac{2\pi r}{\lambda}=\frac{\pi D}{\lambda}.
+\tag{2.16}
 $$
 
-El factor $2\pi r$ compara la circunferencia de la partícula con una longitud de onda. En la gráfica del curso, los ejes son logarítmicos: al desplazarse en diagonal se mantiene aproximadamente constante el valor de $x$. Se distinguen tres regímenes:
+![Regímenes de dispersión según la longitud de onda y el radio de las partículas](assets/tac02-fig-2-12-regimenes.png)
 
-| Régimen | Relación orientativa | Interacción y ejemplo |
+*Figura 2.12. Ambos ejes son logarítmicos. Las rectas oblicuas unen combinaciones de radio y longitud de onda con el mismo $x$. El gráfico de Trigo marca $x\gtrsim50$ como orientación para la aproximación de óptica geométrica.*[^dispersion]
+
+| Régimen | Parámetro de tamaño | Cómo se reconoce |
 |---|---|---|
-| Rayleigh | $r\ll\lambda$ ($x\ll1$) | Dispersión por moléculas y partículas muy pequeñas; favorece longitudes de onda cortas |
-| Mie | $r\sim\lambda$ ($x$ del orden de 1) | Dispersión por aerosoles de tamaño comparable a la longitud de onda; suele ser más intensa hacia delante |
-| Óptica geométrica | $r\gg\lambda$ ($x\gg1$; el esquema sitúa el dominio claro por encima de decenas) | Reflexión y refracción, como aproximación para partículas mucho mayores que la onda |
+| Rayleigh | $x\ll1$ | Las moléculas del aire dispersan con más eficacia las longitudes de onda cortas. |
+| Mie | $x$ del orden de 1 y alrededores | Las partículas esféricas de tamaño comparable a $\lambda$ pueden dispersar preferentemente hacia delante. La selectividad espectral depende del tamaño y la composición. |
+| Óptica geométrica | $x\gg1$ | En gotas grandes pueden distinguirse rayos, con reflexión y refracción. La difracción también contribuye cerca de la dirección de avance. |
 
-El régimen de Rayleigh produce una intensidad dispersada que, en las condiciones del modelo, varía aproximadamente como $\lambda^{-4}$. Para comparar luz azul de 490 nm con luz roja de 700 nm,
+*Regímenes del curso. La teoría de Mie para esferas es más general que el intervalo intermedio al que se da ese nombre en la clasificación.*[^dispersion]
 
-$$
-\frac{I_{490}}{I_{700}}\approx\left(\frac{700}{490}\right)^4\approx4{,}16.
-$$
+![Patrones de dispersión para moléculas y esferas de distinto tamaño](assets/tac02-slide-53-mie.png)
 
-El texto y las diapositivas dan 9,4 para esa comparación; esa cifra no se obtiene de la relación $\lambda^{-4}$ con 490 nm y 700 nm. Debe leerse como una errata aritmética del material. La dependencia cualitativa sí explica que la luz azul se disperse más que la roja y que el cielo se vea azul. Cerca del Sol, la luz que llega directamente ha perdido parte de las longitudes cortas por dispersión, de modo que el disco solar y el cielo próximo pueden verse rojizos; sin atmósfera, el cielo aparecería negro. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 19–20, ecs. 2.16 y fig. 2.13); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 49–57).
+*Diapositiva 53. El lóbulo hacia delante crece en los ejemplos de Mie. La flecha de entrada permite reconocer el sentido de propagación.*[^dispersion-slides]
 
-El PDF llama «ley de Rayleigh–Jeans» a la dependencia $\lambda^{-4}$. Esa denominación es incorrecta: se trata de la dispersión de Rayleigh; la ley de Rayleigh–Jeans nombra una aproximación clásica al espectro de radiación de cuerpo negro. Se mantiene aquí el resultado físico con su nombre correcto. [3](https://farside.ph.utexas.edu/teaching/jk1/lectures/node108.html); [4](https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation).
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Cómo calculas el parámetro de tamaño si te dan el diámetro, y qué unidades tiene?
 
-Cuando $r$ es comparable a $\lambda$, el régimen de Mie describe la dispersión por partículas esféricas de tamaño mayor. Las gotas de nube del orden de decenas de micrómetros dispersan todos los colores visibles de forma relativamente parecida, y por eso las nubes suelen verse blancas. En una nube más gruesa, menos luz atraviesa el conjunto y su base puede verse oscura. Para partículas mucho mayores que la longitud de onda, la descripción mediante rayos de la óptica geométrica resulta útil. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 19–20, fig. 2.12); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 53–57).
+===
+
+> [!important] Respuesta
+> Se usa $x=\pi D/\lambda$, equivalente a $2\pi r/\lambda$. $D$ y $\lambda$ deben expresarse en las mismas unidades. El cociente es adimensional.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Qué régimen esperas si el parámetro de tamaño $x$ es mucho menor que uno y cuál si es mucho mayor?
+
+===
+
+> [!important] Respuesta
+> Con $x\ll1$ se aplica Rayleigh. Con $x\gg1$ se puede usar la aproximación de óptica geométrica. Cuando $x$ es del orden de uno se usa el cálculo de Mie para esferas.
+```
+
+En el régimen de **Rayleigh**, para la misma iluminación incidente y en condiciones comparables, la dispersión varía aproximadamente como $\lambda^{-4}$. Fuera de la dirección del Sol, parte de la luz que vemos ha sido desviada hacia nosotros. El azul se dispersa con más eficiencia. Por eso el cielo despejado tiene ese color. Al atardecer la luz directa recorre más aire, pierde una fracción mayor de las longitudes de onda cortas y llega enriquecida en rojos. En nubes, gotas del orden de 10–$20\ \mu\mathrm m$ dispersan el visible con poca selectividad. Una nube gruesa puede verse oscura desde abajo porque poca luz alcanza su base.[^dispersion][^rayleigh]
+
+![Bandas del espectro visible con sus colores y longitudes de onda](assets/tac02-fig-2-13-visible.png)
+
+*Figura 2.13. El azul del ejemplo de Trigo está cerca de 490 nm y el rojo cerca de 700 nm. El porcentaje de luz dispersada también depende de la iluminación y la geometría.*[^dispersion]
+
+> [!attention] Cociente de Rayleigh en la diapositiva 52
+> Para los valores que da el enunciado, $I_{490}/I_{700}=(700/490)^4\simeq4{,}16$. Tanto el PDF como la diapositiva imprimen $9{,}4$. La dependencia $\lambda^{-4}$ es la de la dispersión de Rayleigh. Rayleigh–Jeans da la aproximación clásica al espectro de cuerpo negro a longitudes de onda largas.[^dispersion][^dispersion-slides][^rayleigh][^openstax]
+
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Por qué cambia de azul el cielo a rojizo el haz solar directo al atardecer?
+
+===
+
+> [!important] Respuesta
+> Fuera del haz, la luz que llega al ojo está enriquecida en longitudes de onda cortas porque se dispersan mucho. En el haz que atraviesa mucha atmósfera ocurre la pérdida correspondiente, por lo que predominan las longitudes de onda largas.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> En el régimen de Rayleigh y con igual iluminación incidente, ¿cuánto más se dispersa a 490 nm que a 700 nm?
+
+===
+
+> [!important] Respuesta
+> El cociente es $(700/490)^4\simeq4{,}16$.
+```
 
 ### Efecto radiativo directo e indirecto
 
-Un aerosol puede dispersar radiación, absorberla o hacer ambas cosas. La dispersión solar hacia el espacio reduce la energía que llega a la superficie y tiende a enfriar. La absorción, en cambio, calienta la partícula y el aire circundante; según la altura y las propiedades de la superficie, puede cambiar también el balance regional. Por eso no todos los aerosoles tienen el mismo signo.
+Un aerosol afecta **directamente** al flujo cuando dispersa o absorbe radiación. El sulfato suele aumentar la luz enviada de vuelta al espacio. El carbono negro absorbe luz y calienta la capa en la que se encuentra. El efecto en el tope depende también de dónde esté la partícula y del brillo de la superficie debajo. Un mismo aerosol absorbente puede reducir la luz sobre el suelo y aumentar la energía absorbida por la columna.[^aerosoles-flujo][^particulas][^ar6]
 
-> [!definicion] Efecto directo e indirecto de los aerosoles
-> El **efecto directo** surge de la dispersión o absorción de radiación por las propias partículas. El **efecto indirecto** aparece cuando cambian las propiedades de las nubes, por ejemplo porque las partículas actúan como núcleos de condensación y alteran el número y tamaño de las gotas. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 18, 20); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 58–59).
+Algunas partículas actúan, además, como **núcleos de condensación**. Si para una cantidad dada de agua líquida se forman más gotas, cada una tiende a ser menor. El conjunto ofrece mayor área para dispersar luz y suele brillar más. El cambio de tamaño también puede alterar la facilidad con que las gotas colisionan y forman lluvia. Estos efectos mediados por la nube forman parte de la interacción aerosol–nube, que Trigo introduce como **efecto indirecto**. La respuesta real depende de la humedad, la dinámica y el tipo de nube.[^aerosoles][^aerosoles-flujo][^particulas][^ar6]
 
-El capítulo explica que, con pocos núcleos de condensación, las gotas disponibles pueden crecer con rapidez; con muchos núcleos compitiendo por el vapor, las gotas tienden a crecer más despacio y la precipitación puede retrasarse. Es una descripción de mecanismo, no una regla suficiente para predecir la lluvia: también importan la dinámica de la nube y las condiciones ambientales. El PDF cita albedo inferior al 40 % para nubes poco espesas (menos de unos 50 m) y de hasta 80 % para nubes de más de 5000 m. Son órdenes de magnitud ilustrativos de esa fuente: la reflectividad depende también del tipo de nube, la composición y la geometría de iluminación. [1](<Cap2_Teoria_29_10_2024.pdf>) (p. 18).
+El capítulo cita $-0{,}5$ y $-0{,}7\ \mathrm{W\,m^{-2}}$ para los efectos directo e indirecto en evaluaciones de la época de la figura 2.9. Son estimaciones históricas de forzamiento global. Una medición de cuánta radiación llega al suelo responde a otra pregunta. En AR6, la estimación del efecto radiativo efectivo neto de los aerosoles entre 1750 y 2019 es aproximadamente $-1{,}1$ $[-1{,}7,\,-0{,}4]\ \mathrm{W\,m^{-2}}$ en el tope de la atmósfera.[^aerosoles-flujo][^ar6]
 
-Como cifras históricas, el PDF y las diapositivas citan un efecto directo de aproximadamente $-0{,}5\ \mathrm{W\,m^{-2}}$ y uno indirecto de $-0{,}7\ \mathrm{W\,m^{-2}}$, sumados en la fuente como $-1{,}2\ \mathrm{W\,m^{-2}}$. El texto los describe como reducción del flujo que alcanza la superficie, mientras que las figuras tituladas *Radiative Forcing* muestran estimaciones de forzamiento en el balance planetario. No son magnitudes intercambiables sin más: se conserva el carácter y el contexto de la cifra del texto, y se evita presentarla como una estimación contemporánea del forzamiento global. Las barras de error de aerosoles en los gráficos docentes son además amplias. [1](<Cap2_Teoria_29_10_2024.pdf>) (pp. 14, 20, fig. 2.9); [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 58–59).
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> ¿Qué diferencia hay entre el efecto directo y el efecto mediado por las nubes de un aerosol?
+
+===
+
+> [!important] Respuesta
+> El directo resulta de la dispersión o absorción por las propias partículas. El mediado por las nubes surge al modificar las gotas, la reflectividad, la precipitación u otras propiedades de las nubes.
+```
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - aerosoles
+---
+> [!note] Pregunta
+> A igual cantidad de agua líquida en una nube, ¿qué suele ocurrir con la reflectividad si aparecen más gotas pequeñas?
+
+===
+
+> [!important] Respuesta
+> Suele aumentar. Al repartir la misma agua entre más gotas, aumenta la sección total que dispersa luz.
+```
+
+#### Vídeo de estudio · Aerosoles y transporte
+
+- [Visualization showcasing aerosols](https://www.youtube.com/watch?v=iRa7Q4pCIso), NASA Ames. Sigue por separado el polvo, la sal marina, el humo y los sulfatos. Compara los lugares de emisión con las regiones que atraviesan.[^video-aero]
 
 ## Condiciones de validez, límites y errores frecuentes
 
-Los cálculos de temperatura efectiva suponen equilibrio radiativo, albedo y flujo solar fijados, emisión térmica como cuerpo negro y una temperatura efectiva uniforme. El promedio $S_0/4$ corresponde a una esfera iluminada por un haz aproximadamente paralelo; no describe la irradiancia local, que depende de la hora y el ángulo solar. Las temperaturas de capas requieren las hipótesis específicas de opacidad y equilibrio de cada modelo; al cambiar esas hipótesis cambian las ecuaciones y el resultado.
-
-Un error frecuente consiste en llamar temperatura efectiva a la temperatura superficial: la primera caracteriza la potencia que escapa al espacio. Otro es sumar los flujos de superficie como si fueran el balance TOA; en el presupuesto de 100 unidades, el suelo recibe energía y la atmósfera la redistribuye antes de que salga al espacio. En el modelo parcial, dividir el balance atmosférico por $a$ solo es válido para $a>0$. En la dispersión, la ley $I\propto\lambda^{-4}$ permite comparar longitudes de onda bajo las condiciones de Rayleigh; no describe partículas de cualquier tamaño.
+Cada cuenta exige fijar la frontera y la magnitud. La sección $\pi R^2$ sirve para interceptar potencia y $4\pi R^2$ para hallar el promedio sobre el planeta. Al seguir el infrarrojo, conviene identificar qué nivel o mezcla de niveles ve el espacio y recordar que $T_e$ depende del flujo de salida. En los modelos de capas el supuesto de absorción gris permite usar un mismo $a$, con una atmósfera transparente en onda corta y sin flujos no radiativos. En el presupuesto real esas tres simplificaciones dejan fuera parte de la física. Para el ejercicio de partículas hay otro cambio de convención. Trigo da el diámetro en la Série 2, mientras que (2.16) lleva el radio.[^geometria][^presupuesto][^capa-parcial][^dispersion][^serie]
 
 ## Práctica guiada: aplicación docente de un planeta con una capa atmosférica
 
-Las diapositivas proponen calcular los flujos y temperaturas para un planeta idealizado con constante solar $S_0=1360\ \mathrm{W\,m^{-2}}$ y albedo $\alpha_p=0{,}3$. Se resuelve primero el balance sin atmósfera y luego se usa la misma temperatura efectiva para comparar los modelos de capas. [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 32, 36).
+### Ejemplo trabajado · La emisión de la capa y del suelo
 
-#### Ejercicio de aplicación propuesto en las diapositivas — emisión y temperatura superficial
+El planeta de la diapositiva 32 tiene $S_d=1360\ \mathrm{W\,m^{-2}}$ y $\alpha_p=0{,}30$. Absorbe $Q=1360(1-0{,}30)/4=238\ \mathrm{W\,m^{-2}}$. Supongamos que su atmósfera es transparente a la radiación solar y perfectamente opaca al infrarrojo. Desde el espacio se observan $238\ \mathrm{W\,m^{-2}}$ emitidos por la cara de arriba de la capa. La cara inferior devuelve otros 238 al suelo, que recibe ya 238 del Sol. El suelo tiene que emitir $476\ \mathrm{W\,m^{-2}}$. Al dividir cada flujo emitido por $\sigma$ y tomar la raíz cuarta, resulta $T_a\simeq254{,}5\ \mathrm K$ y $T_s\simeq302{,}7\ \mathrm K$.[^capas-slides]
 
-**Datos.** $S_0=1360\ \mathrm{W\,m^{-2}}$, $\alpha_p=0{,}3$ y $\sigma=5{,}67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$. Se buscan el flujo medio absorbido y la temperatura efectiva; después, la temperatura superficial de los modelos de una y dos capas.
+> [!resolucion] Comprobación por los tres balances
+> En el tope entran 238 y salen 238. La capa absorbe 476 y emite 238 por cada cara. El suelo absorbe $238+238$ y emite 476. Todas las cifras están en $\mathrm{W\,m^{-2}}$.
 
-**Desarrollo.** Primero se promedia la radiación interceptada sobre la superficie esférica y se descuenta la reflexión:
+```anki
+id: null
+deck: Física::Terra, Ambiente e Clima::Balance radiativo
+tags:
+  - fisica
+  - clima
+  - radiacion
+  - capas
+---
+> [!note] Pregunta
+> Si un planeta absorbe $238\ \mathrm{W\,m^{-2}}$ y tiene una sola capa opaca, ¿qué infrarrojo emiten el suelo y la capa?
 
-$$
-F=\frac{(1-\alpha_p)S_0}{4}
-=\frac{0{,}7\times1360\ \mathrm{W\,m^{-2}}}{4}
-=238\ \mathrm{W\,m^{-2}}.
-$$
+===
 
-El equilibrio en el techo de la atmósfera fija la temperatura efectiva:
+> [!important] Respuesta
+> El suelo emite $476\ \mathrm{W\,m^{-2}}$. La capa emite $238\ \mathrm{W\,m^{-2}}$ por cada cara.
+```
 
-$$
-T_e=\left(\frac{F}{\sigma}\right)^{1/4}
-=\left(\frac{238}{5{,}67\times10^{-8}}\right)^{1/4}\mathrm K
-\approx255\ \mathrm K.
-$$
+#### Ejercicio de transferencia · Abrir una vía infrarroja
 
-En el modelo de una capa totalmente opaca, la capa está a $T_a=T_e$ y la superficie cumple $\sigma T_s^4=2F$. Por tanto, $T_s=2^{1/4}T_e\approx303\ \mathrm K$. En el modelo de dos capas totalmente opacas, la superficie cumple $\sigma T_s^4=3F$, de modo que $T_s=3^{1/4}T_e\approx335\ \mathrm K$. Esos resultados ilustran cómo el número de capas cambia la temperatura requerida para mantener la misma emisión al espacio; no son una predicción de temperatura para la Tierra. [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 31–36).
+Mantén el mismo planeta y deja que la capa absorba la mitad del infrarrojo. ¿Cuánto sale al espacio directamente del suelo y cuánto emite la capa hacia arriba?
 
-Para la capa parcialmente opaca, las diapositivas dan dos comprobaciones adicionales: con $a=0{,}8$, $T_a=244\ \mathrm K$ y $T_s=290\ \mathrm K$; con $a=0{,}9$, $T_a=249\ \mathrm K$ y $T_s=296\ \mathrm K$. Las expresiones derivadas reproducen esos valores al tomar $T_e\approx255\ \mathrm K$. [2](<Cap2_Slides_30_11_2025.pptx>) (diap. 37–39).
+> [!resolucion]- Resolución
+> Con $a=1/2$, el balance de la capa da $\sigma T_a^4=\sigma T_s^4/2$. Sustituyendo en el balance del tope, $Q=(1-a/2)\sigma T_s^4=3\sigma T_s^4/4$. Así, el suelo emite $4Q/3$ y la mitad llega al espacio, $2Q/3\simeq159\ \mathrm{W\,m^{-2}}$. La capa emite hacia arriba $a\sigma T_a^4=Q/3\simeq79\ \mathrm{W\,m^{-2}}$. Las dos vías suman 238.
 
-> [!resolucion] Comprobación del balance
-> En el caso de $a=0{,}8$, el balance de superficie exige $F+0{,}8\sigma T_a^4=\sigma T_s^4$. Como $T_s^4=2T_a^4$, queda $F=1{,}2\sigma T_a^4$, es decir, $T_a=T_e/(1{,}2)^{1/4}\approx244\ \mathrm K$. La superficie resulta $T_s=2^{1/4}T_a\approx290\ \mathrm K$. La comprobación usa la misma hipótesis del modelo: una sola capa en equilibrio, con emisividad igual a absorptividad.
+La [[Física/Grado/1º/Terra, Ambiente e Clima/02 Ejercicios resueltos — Balance radiativo y atmósfera|nota de resoluciones razonadas]] desarrolla los 14 enunciados de Trigo. Los ejercicios **1–3** reconstruyen $S_d$ y $T_e$, **4–6** cambian luminosidad, albedo o distancia, **7–9** piden cerrar los balances de capas, y **10–14** pasan a gases, Rayleigh y aerosoles. Los enunciados originales están en la *Série Nº 2*. Las resoluciones son desarrollos de estudio del Vault.[^serie]
 
 ## Conexión con el capítulo siguiente
 
-El balance radiativo establece cuánta energía entra y sale, pero no describe por sí solo cómo se reparte el calor entre latitudes, alturas y océanos. Ese transporte es el puente hacia la [[Física/Grado/1º/Terra, Ambiente e Clima/03 Circulación atmosférica y oceánica|circulación atmosférica y oceánica]].
+Las cien unidades del presupuesto son una media planetaria. Distribuidas por latitud, dejan de compensarse en cada lugar. Los trópicos absorben más energía de la que emiten y las latitudes altas pierden más de la que absorben. Ese desequilibrio regional plantea la pregunta que abre [[Física/Grado/1º/Terra, Ambiente e Clima/03 Circulación atmosférica y oceánica|Circulación atmosférica y oceánica]]. ¿Cómo llevan la atmósfera y el océano la energía de las regiones donde sobra a las regiones donde falta?[^tac03]
 
 ## 📚 Fuentes
 
-### Material base aportado
+### Material del curso
 
-- [1. Ricardo Machado Trigo — *Terra, Ambiente e Clima*, capítulo 2, «Balanço Radiativo», 21 pp.](<Cap2_Teoria_29_10_2024.pdf>). Estructura vertical, composición, leyes radiativas, balance planetario, absorción atmosférica, gases de efecto invernadero, presupuesto de energía, modelos de una capa y aerosoles; se indican páginas y figuras junto a cada bloque. La versión editable del mismo texto, `Cap2_Teoria_29_10_2024.docx`, se consultó solo para aclarar la disposición de la tabla 2.3; es una copia redundante, no una fuente independiente.
-- [2. Ricardo Machado Trigo — *Terra, Ambiente e Clima*, diapositivas del capítulo 2, curso 2025/26, 59 diap.](<Cap2_Slides_30_11_2025.pptx>). Espectro, constante solar, albedo, temperatura efectiva, forzamiento, presupuestos, modelos de capas y aerosoles; se indican diapositivas junto a cada bloque.
+- Ricardo Machado Trigo, *Terra, Ambiente e Clima*, [capítulo 2, «Balanço Radiativo»](Cap2_Teoria_29_10_2024.pdf), 21 pp. [Versión editable](Cap2_Teoria_29_10_2024.docx) del mismo texto.
+- Ricardo Machado Trigo, [diapositivas del capítulo 2](Cap2_Slides_30_11_2025.pptx), 59 láminas.
+- Ricardo Machado Trigo, [*Série Nº 2*](Serie_2.pdf), 14 enunciados.
 
-### Ampliación externa consultada
+### Bibliografía de Trigo
 
-- [3. University of Texas at Austin — Rayleigh scattering](https://farside.ph.utexas.edu/teaching/jk1/lectures/node108.html). Dispersión de Rayleigh y dependencia con la longitud de onda.
-- [4. OpenStax, *University Physics*, vol. 3, §6.1 — Blackbody Radiation](https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation). Espectro de Planck y ley de Rayleigh–Jeans como aproximación clásica de cuerpo negro.
+- Ahrens, C. D. (2007). *Meteorology Today: An Introduction to Weather, Climate and the Environment*. 8.ª ed. Thomson Brooks/Cole.
+- Graedel, T. E. y Crutzen, P. J. (1993). *Atmospheric Change: An Earth System Perspective*. W. H. Freeman.
+- Miranda, P. (2002). *Meteorologia e Ambiente*. Universidade Aberta.
+- Wallace, J. M. y Hobbs, P. V. (2006). *Atmospheric Science: An Introductory Survey*. 2.ª ed. Academic Press.
 
-### Procedencia histórica de cifras
-
-Las concentraciones, estimaciones de emisiones y valores de forzamiento anteriores a 2014 se atribuyen al PDF o a las fuentes citadas dentro de ese material. La tabla de emisiones de aerosoles se atribuye en el capítulo a Raes et al. (2000); las figuras de forzamiento se identifican con informes IPCC de 2001, 2007, 2014 o 2021. Su mención registra la procedencia docente, no afirma que esos valores hayan sido actualizados en esta nota.
-
-### Bibliografía citada por el material base
-
-Las referencias siguientes aparecen en la bibliografía del PDF; se registran como procedencia de los apuntes, no como obras consultadas directamente para esta nota.
-
-- Ahrens, C. Donald, *Meteorology Today: An Introduction to Weather, Climate and the Environment*, 8.ª ed., Thomson Brooks/Cole, 2007.
-- Graedel, T. E. y P. J. Crutzen, *Atmospheric Change: An Earth System Perspective*, W. H. Freeman, 1993.
-- Miranda, P., *Meteorologia e Ambiente*, Universidade Aberta, 2002.
-- Wallace, J. M. y P. V. Hobbs, *Atmospheric Science: An Introductory Survey*, 2.ª ed., Academic Press, 2006.
+[^perfil]: Trigo, [§2.1, pp. 1–2 y figura 2.1](Cap2_Teoria_29_10_2024.pdf#page=1).
+[^aire]: Trigo, [§2.2, pp. 2–3 y tabla 2.I](Cap2_Teoria_29_10_2024.pdf#page=2).
+[^solar]: Trigo, [§2.3.1, pp. 3–6 y figura 2.2](Cap2_Teoria_29_10_2024.pdf#page=3).
+[^slides-rad]: Trigo, [diapositivas 2–7](Cap2_Slides_30_11_2025.pptx), fotones, cuerpo negro y espectros solar y terrestre.
+[^planck]: Trigo, [§2.3.1, pp. 4–5, figura 2.3 y ecuaciones (2.1)–(2.3)](Cap2_Teoria_29_10_2024.pdf#page=4).
+[^openstax]: OpenStax, [*University Physics*, vol. 3, §6.1, *Blackbody Radiation*](https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation).
+[^geometria]: Trigo, [§2.3.2, pp. 6–7, ecuaciones (2.4)–(2.7)](Cap2_Teoria_29_10_2024.pdf#page=6) y [diapositivas 8–11](Cap2_Slides_30_11_2025.pptx).
+[^planetas]: Trigo, [§2.3.2, pp. 7–8, figura 2.4 y tabla 2.2](Cap2_Teoria_29_10_2024.pdf#page=7).
+[^slides-planetas]: Trigo, [diapositivas 12–15](Cap2_Slides_30_11_2025.pptx), tabla planetaria, comparación con TRAPPIST-1 y tabla de parámetros orbitales.
+[^jupiter]: Li et al. (2018), [*Less absorbed solar energy and more internal heat for Jupiter*](https://doi.org/10.1038/s41467-018-06107-2), mediciones de Cassini.
+[^tsi]: NASA Goddard, [*Solar Irradiance Science*](https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science), referencia de SORCE a una unidad astronómica.
+[^espectro-atm]: Trigo, [§2.3.3, pp. 8–10, ecuación (2.8) y figura 2.5](Cap2_Teoria_29_10_2024.pdf#page=8) y [diapositivas 17–18](Cap2_Slides_30_11_2025.pptx).
+[^nasa-budget]: Rebecca Lindsey, NASA Earth Observatory, [*Climate and Earth’s Energy Budget*](https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/), espectros, ventana atmosférica, flujos y reajuste.
+[^gases]: Trigo, [§2.3.4, pp. 11–13 y figuras 2.7–2.8](Cap2_Teoria_29_10_2024.pdf#page=11).
+[^moleculas]: Trigo, [diapositivas 16 y 25–29](Cap2_Slides_30_11_2025.pptx), niveles de energía, vapor de agua, retroalimentación, estufa y absorción molecular.
+[^ar6-gases]: IPCC (2021), [AR6 WGI, cap. 2](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/), composición observada, y [cap. 7, tabla 7.15](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/), vidas atmosféricas y métricas de emisiones.
+[^forzamiento]: Trigo, [pp. 13–14 y figura 2.9](Cap2_Teoria_29_10_2024.pdf#page=13), y [diapositivas 19–24, 34 y 59](Cap2_Slides_30_11_2025.pptx), comparación histórica y convención de flujos.
+[^ar6]: Forster et al. (2021), [IPCC AR6 WGI, cap. 7, *The Earth’s Energy Budget, Climate Feedbacks and Climate Sensitivity*](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/), §§7.3–7.4, figura 7.6 y tabla 7.8.
+[^ar6-ts]: IPCC AR6 WGI, [figura TS.15](https://www.ipcc.ch/report/ar6/wg1/figures/technical-summary/figure-ts-15/), atribución por componentes de emisión.
+[^presupuesto]: Trigo, [§2.3.3, pp. 9–10 y figura 2.6](Cap2_Teoria_29_10_2024.pdf#page=10) y [diapositiva 30](Cap2_Slides_30_11_2025.pptx).
+[^capa-opaca]: Trigo, [§§2.4–2.4.1, pp. 14–15, figura 2.10 y ecuaciones (2.9)–(2.11)](Cap2_Teoria_29_10_2024.pdf#page=14).
+[^capa-parcial]: Trigo, [§2.4.2, pp. 15–17, figura 2.11 y ecuaciones (2.12)–(2.15)](Cap2_Teoria_29_10_2024.pdf#page=16).
+[^capas-slides]: Trigo, [diapositivas 31–39](Cap2_Slides_30_11_2025.pptx), aplicaciones de 238 $\mathrm{W\,m^{-2}}$, reajuste, dos capas y capa parcialmente absorbente.
+[^aerosoles]: Trigo, [§§2.5.1–2.5.2, pp. 17–18 y tabla 2.3](Cap2_Teoria_29_10_2024.pdf#page=17). El inventario se atribuye en los apuntes a Raes et al. (2000).
+[^aerosoles-slides]: Trigo, [diapositivas 40–48](Cap2_Slides_30_11_2025.pptx), clasificación, espesor óptico MODIS, pluma de polvo y tiempo de residencia.
+[^particulas]: NASA Earth Observatory, [*Aerosols: Tiny Particles, Big Impact*](https://science.nasa.gov/earth/earth-observatory/aerosols/), fuentes y efectos por dispersión, absorción y formación de nubes.
+[^dispersion]: Trigo, [§2.5.3, pp. 19–20, ecuación (2.16) y figuras 2.12–2.13](Cap2_Teoria_29_10_2024.pdf#page=19).
+[^dispersion-slides]: Trigo, [diapositivas 49–57](Cap2_Slides_30_11_2025.pptx), regímenes, colores, diagramas angulares y ejemplos.
+[^rayleigh]: Richard Fitzpatrick, University of Texas at Austin, [*Rayleigh scattering*](https://farside.ph.utexas.edu/teaching/jk1/lectures/node108.html), dependencia de la sección eficaz con $\lambda^{-4}$.
+[^aerosoles-flujo]: Trigo, [§2.5.4, p. 20](Cap2_Teoria_29_10_2024.pdf#page=20), y [diapositivas 58–59](Cap2_Slides_30_11_2025.pptx), estimaciones históricas.
+[^serie]: Trigo, [*Série Nº 2*](Serie_2.pdf), pp. 1–3.
+[^tac03]: Trigo, [capítulo 3, §3.1.1 y figura 3.1](Cap3_Teoria_06_11_2026.pdf#page=1).
+[^video-sol]: NASA Goddard, [*Why does the Sun Matter for Earth’s Energy Budget?*](https://www.youtube.com/watch?v=82jE-yvB8xU).
+[^video-balance]: My NASA Data, [*Earth’s Energy Budget Model*](https://www.youtube.com/watch?v=aH98YVwvrl0).
+[^video-aero]: NASA Ames, [*Visualization showcasing aerosols by NASA’s Goddard Earth Observing model*](https://www.youtube.com/watch?v=iRa7Q4pCIso).
 
 ## 🧑‍🏫 Prompt para tutor conversacional
 
-Actúa como tutor universitario introductorio de *Terra, Ambiente e Clima*. Formula una pregunta cada vez y espera respuesta. Pide explicar por qué la atmósfera tiene capas térmicas; interpretar las leyes de Planck, Stefan–Boltzmann y Wien; derivar el factor geométrico $1/4$ y calcular una temperatura efectiva con unidades; leer la ventana atmosférica y distinguir absorción de emisión; cerrar el presupuesto de 100 unidades en TOA y superficie; reconstruir los balances de una capa opaca, dos capas y una capa parcialmente opaca; y clasificar aerosoles mediante $2\pi r/\lambda$. Si la respuesta confunde temperatura efectiva con temperatura superficial, flujo solar perpendicular con promedio global, una estimación antigua con una medida actual o dispersión de Rayleigh con la ley de Rayleigh–Jeans, ofrece primero una pista basada en el balance o en las unidades. Cierra cada ejercicio comprobando hipótesis y explicando qué parte del mecanismo queda fuera del modelo.
+Actúa como tutor de primer curso para el capítulo 2 de *Terra, Ambiente e Clima*. Supón que sé usar potencias, convertir unidades y seguir un balance simple. Haz una pregunta cada vez, deja que razone y ofrece una pista física si me atasco. Parte de una figura o de una magnitud concreta. Pídeme que diga qué representa cada término antes de operar.
+
+Recorre el perfil térmico y la absorción UV por el ozono, $E_\gamma=hc/\lambda$, el espectro de Planck, $F=\sigma T^4$ y $\lambda_{\max}T=2897\ \mu\mathrm{m\,K}$. Para el balance usa $S_d=L_\odot/(4\pi d^2)$, las áreas $\pi R^2$ y $4\pi R^2$ y $Q=S_d(1-\alpha_p)/4=\sigma T_e^4$. Con $S_d=1360\ \mathrm{W\,m^{-2}}$ y $\alpha_p=0{,}30$, pídeme hallar $Q$ y dibujar las flechas de una capa opaca. Espera que justifique $238\ \mathrm{W\,m^{-2}}$ por cara y $476\ \mathrm{W\,m^{-2}}$ en el suelo. Añade después una segunda capa, o toma una capa gris con $0<a<1$, donde salen $(1-a)\sigma T_s^4+a\sigma T_a^4$ y la capa emite por las dos caras. Comprueba qué fija el balance en los límites $a=0$ y $a=1$.
+
+En el presupuesto de 100 unidades prueba si sé explicar dónde entran 45 y 98 al suelo y dónde salen 113 y 30. En luz dispersada, usa un diámetro $D$ para que tenga que justificar $x=\pi D/\lambda$ y elegir el régimen. Si confundo temperatura efectiva y superficial, irradiancia perpendicular y promedio global, o dispersión y absorción, para en esa distinción y pídeme reconstruirla con un único ejemplo. Cierra cada bloque con una comprobación de signo, unidades o caso límite.

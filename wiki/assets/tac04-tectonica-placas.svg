@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288">
+<title>En una dorsal nacen dos franjas de fondo que se alejan del eje; en una fosa desciende una placa; en una falla transformante las placas se desplazan a lo largo del contacto.</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#405f76"/></marker></defs>
+<rect width="720" height="288" rx="14" fill="#fff"/>
+<text x="45" y="49" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="18" fill="#193247">Divergente</text>
+<rect x="33" y="83" width="204" height="104" fill="#ecf4f8" stroke="#506984" stroke-width="2"/>
+<polyline points="135,88 135,181" fill="none" stroke="#405f76" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="34" y="202" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="13" fill="#193247">Las placas se separan</text>
+<polyline points="124,135 58,135" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="145,135 212,135" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="273" y="49" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="18" fill="#193247">Convergente</text>
+<rect x="261" y="83" width="204" height="104" fill="#ecf4f8" stroke="#506984" stroke-width="2"/>
+<polyline points="363,88 363,181" fill="none" stroke="#405f76" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="262" y="202" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="13" fill="#193247">Las placas se aproximan</text>
+<polyline points="286,135 352,135" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="441,135 373,135" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="501" y="49" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="18" fill="#193247">Transformante</text>
+<rect x="489" y="83" width="204" height="104" fill="#ecf4f8" stroke="#506984" stroke-width="2"/>
+<polyline points="591,88 591,181" fill="none" stroke="#405f76" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="490" y="202" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="13" fill="#193247">Deslizamiento por el contacto</text>
+<polyline points="564,161 564,105" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="618,105 618,161" fill="none" stroke="#405f76" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

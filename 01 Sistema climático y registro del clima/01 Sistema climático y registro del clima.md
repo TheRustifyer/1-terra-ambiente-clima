@@ -24,9 +24,9 @@ tags:
 
 # Sistema climático y registro del clima
 
-El sistema climático de la Tierra está constituido por un conjunto de subsistemas: la geosfera, la atmósfera, la hidrosfera, la criosfera y la biosfera. El sistema climático es un sistema cerrado, es decir, no hay intercambios de materia con el exterior, únicamente de energía.[^base-sistema]
+Cuando se evapora agua del Atlántico, una parte del océano pasa al aire. El agua cambia de sitio y de estado, pero sigue en la Tierra. La luz solar sí llega de fuera, y la Tierra devuelve energía al espacio en forma de radiación. A la escala del clima, podemos tratar la Tierra como un sistema ==aproximadamente cerrado a la materia y abierto a la energía==.[^base-sistema]
 
-Sin embargo, cada subsistema es bastante complejo, con estructura, composición, propiedades físicas y comportamiento propios. Los subsistemas están unidos entre sí mediante flujos de masa y energía en una red de relaciones no lineales, con diferentes escalas temporales.[^base-sistema]
+Seguir el agua del ejemplo nos lleva de la [[#Hidroesfera|hidrosfera]] a la [[#Atmósfera|atmósfera]], y de ahí a los otros tres componentes. Puede quedar almacenada como hielo en la [[#Criosfera|criosfera]], infiltrarse en el suelo de la [[#Geosfera|geosfera]] o incorporarse a los seres vivos de la [[#Biosfera|biosfera]]. Cada intercambio tiene su ritmo. Esa diferencia importa cuando queremos saber cuánto tarda en notarse una perturbación. Para seguir lo que entra y sale por radiación, la referencia es el [[Física/Grado/1º/Terra, Ambiente e Clima/02 Balance radiativo y atmósfera#El presupuesto energético de la Tierra|presupuesto energético de la Tierra]].[^base-sistema]
 
 ## Componentes e interacciones del sistema climático
 
@@ -46,9 +46,29 @@ tags:
 > Atmósfera, hidrosfera, criosfera, biosfera y geosfera, acopladas mediante flujos de energía, materia y cantidad de movimiento.
 ```
 
-### Cinco componentes y sus escalas
+### Tiempo de respuesta
 
-El agua que se evapora del océano pasa de la hidrosfera a la atmósfera sin salir del sistema terrestre. La radiación solar, en cambio, llega del exterior, y parte de la energía terrestre se emite al espacio. Esta distinción permite separar los intercambios entre subsistemas de los que atraviesan la frontera del planeta.[^base-sistema]
+> [!definicion] Tiempo de respuesta
+> Escala de tiempo en la que un componente se ajusta tras una perturbación. Depende de qué proceso sigamos.[^base-sistema]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Qué es el tiempo de respuesta de un componente del sistema climático?
+===
+> [!important] Respuesta
+> La escala de tiempo en la que se ajusta tras una perturbación. Depende del componente y del proceso observado.
+```
+
+### Subsistemas
+
+![[5_subsistemas.png]]
+
+*Figura 1.1.* Las flechas muestran quién intercambia materia o energía con quién. Entre la hidrosfera y la atmósfera se pueden seguir las dos direcciones del flujo de agua: del océano al aire por evaporación y del aire al océano por precipitación.[^base-sistema]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -63,27 +83,19 @@ tags:
 > Se aproxima cerrada a la materia y abierta a la energía: la materia circula internamente entre subsistemas, mientras la energía cruza la frontera exterior, sobre todo como radiación.
 ```
 
-La **atmósfera** es una capa poco espesa formada por una mezcla de gases que envuelve la Tierra. Sus dimensiones horizontales pueden representarse por la distancia entre los polos, unos 20 000 km; en la dirección vertical, más del 99 % de su masa se encuentra por debajo de los 30 km de altitud.
+#### Atmósfera
 
-La presión en cada nivel equilibra el peso del aire situado por encima: es el **equilibrio hidrostático**. Al ascender, disminuyen tanto la presión como la densidad, con un comportamiento aproximadamente exponencial cuya escala depende de las condiciones atmosféricas. El aire seco contiene sobre todo nitrógeno (cerca del 78 %) y oxígeno (cerca del 21 %). Otros gases, aunque menos abundantes, tienen una influencia importante en el clima: el vapor de agua y el dióxido de carbono intervienen en la absorción y emisión de radiación. La composición y las propiedades atmosféricas varían en el espacio y en el tiempo.[^base-sistema][^slides-sistema]
+> [!definicion]
+> ==La **atmósfera**== es una capa poco espesa formada por una mezcla de gases que envuelve la Tierra.
 
-> [!definicion] Tiempo de respuesta
-> Tiempo que tarda un componente en recuperar una situación de equilibrio después de una perturbación.[^base-sistema]
+Sus dimensiones horizontales pueden representarse por la distancia entre los polos, unos 20 000 km; en la dirección vertical, más del 99 % de su masa se encuentra por debajo de los 30 km de altitud.
 
-La atmósfera responde con rapidez en comparación con el océano profundo o los grandes mantos de hielo: el capítulo sitúa sus respuestas entre semanas, meses y años, según el proceso. Su baja densidad, su compresibilidad y su reducida capacidad de almacenar calor favorecen estos ajustes rápidos.[^base-sistema][^slides-sistema]
+> [!idea] Por qué baja la presión al ascender
+> Imagina la columna de aire por encima de un punto. Al subir, queda menos aire sobre ese punto y su peso es menor, así que también disminuye la presión. A este balance entre el peso del aire y la diferencia de presión se le llama **equilibrio hidrostático**. La densidad también disminuye en general con la altura. Ambos perfiles serían exponenciales en una atmósfera a temperatura constante.[^base-sistema]
 
-```anki
-deck: Física::Terra, Ambiente e Clima::Sistema climático
-tags:
-  - fisica
-  - clima
----
-> [!note] Pregunta
-> ¿Qué es el tiempo de respuesta de un componente del sistema climático?
-===
-> [!important] Respuesta
-> El tiempo que tarda en recuperar una situación de equilibrio después de una perturbación; depende del componente y del proceso considerado.
-```
+El aire seco contiene sobre todo nitrógeno (cerca del 78 %) y oxígeno (cerca del 21 %). Otros gases, aunque menos abundantes, tienen una ==🔵influencia importante en el clima==: el vapor de agua y el dióxido de carbono intervienen en la absorción y emisión de radiación. La composición y las propiedades atmosféricas varían en el espacio y en el tiempo.[^base-sistema][^slides-sistema]
+
+==🔴La atmósfera responde con rapidez== en comparación con el océano profundo o los grandes mantos de hielo: sus respuestas pueden darse en semanas, meses o años, según el proceso. Su baja densidad, su compresibilidad y su reducida capacidad de almacenar calor favorecen estos ajustes rápidos.[^base-sistema][^slides-sistema]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -98,9 +110,16 @@ tags:
 > Su baja densidad y capacidad calorífica, junto con su compresibilidad, hacen que intercambie y ajuste energía con rapidez.
 ```
 
-La **hidrosfera** incluye océanos, mares interiores, lagos, ríos y acuíferos. Los océanos cubren cerca de dos tercios de la superficie y contienen alrededor del 97 % del agua líquida del planeta. Su masa y su elevado calor específico les permiten absorber energía con cambios de temperatura más lentos que los del aire.
+#### Hidroesfera
 
-El océano tampoco responde como un bloque uniforme. La capa de mezcla superficial puede ajustarse en semanas o meses; la termoclina, en escalas estacionales; y el océano profundo, en siglos o milenios. En la superficie, aire y agua intercambian energía, humedad y cantidad de movimiento. Una perturbación del viento puede cambiar el océano; una anomalía oceánica, a su vez, puede modificar la circulación del aire.[^base-sistema][^slides-sistema]
+>[!definicion]
+>Definimos la **hidrosfera** como el conjunto de los océanos, mares interiores, lagos, ríos y acuíferos.
+
+<mark style="background:#40a9ff">Los océanos cubren cerca de dos tercios de la superficie</mark> y contienen alrededor del 97 % del agua líquida del planeta. Su masa y su <u>elevado calor específico</u> les permiten absorber energía con cambios de temperatura más lentos que los del aire.
+
+Las distintas capas del océano responden a las perturbaciones en escalas temporales muy diferentes. Mientras que la capa de mezcla superficial puede ajustarse en cuestión de semanas o meses y la termoclina experimentar variaciones estacionales, el océano profundo puede tardar siglos o incluso milenios en responder.
+
+En la superficie oceánica se produce un intercambio continuo de energía, humedad y cantidad de movimiento con la atmósfera, de modo que las variaciones del viento pueden alterar las corrientes oceánicas y los cambios en la temperatura del océano pueden modificar la circulación atmosférica. Más abajo, la circulación profunda depende en parte de cómo varía la [[Física/Grado/1º/Terra, Ambiente e Clima/03 Circulación atmosférica y oceánica#Temperatura, salinidad y densidad|densidad del agua con la temperatura y la salinidad]].[^base-sistema][^slides-sistema]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -115,9 +134,11 @@ tags:
 > Su gran masa y calor específico le permiten almacenar mucha energía y responder lentamente.
 ```
 
-La **criosfera** comprende nieve, glaciares, mantos de hielo, hielo marino y terrenos permanentemente congelados o **permafrost**.
+#### Criosfera
+> [!definicion]
+> La **criosfera** comprende la nieve, los glaciares, los mantos de hielo, el hielo marino y los terrenos permanentemente congelados o **permafrost**.
 
-> [!definicion] Permafrost
+> [!recuerda] Permafrost
 > Terreno que permanece a 0 °C o menos durante al menos dos años consecutivos. Puede contener hielo, pero la definición se aplica al terreno y a su temperatura.[^nsidc-permafrost]
 
 ```anki
@@ -133,11 +154,15 @@ tags:
 > Que el terreno permanezca a 0 °C o menos durante al menos dos años consecutivos, contenga o no hielo.
 ```
 
-Según las cifras del curso, alrededor del 2 % del agua terrestre está congelada. La Antártida concentra el 89 % de la masa de hielo y Groenlandia el 8,6 %; el hielo perenne cubre cerca del 10 % de las tierras y el 7 % de los océanos.[^base-sistema][^slides-sistema]
+Como orden de magnitud, alrededor del 2 % del agua terrestre está congelada. La Antártida concentra el 89 % de la masa de hielo y Groenlandia el 8,6 %; el hielo perenne cubre cerca del 10 % de las tierras y el 7 % de los océanos.[^base-sistema][^slides-sistema]
 
-La nieve y el hielo reflejan una fracción grande de la radiación solar: tienen un *albedo* alto. Su baja conductividad térmica también dificulta que el suelo y el agua situados debajo pierdan calor hacia la atmósfera. Este aislamiento favorece temperaturas bajas del aire superficial, estabiliza la baja atmósfera y reduce la convección, es decir, el transporte de calor mediante movimientos verticales del aire.
+La nieve y el hielo presentan un [[Física/Grado/1º/Terra, Ambiente e Clima/01 Sistema climático y registro del clima/wiki/Albedo|albedo]] elevado, por lo que reflejan buena parte de la radiación solar incidente. Además, actúan como aislantes térmicos, especialmente la nieve, cuya baja conductividad dificulta la pérdida de calor del suelo y del agua que cubren.
+
+>[!idea]
+>Al reducirse la transferencia de calor hacia la atmósfera, se favorece el enfriamiento del aire próximo a la superficie y aumenta la estabilidad de las capas inferiores de la atmósfera, inhibiendo los movimientos convectivos.
 
 El avance y retroceso estacional del hielo modifica el balance de energía a lo largo del año. Los glaciares y los mantos continentales también cambian en escalas mayores y, al almacenar o devolver agua al océano, alteran el nivel del mar. Las fuentes sitúan las respuestas del hielo y los glaciares entre meses y décadas, y las de los grandes mantos entre $10^4$ y $10^5$ años.[^base-sistema][^slides-sistema]
+##### Recuerda - Criosfera
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -165,9 +190,16 @@ tags:
 > Almacena agua como nieve y hielo, refleja mucha radiación solar y aísla térmicamente la superficie; sus componentes responden desde escalas estacionales hasta milenios.
 ```
 
-La **biosfera** comprende la vegetación y la fauna terrestres y marinas. La vegetación modifica la rugosidad de la superficie, el albedo y la evaporación, y participa en los ciclos del carbono y de otros elementos. También responde a los cambios de temperatura y de disponibilidad de agua. Las huellas de esas respuestas, conservadas en fósiles, polen y anillos de crecimiento, permiten obtener información sobre el clima pasado mediante [[#Proxies climáticos|indicadores indirectos]]. La agricultura, la urbanización, la industria y la contaminación alteran la biosfera y, a través de ella, sus intercambios con el resto del sistema.[^base-sistema]
+### Biosfera
 
-En el balance de carbono de Le Quéré et al. (2014) reproducido en las diapositivas, la vegetación y el océano absorben cada uno aproximadamente una cuarta parte de las emisiones antropogénicas de CO₂, mientras cerca de la mitad permanece en la atmósfera. Estas proporciones resumen el balance presentado y pueden variar de un año a otro.[^slides-sistema]
+>[!definicion]
+> La **biosfera** comprende la vegetación y la fauna terrestres y marinas.
+
+La vegetación modifica la rugosidad de la superficie, el [[Física/Grado/1º/Terra, Ambiente e Clima/01 Sistema climático y registro del clima/wiki/Albedo|albedo]] y la evaporación. Participa en los ciclos del carbono y de otros elementos. También responde a los cambios de temperatura y de disponibilidad de agua. Las huellas de esas respuestas, conservadas en fósiles, polen y anillos de crecimiento, permiten obtener información sobre el clima pasado mediante [[#Proxies climáticos|indicadores indirectos]].
+
+La agricultura, la urbanización, la industria y la contaminación alteran la biosfera y, a través de ella, sus intercambios con el resto del sistema.[^base-sistema]
+
+En el balance de carbono (de Le Quéré et al. (2014)), la vegetación y el océano absorben cada uno aproximadamente una cuarta parte de las emisiones antropogénicas de CO₂, mientras que cerca de la mitad permanece en la atmósfera. Estas proporciones resumen el balance presentado y pueden variar de un año a otro.[^slides-sistema]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -182,7 +214,15 @@ tags:
 > Cambia el albedo, la rugosidad y la evaporación, e interviene en los ciclos biogeoquímicos.
 ```
 
-La **geosfera** incluye los continentes y el fondo oceánico. La topografía continental condiciona los movimientos del aire, y la submarina influye en las corrientes profundas. Es, en general, el componente de respuesta más lenta, aunque la capa superficial del suelo puede cambiar rápidamente de temperatura y humedad. Las erupciones volcánicas también producen perturbaciones rápidas, como muestran Pinatubo (1991), Krakatoa (1883) y Tambora (1815).
+### Geosfera
+
+>[!definicion]
+>La **geosfera** incluye los continentes y el fondo oceánico.
+
+El relieve continental condiciona la [[Física/Grado/1º/Terra, Ambiente e Clima/03 Circulación atmosférica y oceánica|circulación atmosférica]], del mismo modo que la topografía de los fondos oceánicos influye en el recorrido de las corrientes profundas. <mark style="background:rgba(255, 183, 139, 0.55)">La geosfera es, en términos generales, el componente del sistema climático que responde más lentamente a las perturbaciones</mark>, aunque la temperatura y la humedad de las capas superficiales del suelo pueden variar en cuestión de horas.
+
+> [!idea] Una erupción puede alterar el clima en poco tiempo
+> El relieve tarda mucho en cambiar, pero una erupción que inyecta gases ricos en azufre en la estratosfera puede modificar en pocos meses la radiación que llega a la superficie. Es lo que conecta la geosfera con el [[Física/Grado/1º/Terra, Ambiente e Clima/04 Dinámica de la geosfera#Efecto radiativo de las grandes erupciones|efecto climático de erupciones]] como las del Pinatubo (1991), Krakatoa (1883) y Tambora (1815).
 
 Los intercambios con la atmósfera y la hidrosfera incluyen calor, vapor de agua, precipitación líquida y sólida, partículas y polvo volcánico. La distribución desigual de los continentes entre hemisferios condiciona además la circulación general.[^base-sistema][^slides-sistema]
 
@@ -201,17 +241,11 @@ tags:
 
 El huracán Harvey muestra la rapidez de algunos de estos intercambios. En agosto de 2017, el océano aportó humedad a la atmósfera y las lluvias trasladaron grandes cantidades de agua al continente en pocos días.[^slides-sistema]
 
-![[Cap1_Teoria_18_09_2018.pdf#page=1]]
-
-*Figura 1.1.* A, H, C, L y B identifican atmósfera, hidrosfera, criosfera, litosfera y biosfera. Las flechas muestran precipitación, evaporación, escorrentía, humedad del suelo, salinidad, hielo y nieve. La figura rotula «litosfera»; el texto emplea «geosfera», que abarca más elementos.[^base-sistema]
-
-![[assets/01-sistema-climatico-y-forzamientos.svg|Esquema de los componentes, intercambios y fronteras de análisis del sistema climático]]
-
-*Esquema conceptual.* La frontera exterior reúne los cinco componentes. La frontera interior selecciona atmósfera y océano como sistema interno rápido; los otros componentes aportan condiciones más lentas en ese análisis. Las flechas representan intercambios entre componentes, no magnitudes ni direcciones dominantes. El recuadro de forzamientos muestra variables externas respecto de la frontera escogida. [Dibujo editable en Excalidraw](assets/01-sistema-climatico-y-forzamientos.excalidraw.md).
-
 ### Sistema interno, forzamiento y variabilidad libre
 
-Los componentes se modifican mutuamente: un cambio del océano puede alterar la atmósfera, y la respuesta atmosférica puede actuar de nuevo sobre el océano. Estas **retroalimentaciones** se combinan con relaciones **no lineales**, en las que duplicar una perturbación no implica duplicar la respuesta. El resultado depende también del estado del sistema.
+Los componentes del sistema climático se modifican mutuamente. Una variación en la temperatura del océano puede alterar la circulación atmosférica y esta, a su vez, modificar las corrientes oceánicas o los intercambios de calor con la superficie. Cuando los efectos de una perturbación repercuten sobre el proceso que la originó, hablamos de **retroalimentación**.
+
+Muchas de estas interacciones son **no lineales**. Es decir, duplicar la magnitud de una perturbación <mark style="background:#ff4d4f">no implica necesariamente duplicar la respuesta del sistema</mark>, pues esta depende también de su estado y de las relaciones entre sus componentes.
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -220,16 +254,35 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> En un sistema climático con relaciones no lineales, ¿qué puede concluirse al duplicar una perturbación?
+> ¿Qué implica que las interacciones del sistema climático sean no lineales?
 ===
 > [!important] Respuesta
-> No que la respuesta se duplique: su magnitud depende de las interacciones y del estado del sistema.
+> Que la respuesta del sistema no es necesariamente proporcional a la perturbación que la origina. Puede depender también de su estado y de las interacciones entre sus componentes.
 ```
 
-En el análisis de escalas cortas, atmósfera y océano forman el *sistema interno*: se permite que sus variables cambien y se acoplen. Las condiciones medias del hielo, la biosfera y otros componentes se tratan como *externas* y más lentas. Esa frontera sirve para ordenar el problema; en escalas largas, esos mismos componentes dejan de ser condiciones fijas y pasan a formar parte de la dinámica estudiada[^base-sistema].
+En el estudio de escalas temporales cortas, la atmósfera y el océano suelen considerarse parte del *sistema interno*, cuyas variables evolucionan e interactúan entre sí. El hielo, la biosfera y otros componentes de respuesta más lenta pueden tratarse como condiciones externas, suponiendo que apenas varían durante el intervalo estudiado.
+
+Esta separación no es absoluta, sino que depende de la escala temporal del fenómeno que se pretende estudiar. Cuando se consideran intervalos más largos, la evolución de estos componentes adquiere relevancia y debe incorporarse a la dinámica del sistema interno.[^base-sistema]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Por qué la delimitación del sistema climático interno depende de la escala temporal estudiada?
+===
+> [!important] Respuesta
+> Porque sus componentes evolucionan a ritmos diferentes. Aquellos que pueden considerarse prácticamente constantes en escalas cortas pueden experimentar cambios significativos en escalas largas y pasar a formar parte de la dinámica interna.
+```
+
+#### Forzamiento externo
 
 > [!definicion] Forzamiento externo
-> Modificación impuesta a las condiciones del sistema elegido que, en esa descripción, no depende de sus variables de estado y puede originar variabilidad forzada. La clasificación depende de dónde se sitúe la frontera del sistema[^base-sistema].
+> Un **forzamiento externo** es una perturbación impuesta al sistema que, dentro del modelo considerado, no depende de sus variables de estado y puede modificar su evolución.[^base-sistema]
+
+Las variaciones climáticas originadas por estos cambios constituyen lo que denominamos *variabilidad forzada*. La consideración de un fenómeno como forzamiento externo depende, por tanto, de dónde se haya establecido la frontera del sistema.
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -238,14 +291,18 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿Qué se llama forzamiento externo en un modelo climático?
+> ¿Qué caracteriza a un forzamiento externo en un modelo climático?
 ===
 > [!important] Respuesta
-> Una modificación impuesta a las condiciones del sistema delimitado que no depende, en esa descripción, de sus variables de estado.
+> Es una perturbación impuesta al sistema cuya evolución, dentro del modelo considerado, no depende de las variables de estado de este.
 ```
 
-> [!definicion] Variabilidad interna o libre
-> Variación que nace de la dinámica e interacciones del propio sistema, incluso bajo condiciones externas constantes. La clasificación depende de dónde se sitúe la frontera del sistema[^base-sistema].
+#### Variabilidad interna o libre
+
+> [!definicion] Variabilidad interna
+> La **variabilidad interna**, también denominada *variabilidad libre*, comprende las fluctuaciones que surgen de la propia dinámica del sistema y de las interacciones entre sus componentes, incluso cuando las condiciones externas permanecen constantes.[^base-sistema]
+
+Al igual que ocurre con los forzamientos externos, la consideración de un fenómeno como parte de la variabilidad interna depende de la delimitación del sistema estudiado.
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -254,33 +311,89 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿De dónde surge la variabilidad interna del sistema climático?
+> ¿Puede variar el clima sin que se produzca ningún cambio en los forzamientos externos?
 ===
 > [!important] Respuesta
-> De la dinámica e interacciones del propio sistema, incluso cuando las condiciones externas se mantienen constantes.
+> Sí. La propia dinámica del sistema climático y las interacciones entre sus componentes pueden generar fluctuaciones incluso bajo condiciones externas constantes.
 ```
 
-Con esta frontera, la radiación solar y los parámetros orbitales actúan como forzamientos astronómicos. Entre los forzamientos terrestres se incluyen composición atmosférica —excepto el vapor de agua en la clasificación del capítulo—, vulcanismo y tectónica.
+Con la delimitación anterior, podemos distinguir dos grandes grupos de forzamientos externos:
 
-La rotación terrestre explica el ciclo diario de la radiación solar incidente, nula durante la noche y máxima aproximadamente al mediodía solar; el movimiento anual, junto con la inclinación del eje, organiza el ciclo estacional. La dinámica atmosférica y las interacciones entre atmósfera y océano producen, además, variaciones de un día al siguiente y de un año a otro. **El Niño–Oscilación del Sur (ENSO)** y la **Oscilación del Atlántico Norte (NAO)** son ejemplos de esta variabilidad interna, aunque sus mecanismos son diferentes.[^base-sistema][^slides-sistema]
+- **Astronómicos:** variaciones de la radiación emitida por el Sol y de los parámetros orbitales terrestres.
+- **Terrestres:** cambios en la composición atmosférica, actividad volcánica y procesos tectónicos.
+
+> [!idea] Por qué el vapor de agua cuenta como retroalimentación
+> Cuando aumenta la temperatura, aumenta la cantidad de vapor de agua que el aire puede contener antes de saturarse. Si aumenta el vapor, también aumenta su efecto invernadero, y eso refuerza el calentamiento inicial. Así entra el vapor de agua en el [[Física/Grado/1º/Terra, Ambiente e Clima/02 Balance radiativo y atmósfera#Gases de efecto invernadero y nubes|balance radiativo]] cuando responde a una perturbación previa.[^base-sistema][^slides-sistema]
+
+>[!idea]
+>La rotación de la Tierra da lugar al ciclo diario de la radiación solar incidente, que es nula durante la noche y alcanza generalmente su máximo alrededor del mediodía solar. El movimiento de traslación, junto con la inclinación del eje terrestre, origina el ciclo estacional. 
+
+A estas variaciones se suman las generadas por la propia dinámica atmosférica y por las interacciones entre la atmósfera y el océano, responsables de fluctuaciones de un día para otro y de un año a otro. El **Niño–Oscilación del Sur (ENSO)** y la **Oscilación del Atlántico Norte (NAO)** son dos ejemplos de variabilidad interna, aunque responden a mecanismos físicos distintos.[^base-sistema][^slides-sistema]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Qué distingue la variabilidad climática forzada de la variabilidad interna?
+===
+> [!important] Respuesta
+> La variabilidad forzada tiene su origen en perturbaciones externas al sistema considerado, mientras que la variabilidad interna surge de su propia dinámica e interacciones.
+```
 
 ### Escalas temporales de la variabilidad
 
-Las escalas de variación van del ciclo diario a los cambios tectónicos. La rotación organiza el día; el movimiento orbital, el año. Perturbaciones meteorológicas y modos acoplados entre océano y atmósfera evolucionan más rápido que la deriva continental, la formación de montañas y las glaciaciones. En escalas largas, excentricidad, oblicuidad y precesión redistribuyen la radiación solar. Sobre esas señales se superponen fluctuaciones propias del sistema.[^slides-sistema]
+Los fenómenos que intervienen en el clima terrestre se desarrollan en escalas temporales muy diferentes, desde unas pocas horas hasta millones de años.
 
-Los ciclos orbitales citados tienen períodos aproximados de 100 ka para la excentricidad, 41 ka para la oblicuidad y 23 ka para la precesión; ka significa mil años. Son ritmos del forzamiento astronómico. La respuesta climática no repite necesariamente un mismo estado en cada ciclo, porque también depende del acoplamiento entre componentes.[^base-clima][^slides-sistema]
+Mientras que las perturbaciones meteorológicas pueden evolucionar en cuestión de horas o días, algunos fenómenos derivados de la interacción entre el océano y la atmósfera se prolongan durante años o décadas. A escalas mucho mayores tienen lugar procesos como la deriva continental, la formación de cordilleras o los ciclos glaciares.
+
+Incluso <mark style="background:#b1ffff">la geometría de la órbita terrestre y la orientación de su eje experimentan variaciones a lo largo de miles de años</mark>, modificando la distribución geográfica y estacional de la radiación solar. A estas variaciones se superponen las fluctuaciones generadas por la propia dinámica del sistema climático.[^slides-sistema]
+
+#### Ciclos de Milanković
+
+A principios del siglo XX, el matemático y geofísico serbio Milutin Milanković estudió cómo las variaciones de la órbita terrestre y de la orientación de su eje modificaban la distribución de la radiación solar sobre el planeta. Sus trabajos permitieron establecer una relación entre estas variaciones astronómicas y la sucesión de períodos glaciares e interglaciares.
+
+Estas variaciones, conocidas como **<mark style="background:#b1ffff">ciclos de Milanković</mark>**, se manifiestan principalmente a través de tres parámetros:
+
+- **Excentricidad:** describe cuánto se aparta la órbita terrestre de una circunferencia. Cuanto mayor es la excentricidad, mayor es la diferencia entre las distancias máxima y mínima de la Tierra al Sol, denominadas afelio y perihelio, respectivamente.
+- **Oblicuidad:** corresponde al ángulo que forma el eje de rotación terrestre con la perpendicular al plano orbital. Una mayor inclinación acentúa el contraste entre las estaciones, especialmente en latitudes altas.
+- **Precesión climática:** resulta de los cambios en la orientación del eje de rotación terrestre y de la propia órbita. Estas variaciones modifican la posición que ocupa la Tierra en su órbita durante cada estación y, con ello, la distribución estacional de la radiación solar.[^milankovic]
+
+| Parámetro | Período característico |
+| --- | ---: |
+| Excentricidad | 100 000 años |
+| Oblicuidad | 41 000 años |
+| Precesión climática | 23 000 años |
+
+>[!warning] Cuidado
+>Estos períodos son aproximados y corresponden a las escalas características del forzamiento astronómico consideradas en el curso. No implican que el clima terrestre reproduzca necesariamente un mismo estado al completarse cada ciclo, pues su respuesta depende también del acoplamiento entre los componentes del sistema.[^base-clima][^slides-sistema]
+
+En realidad, las variaciones orbitales no presentan una única periodicidad. La precesión climática, por ejemplo, posee componentes próximas a los 19 000 y 23 000 años.[^milankovic]
+
+La importancia climática de los ciclos de Milanković reside fundamentalmente en cómo redistribuyen la radiación solar entre las distintas estaciones y latitudes, más que en las pequeñas variaciones que introducen en la cantidad total de energía recibida anualmente por el planeta.
+
+Una disminución de la radiación solar durante el verano en latitudes altas puede reducir la fusión de la nieve acumulada durante el invierno. Si esta situación se prolonga, la nieve puede acumularse progresivamente y contribuir al crecimiento de las masas de hielo continentales. El consiguiente aumento del [[Albedo|albedo]] favorece la reflexión de una mayor proporción de la radiación solar, lo cual acabaría por amplificar el enfriamiento inicial.
+
+Los ciclos orbitales proporcionan así un forzamiento astronómico al que responde el sistema climático a través de su propia dinámica y de sus mecanismos de retroalimentación.[^milankovic]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
 tags:
   - fisica
   - clima
+  - milankovic
 ---
 > [!note] Pregunta
-> ¿Cuáles son los períodos orbitales aproximados citados para excentricidad, oblicuidad y precesión, y qué significan?
+> ¿Cuáles son los tres parámetros asociados a los ciclos de Milanković y sus períodos característicos?
 ===
 > [!important] Respuesta
-> Unos 100 ka, 41 ka y 23 ka, respectivamente: periodicidades del forzamiento astronómico, no repetición exacta del estado climático.
+> - **Excentricidad:** 100 ka.
+> - **Oblicuidad:** 41 ka.
+> - **Precesión climática:** aproximadamente 23 ka.
+>
+> Siendo $1\,\mathrm{ka}=1000\,\mathrm{años}$.
 ```
 
 ```anki
@@ -288,19 +401,64 @@ deck: Física::Terra, Ambiente e Clima::Sistema climático
 tags:
   - fisica
   - clima
+  - milankovic
 ---
 > [!note] Pregunta
-> ¿Qué distingue una variación climática forzada de una variación interna en el modelo atmósfera-océano?
+> ¿Qué propiedades geométricas del sistema Tierra-Sol se modifican durante los ciclos de Milanković?
 ===
 > [!important] Respuesta
-> La primera responde a un cambio de las condiciones impuestas al sistema elegido; la segunda surge de su propia dinámica e interacciones bajo esas condiciones.
+> - **Excentricidad:** la forma de la órbita terrestre.
+> - **Oblicuidad:** la inclinación del eje de rotación.
+> - **Precesión climática:** la relación entre la orientación del eje terrestre y la posición orbital correspondiente a cada estación.
+```
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+  - milankovic
+---
+> [!note] Pregunta
+> ¿Cómo afectaría un aumento de la oblicuidad terrestre al contraste estacional?
+===
+> [!important] Respuesta
+> Aumentaría el contraste entre verano e invierno, especialmente en latitudes altas, debido a las mayores diferencias estacionales en el ángulo de incidencia de la radiación solar y en la duración del día.
+```
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+  - milankovic
+---
+> [!note] Pregunta
+> ¿Por qué una disminución de la radiación solar durante el verano en latitudes altas puede favorecer el crecimiento de las masas de hielo continentales?
+===
+> [!important] Respuesta
+> Porque reduce la fusión estival de la nieve acumulada durante el invierno, permitiendo su acumulación progresiva. El aumento del albedo asociado a la expansión del hielo puede amplificar posteriormente el enfriamiento.
+```
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+  - milankovic
+---
+> [!note] Pregunta
+> ¿Por qué los períodos de los ciclos de Milanković no implican una repetición exacta del clima terrestre?
+===
+> [!important] Respuesta
+> Porque representan las periodicidades del forzamiento astronómico, no las de la respuesta climática. Esta depende también del estado del sistema, de las interacciones entre sus componentes y de sus mecanismos de retroalimentación.
 ```
 
 ## Clima, variabilidad y cambio climático
 
 ### Clima y variabilidad climática
 
-El **clima**, en sentido geofísico, se define como el tiempo meteorológico medio o, con mayor precisión, como la descripción estadística de las variables meteorológicas de una región durante un período de referencia. La temperatura, la precipitación y otras variables se caracterizan mediante sus valores medios, su dispersión y la frecuencia de sus extremos.[^base-clima]
+El **clima**, en sentido geofísico, se define como <mark style="background:#d2cbff">el tiempo meteorológico medio o, con mayor precisión, como la descripción estadística de las variables meteorológicas de una región durante un período de referencia</mark>. La temperatura, la precipitación y otras variables se caracterizan mediante sus valores medios, su dispersión y la frecuencia de sus extremos.[^base-clima]
 
 > [!definicion] Clima
 > Descripción estadística del tiempo meteorológico de una región durante un período. Incluye la distribución de temperatura, precipitación y otras variables: medias, dispersión y frecuencia de extremos[^base-clima][^slides-clima]
@@ -334,13 +492,15 @@ tags:
 > Treinta años. Las normales estándar se actualizan cada década; 1961–1990 sigue como referencia para evaluar cambios climáticos.
 ```
 
-Para calcular, por ejemplo, la temperatura media de julio de un período, llamemos $X_i$ a la temperatura media de julio del año $i$, con $i=1,\ldots,n$ y $n\geq1$. El promedio es la suma de esos valores dividida por el número de años:
+Para calcular la temperatura media de julio durante un determinado período, denotemos por $X_i$ la temperatura media de julio del año $i$, con $i=1,\ldots,n$ y $n\geq1$.
+
+La **media aritmética** de estas observaciones se obtiene sumando las temperaturas medias de julio de cada año y dividiendo el resultado por el número de años considerados:
 
 $$
-\bar X=\frac{1}{n}\sum_{i=1}^{n}X_i.
+\bar{X}=\frac{1}{n}\sum_{i=1}^{n}X_i.
 $$
 
-El símbolo $\bar X$ nombra la temperatura media de julio en el período. Conserva las mismas unidades que cada $X_i$, por ejemplo grados Celsius.
+La magnitud $\bar{X}$ representa la temperatura media de julio durante el período estudiado y conserva las mismas unidades que las observaciones individuales, en este caso grados Celsius ($^\circ\mathrm{C}$).
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -349,19 +509,55 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿Cómo se calcula la media descriptiva de $n$ observaciones y qué unidades conserva?
+> ¿Cómo se calcula la media aritmética de $n$ observaciones y en qué unidades se expresa?
 ===
 > [!important] Respuesta
-> Como $\bar X=(1/n)\sum_i X_i$; conserva las mismas unidades que las observaciones.
+> $$
+> \bar{X}=\frac{1}{n}\sum_{i=1}^{n}X_i
+> $$
+> Se expresa en las mismas unidades que las observaciones originales.
 ```
 
-La media no indica cuánto se apartan los años de ese centro. La varianza descriptiva promedia los cuadrados de las diferencias $X_i-\bar X$; elevarlas al cuadrado evita que desviaciones positivas y negativas se cancelen:
+Sin embargo, dos períodos pueden presentar una misma temperatura media y experimentar fluctuaciones muy diferentes de un año a otro. La media, por sí sola, no proporciona información sobre la dispersión de las observaciones.
+
+La **varianza descriptiva** mide esta dispersión mediante el promedio de los cuadrados de las desviaciones respecto a la media:
 
 $$
-s^2=\frac{1}{n}\sum_{i=1}^{n}(X_i-\bar X)^2.
+s^2=\frac{1}{n}\sum_{i=1}^{n}(X_i-\bar{X})^2.
 $$
 
-El promedio de los cuadrados se expresa en unidades al cuadrado, aquí °C$^2$.
+Al elevar las desviaciones al cuadrado, se evita que aquellas situadas por encima de la media se cancelen con las situadas por debajo. Además, las desviaciones de mayor magnitud adquieren un peso mayor en el resultado.
+
+Como consecuencia de esta operación, la varianza se expresa en el cuadrado de las unidades originales, en este caso $(^\circ\mathrm{C})^2$.
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Pueden dos períodos presentar la misma temperatura media y distinta varianza? ¿Qué significaría físicamente?
+===
+> [!important] Respuesta
+> Sí. Aunque ambos períodos presenten la misma temperatura media, aquel con mayor varianza experimenta, en conjunto, mayores desviaciones cuadráticas respecto a esa media.
+```
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Cómo se calcula la varianza descriptiva y por qué se elevan al cuadrado las desviaciones respecto a la media?
+===
+> [!important] Respuesta
+> $$
+> s^2=\frac{1}{n}\sum_{i=1}^{n}(X_i-\bar{X})^2
+> $$
+> Para evitar la cancelación entre desviaciones positivas y negativas y obtener una medida de dispersión no negativa. Sus unidades son las de las observaciones elevadas al cuadrado.
+```
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -376,7 +572,11 @@ tags:
 > La dispersión cuadrática media respecto de la media, $s^2=(1/n)\sum_i(X_i-\bar X)^2$; sus unidades son las de $X$ al cuadrado.
 ```
 
-Los **percentiles** permiten situar una observación dentro de la distribución. El percentil 95, por ejemplo, es un valor que aproximadamente el 95 % de las observaciones de referencia no supera. Así puede evaluarse si la precipitación de un mes fue inusualmente baja o si una temperatura máxima estuvo entre las más altas de la serie. Las diapositivas aplican esta comparación a las temperaturas máximas y mínimas diarias de Lisboa durante la ola de calor de 2003. El resultado depende de la muestra y del período con los que se construye la distribución de referencia.[^slides-clima]
+Como consecuencia de esta operación, la varianza se expresa en el cuadrado de las unidades originales, en este caso $(^\circ\mathrm{C})^2$.
+
+![[media_varianza_clima.png|659]]
+
+Los **percentiles** permiten situar una observación dentro de la distribución. El percentil 95, por ejemplo, es un valor que aproximadamente el 95 % de las observaciones de referencia no supera. Así puede evaluarse si la precipitación de un mes fue inusualmente baja o si una temperatura máxima estuvo entre las más altas de la serie.[^slides-clima]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -469,9 +669,25 @@ Cada fila de la tabla resume un mes del año durante ese período de treinta añ
 
 El ciclo estacional se reconoce tanto en la temperatura como en la precipitación. Julio tiene una temperatura media de 22,4 °C y apenas 4,8 mm de precipitación; enero, 11,4 °C y 109,6 mm. La normal resume este contraste entre veranos cálidos y secos e inviernos más frescos y lluviosos, y proporciona una referencia para comparar las observaciones de otros años.[^base-clima]
 
+> [!procedimiento] Cómo leer una anomalía en la normal de Lisboa
+> Si un agosto tiene una media de 24,0 °C, la referencia de la tabla es la media **de agosto**, 22,8 °C. La anomalía es $24{,}0-22{,}8=+1{,}2\,{}^\circ\mathrm{C}$. Si usáramos enero como referencia, en la resta se colaría el ciclo estacional.
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> La media de agosto es 24,0 °C en un año dado. En la normal de Lisboa, julio tiene 22,4 °C y agosto 22,8 °C. ¿Cuál es la anomalía?
+===
+> [!important] Respuesta
+> $24{,}0-22{,}8=+1{,}2\,{}^\circ\mathrm{C}$. La referencia debe corresponder al mismo mes y a una localización comparable.
+```
+
 ### Cambio de la media y de la dispersión
 
-![[Cap1_Teoria_18_09_2018.pdf#page=4]]
+![[assets/tac01-fig-1-02-distribuciones.png]]
 
 *Figura 1.2.* En **a**, la distribución se desplaza y cambia su media. En **b**, se ensancha y aumenta la varianza, pero el centro permanece. En **c**, cambian ambas propiedades y se alarga especialmente la cola cálida.
 
@@ -504,9 +720,12 @@ La Organización Meteorológica Mundial y el Programa de las Naciones Unidas par
 
 ## Clasificación climática de Köppen
 
-La temperatura y la disponibilidad de agua condicionan la distribución de la vegetación. Köppen, formado en botánica y geografía, aprovechó esa relación para establecer una clasificación de los climas alrededor de 1900, desarrollada después por Geiger. Los grupos se distinguen mediante umbrales de temperatura y precipitación que guardan relación con los grandes biomas o conjuntos regionales de vegetación.
+La temperatura y la disponibilidad de agua son dos de los principales factores que condicionan la distribución de la vegetación terrestre. A finales del siglo XIX, Wladimir Köppen aprovechó esta relación para desarrollar una clasificación climática que posteriormente sería perfeccionada por Rudolf Geiger.
 
-La altitud, la humedad y la distancia al océano ayudan a entender los contrastes regionales que recoge el mapa. El código permite describirlos de forma abreviada: la primera letra identifica el **grupo A–E**; la segunda precisa el régimen de lluvias o el subtipo correspondiente; y la tercera, cuando se utiliza, añade información térmica. Los criterios se aplican a datos climáticos de un período definido.[^base-clima]
+>[!idea]
+>Los distintos grupos climáticos se delimitan mediante umbrales de temperatura y precipitación, estrechamente relacionados con la distribución geográfica de los grandes biomas terrestres.
+
+Factores como la altitud, la humedad y la distancia al océano permiten explicar buena parte de los contrastes climáticos regionales. La clasificación de Köppen-Geiger los recoge mediante un código de hasta tres letras: la primera identifica el grupo climático principal (**A–E**), la segunda describe el régimen de precipitaciones o el subtipo climático y la tercera, cuando procede, precisa sus características térmicas. Para establecer estos códigos se utilizan registros de temperatura y precipitación correspondientes a un período climatológico definido.[^base-clima]
 
 > [!definicion] Clase climática de Köppen
 > Código de dos o tres letras asignado mediante umbrales de temperatura y precipitación. La primera letra identifica el grupo principal; las siguientes precisan la distribución de las lluvias y las características térmicas, según el grupo.[^base-clima]
@@ -530,13 +749,13 @@ La tabla abreviada resume los cinco grupos con sus códigos y criterios generale
 
 La fila B de esta tabla abreviada señala menos de 500 mm, pero ese valor no basta para clasificar un clima árido. En la tabla detallada, el umbral depende también de la temperatura y de la distribución estacional de la precipitación[^base-clima].
 
-| Código | Grupo | Rasgos y umbrales recogidos en la tabla abreviada |
-|:--|:--|:--|
-| A | Tropical | Clima megatérmico; temperatura media del mes más frío >18 °C; sin invierno definido; precipitación anual elevada, superior a la evapotranspiración potencial anual. |
-| B | Árido | Clima seco; la tabla abreviada indica precipitación anual <500 mm, evapotranspiración potencial anual mayor que precipitación y ausencia de cursos de agua permanentes. |
-| C | Templado o templado cálido | Clima mesotérmico; la temperatura media de los tres meses más fríos queda entre −3 °C y 18 °C; la del mes más cálido >10 °C; verano e invierno definidos. |
-| D | Continental o templado frío | Clima microtérmico; temperatura media del mes más frío <−3 °C y la del mes más cálido >10 °C; verano e invierno definidos. |
-| E | Glacial | Clima polar o de alta montaña; temperatura media del mes más cálido <10 °C; verano poco definido o ausente. |
+| Código | Grupo                       | Rasgos y umbrales recogidos en la tabla abreviada                                                                                                                       |
+| :----- | :-------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A      | Tropical                    | Clima megatérmico; temperatura media del mes más frío >18 °C; sin invierno definido; precipitación anual elevada, superior a la evapotranspiración potencial anual.     |
+| B      | Árido                       | Clima seco; la tabla abreviada indica precipitación anual <500 mm, evapotranspiración potencial anual mayor que precipitación y ausencia de cursos de agua permanentes. |
+| C      | Templado o templado cálido  | Clima mesotérmico; la temperatura media de los tres meses más fríos queda entre −3 °C y 18 °C; la del mes más cálido >10 °C; verano e invierno definidos.               |
+| D      | Continental o templado frío | Clima microtérmico; temperatura media del mes más frío <−3 °C y la del mes más cálido >10 °C; verano e invierno definidos.                                              |
+| E      | Glacial                     | Clima polar o de alta montaña; temperatura media del mes más cálido <10 °C; verano poco definido o ausente.                                                             |
 
 ### Subclases y criterios del capítulo
 
@@ -579,7 +798,10 @@ La tabla reproduce los criterios impresos en el material docente para poder cons
 >
 > Cw compara el mes **más seco de invierno** con el **más húmedo de verano**: el primero recibe menos de una décima parte de la precipitación del segundo. Tras descartar Af, Am exige que el mes más seco alcance al menos $100-P/25$ mm; por debajo corresponde Aw en los casos de invierno seco. Los límites de 10 mm y $P/25$ del PDF son erróneos. Usar 0 °C o −3 °C para separar C y D corresponde, en cambio, a convenciones diferentes.[^koppen-peel]
 
-En el sur de Portugal, **Csa** reúne tres rasgos: grupo templado de invierno suave, verano seco y verano cálido. En buena parte de Europa oriental, **Dfb** indica un grupo de invierno frío, sin estación seca y con verano fresco. Para clasificar otra localidad, se comprueba primero la aridez; si no pertenece a B, se determina el grupo térmico y se completan las letras restantes.[^base-clima][^koppen-peel]
+#### Ejemplo - Portugal es Csa
+En la [[#Una normal de Lisboa|normal de Lisboa]] llueven 750,7 mm al año, de los que cerca del 79 % caen de octubre a marzo. Con una media anual de unos 16,8 °C, el umbral de aridez es $20T\approx336$ mm. Descartado B, los 11,4 °C del mes más frío y los 22,8 °C del más cálido sitúan a Lisboa en el grupo **C**.
+
+En julio caen 4,8 mm, menos de 40 mm y de un tercio de los 113,5 mm que recibe noviembre, el mes más lluvioso del semestre de invierno. De ahí sale la **s**. La **a** viene de agosto, que supera los 22 °C de media. En el mapa, **Csa** aparece en el sur de Portugal y **Dfb** en buena parte de Europa oriental.[^base-clima][^koppen-peel]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -594,9 +816,9 @@ tags:
 > Se comprueba primero la aridez B; si no se cumple, se determina A, C, D o E. Después se asignan el subtipo o régimen de lluvias y, cuando corresponde, la tercera letra térmica.
 ```
 
-![[Cap1_Teoria_18_09_2018.pdf#page=9]]
+![[assets/tac01-fig-1-03-koppen.png]]
 
-*Figura 1.3.* Los mapas mundial y europeo sitúan los códigos Af, Am, Aw; BWh, BWk, BSh, BSk; Csa, Csb, Cwa, Cwb, Cwc, Cfa, Cfb, Cfc; Dsa, Dsb, Dsc, Dsd, Dwa, Dwb, Dwc, Dwd, Dfa, Dfb, Dfc, Dfd; ET y EF.
+*Figura 1.3.* Los mapas mundial y europeo sitúan los códigos descritos anteriormente.
 
 El mapa europeo permite reconocer los climas mediterráneos del sur, los oceánicos de la fachada occidental y los continentales del interior y del este. Sus límites resumen la transición entre los regímenes de temperatura y precipitación usados en la clasificación.[^base-clima]
 
@@ -630,17 +852,17 @@ tags:
 
 ## Variaciones climáticas del período instrumental
 
-Las observaciones instrumentales permiten seguir la evolución reciente del sistema climático mediante medidas de temperatura, precipitación, hielo, nivel del mar y composición atmosférica. La ampliación de las redes de observación hizo posible pasar de series locales a estimaciones regionales y globales, aunque la cobertura sigue siendo desigual entre lugares y épocas.[^base-clima][^slides-instrumental]
+Las observaciones instrumentales permiten seguir la evolución reciente del sistema climático mediante <u>medidas de temperatura, precipitación, hielo, nivel del mar y composición atmosférica</u>. La ampliación de las redes de observación hizo posible pasar de series locales a estimaciones regionales y globales, aunque la cobertura sigue siendo desigual entre lugares y épocas.[^base-clima][^slides-instrumental]
 
 ### Cómo se construyó el registro
 
-Las observaciones regulares crecieron a finales del siglo XIX, impulsadas por la agricultura y la navegación. A comienzos del XX, las estaciones cubrían grandes regiones de ambos hemisferios. Los buques ya anotaban desde mediados del XIX temperatura del aire y del mar, presión, viento, oleaje y hielo, pero el océano seguía teniendo grandes vacíos de observación.
+Las redes de observación meteorológica comenzaron a extenderse a finales del siglo XIX, impulsadas principalmente por las necesidades de la agricultura y la navegación. A comienzos del siglo XX, las estaciones meteorológicas cubrían ya amplias regiones de ambos hemisferios. Desde mediados del siglo XIX, los buques registraban sistemáticamente la temperatura del aire y del mar, la presión atmosférica, el viento, el oleaje y la presencia de hielo. Sin embargo, grandes extensiones oceánicas seguían careciendo de observaciones.
 
-La coordinación nacional y las telecomunicaciones hicieron más rápida la reunión de datos y la emisión de avisos. Desde 1920, aviones observaron la baja atmósfera; durante la Segunda Guerra Mundial, vuelos más altos identificaron corrientes intensas —los *chorros*— por encima de unos 6–7 km. Los globos sonda añadieron perfiles verticales. En abril de 1960, el primer satélite meteorológico extendió la observación a grandes regiones desde el espacio.
+La coordinación de los servicios meteorológicos nacionales y el desarrollo de las telecomunicaciones permitieron reunir los datos con mayor rapidez y emitir avisos meteorológicos con mayor antelación. A partir de 1920, los aviones comenzaron a realizar observaciones en las capas inferiores de la atmósfera. Durante la Segunda Guerra Mundial, los vuelos a mayores altitudes permitieron identificar intensas corrientes de aire, conocidas como corrientes en chorro (jet streams), por encima de los 6–7 km de altitud. Paralelamente, los globos sonda permitieron estudiar cómo variaban la temperatura, la presión y la humedad con la altura. En abril de 1960, el lanzamiento del primer satélite meteorológico dedicado inauguró una nueva etapa en la observación de la atmósfera desde el espacio.
 
-Las estaciones de superficie, los perfiles de los globos sonda y las observaciones desde satélites se complementan. Al reunirlos, se puede estudiar tanto la evolución temporal como la distribución horizontal y vertical de las variables atmosféricas.[^base-clima]
+La combinación de las observaciones realizadas desde la superficie terrestre, los perfiles verticales obtenidos mediante globos sonda y la amplia cobertura geográfica de los satélites permite estudiar la evolución de las variables atmosféricas tanto en el espacio tridimensional como en el tiempo..[^base-clima]
 
-> [!procedimiento] Leer una serie climática
+> [!procedimiento] Como leer una serie climática
 > Antes de interpretar una serie, identifica la variable y su unidad. Distingue una medida local de un promedio regional o global y comprueba cuál es el período base de las anomalías. Observa la escala y la cobertura espacial; calcula una pendiente solo para el intervalo indicado. Por último, revisa si cambiaron los instrumentos, el emplazamiento o el método.
 >
 > Para leer ejes y representar series, consulta [[Física/Preuniversitario/4 ESO/01 Trabajo científico y herramientas/Representación e interpretación de datos|Representación e interpretación de datos]]. Una tendencia se expresa en unidades de la variable por unidad de tiempo, por ejemplo °C/década o mm/año[^base-clima].
@@ -660,13 +882,25 @@ tags:
 
 ### Temperatura del aire
 
-La temperatura del aire es uno de los indicadores con series más prolongadas. El gráfico de GISS/NASA muestra anomalías estacionales desde **1880 hasta el invierno de 2016**, respecto de la referencia 1901–2000. El rótulo **Land** indica que corresponde a las tierras emergidas. Una media móvil de cinco años y un **suavizado LOWESS de 30 años**, obtenido mediante ajustes locales, ayudan a reconocer la evolución por encima de las oscilaciones cortas. Son dos formas diferentes de suavizar la serie.
+La temperatura del aire es una de las variables climáticas para las que disponemos de registros históricos más extensos.
 
-Para diferencias de temperatura, kelvin y grados Celsius tienen el mismo tamaño: $1\,\mathrm K$ de diferencia equivale a $1\,^{\circ}\mathrm C$.
+![[giss_land_seasonal_temperature_anomaly.png]]
 
-El capítulo cita un aumento medio global de **+1 °C desde 1880**. La tasa indicada para el conjunto del intervalo es de unos **0,08 °C/década**, y para los últimos cincuenta años de esa serie, **0,14 °C/década**. El gráfico terrestre marca **+0,21 K/década desde 1976**. Cada tasa corresponde a su propio período y dominio espacial; la comparación muestra por qué ambos deben acompañar siempre a una cifra de calentamiento.
+*Anomalías estacionales de temperatura en tierras emergidas, NASA GISS, marzo de 1880 a febrero de 2016.* El cero corresponde a la referencia de 1901–2000. «Land» delimita la serie a tierra firme. El último dato, febrero de 2016, se marcó como estimado.[^base-clima][^slides-instrumental]
 
-La combinación de estaciones exige tener en cuenta cambios locales, como la urbanización, y homogeneizar las series cuando se modifican los instrumentos o el emplazamiento. Las diferencias de cobertura y método afectan a la estimación final. Con estas precauciones se comparan las bases globales incluidas en las diapositivas de 2025, que sitúan los diez años anteriores entre los más cálidos de su registro iniciado en 1850.[^base-clima][^slides-instrumental]
+Para distinguir la tendencia climática de las fluctuaciones a corto plazo, el gráfico incorpora dos técnicas de suavizado: una media móvil de cinco años y un **suavizado LOWESS de 30 años**, basado en ajustes de regresión local.
+
+Al trabajar con anomalías o diferencias de temperatura, un incremento de $1\,\mathrm{K}$ equivale a uno de $1\,{}^\circ\mathrm{C}$, puesto que ambas escalas poseen el mismo tamaño de unidad.
+
+El capítulo recoge un aumento de la temperatura media global de aproximadamente **+1 °C desde 1880**, con una tasa de calentamiento de unos **0,08 °C/década** para el conjunto del período y de **0,14 °C/década** durante sus últimos cincuenta años. Si consideramos únicamente las tierras emergidas, el gráfico muestra una tasa de **+0,21 K/década desde 1976**. Estas cifras corresponden a intervalos temporales y dominios geográficos diferentes, por lo que cualquier comparación debe tener en cuenta tanto el período estudiado como la región que representan los datos.
+
+La construcción de series climáticas a partir de numerosas estaciones meteorológicas requiere considerar fenómenos locales, como el crecimiento de las ciudades, así como posibles discontinuidades en los registros debidas a cambios de instrumentación o de emplazamiento. Para reducir la influencia de estas discontinuidades se recurre a técnicas de homogeneización.
+
+![[global_surf_temp.png]]
+
+Las diferencias en la cobertura geográfica y en los métodos de tratamiento de los datos explican parte de las discrepancias entre las distintas bases de datos climáticas globales. A pesar de ellas, las bases de datos recogidas en las diapositivas de 2025 coinciden en situar los diez años anteriores entre los más cálidos del registro instrumental iniciado en 1850.[^base-clima][^slides-instrumental]
+
+![[land_ocean_temperatures.png]]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -681,27 +915,41 @@ tags:
 > Se refieren a dominios espaciales, períodos y métodos distintos; la tendencia terrestre no equivale al promedio global y ninguna de las tasas debe tratarse como constante universal.
 ```
 
-![[Cap1_Teoria_18_09_2018.pdf#page=10]]
-
-*Figura 1.4.* El eje vertical expresa la anomalía de temperatura terrestre en K y el horizontal, los años. La media móvil de cinco años y el suavizado LOWESS de treinta años separan visualmente las fluctuaciones cortas de la tendencia de fondo.
-
-La base 1901–2000 fija el cero de las anomalías; no representa una temperatura absoluta. El punto final corresponde a febrero de 2016 y está rotulado como estimación basada en el análisis GFS[^base-clima].
-
 La estación del **Instituto Dom Luiz**, en Lisboa, dispone de observaciones desde 1857. La figura presenta las temperaturas medias anuales aproximadamente entre 1860 y 2000, junto con una curva roja que corresponde a la media móvil de cinco años. La serie permite examinar cómo se manifiesta el calentamiento en una localidad y cuánto fluctúa la temperatura de un año a otro.[^base-clima]
 
-![[Cap1_Teoria_18_09_2018.pdf#page=11]]
-
-*Figura 1.5.* La curva presenta la temperatura media anual de Lisboa, aproximadamente entre 15 y 18 °C, junto a su promedio móvil de cinco años. El promedio suaviza las variaciones de un año a otro; no sustituye las observaciones ni corrige sesgos instrumentales[^base-clima].
+![[evol_temp_lisbon.png|*Figura 1.5.* La curva presenta la temperatura media anual de Lisboa, aproximadamente entre 15 y 18 °C, junto a su promedio móvil de cinco años. El promedio suaviza las variaciones de un año a otro; no sustituye las observaciones ni corrige sesgos instrumentales]]
 
 ### Hielo marino ártico
 
-Las estimaciones de hielo marino se mantienen relativamente estables hasta los años sesenta y descienden después, con una caída más rápida desde los ochenta. Antes de la observación satelital, expediciones y mapas cubrían regiones y fechas dispersas; por eso permiten una comparación menos completa.
+Antes de la llegada de los satélites meteorológicos, el conocimiento de la extensión del hielo marino ártico procedía fundamentalmente de expediciones polares y registros cartográficos. Aunque estas observaciones permiten reconstruir parcialmente su evolución histórica, su carácter discontinuo y la dificultad de abarcar una región tan extensa introducen cierta incertidumbre en las estimaciones.
 
-Desde **1978**, las observaciones por satélite permiten comparar de forma más completa la cobertura del hielo marino en distintas estaciones. La figura muestra cambios porcentuales en marzo y septiembre entre 1978 y aproximadamente 2014. La disminución es más pronunciada en septiembre, al final del verano, y destacan los mínimos de **2007 y 2012**.[^base-clima]
+Los registros históricos indican que la cobertura de hielo marino permaneció relativamente estable hasta la década de 1960, cuando comenzó a disminuir. Esta pérdida se aceleró a partir de los años ochenta.[^base-clima]
 
-Conviene distinguir tres medidas. La **extensión** suma la superficie completa de las celdas donde la concentración de hielo alcanza al menos el 15 %; el **área** cuenta solo la fracción efectivamente cubierta por hielo dentro de ellas. El **volumen** incorpora además su espesor. Por tanto, una celda parcialmente helada contribuye más a la extensión que al área.[^nsidc-hielo]
+Desde 1978, las observaciones por satélite permiten estudiar la evolución de la cobertura de hielo marino con una resolución espacial y temporal mucho mayor.
 
-La serie histórica sitúa el volumen de septiembre por debajo de la mitad del registrado en los años setenta. Otra comparación expresa las anomalías de extensión de marzo y septiembre respecto de 1981–2020. La pérdida porcentual de volumen es mayor que la de cobertura superficial, porque el hielo también se adelgaza.[^base-clima][^slides-instrumental]
+![[TAC_Fig_1_6_Hielo_Artico.png]]
+
+*Figura 1.6. Evolución porcentual de la cobertura de hielo marino ártico en marzo y septiembre. Fuente: NOAA.*
+
+La figura muestra dos comportamientos estacionales claramente diferenciados. En marzo, hacia el final del invierno boreal, la cobertura de hielo experimenta una disminución relativamente moderada. En septiembre, tras los meses de deshielo estival, la tendencia descendente es mucho más pronunciada, destacando los mínimos registrados en 2007 y 2012.[^base-clima]
+
+![[TAC_Slide_37_Mapa_Extension.png]]
+
+*Evolución de la extensión del hielo marino ártico en septiembre de 1980, 1998 y 2012.*
+
+La representación cartográfica permite apreciar la magnitud de este retroceso. Las regiones que permanecían cubiertas de hielo al final del verano de 1980 ocupaban una superficie considerablemente mayor que las observadas en 2012.
+
+#### Extensión, área y volumen del hielo marino
+
+Para cuantificar la cantidad de hielo presente en el océano Ártico se emplean tres magnitudes diferentes:
+
+- **Extensión:** superficie total de las celdas de observación cuya concentración de hielo es igual o superior al 15 %.
+- **Área:** superficie efectivamente cubierta por hielo, calculada teniendo en cuenta su concentración dentro de cada celda considerada.
+- **Volumen:** cantidad total de hielo, teniendo en cuenta tanto la superficie que ocupa como su espesor.[^nsidc-hielo]
+
+Por ejemplo, una celda de $100\,\mathrm{km}^2$ con una concentración de hielo del 60 % contribuye con $100\,\mathrm{km}^2$ a la extensión, pero únicamente con $60\,\mathrm{km}^2$ al área.
+
+Esta distinción es importante porque una reducción del volumen de hielo no implica necesariamente una disminución proporcional de su extensión. El hielo puede adelgazar considerablemente sin que se produzca una variación equivalente de la superficie que ocupa.
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -710,21 +958,42 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿En qué se distinguen extensión, área y volumen del hielo marino?
+> ¿En qué se distinguen la extensión, el área y el volumen del hielo marino?
 ===
 > [!important] Respuesta
-> La extensión suma celdas completas con al menos un 15 % de hielo; el área pondera su superficie por la concentración de hielo. El volumen incorpora también el espesor y puede disminuir aunque la cobertura cambie poco.
+> - **Extensión:** superficie completa de las celdas con una concentración de hielo igual o superior al 15 %.
+> - **Área:** superficie efectivamente cubierta por hielo.
+> - **Volumen:** incorpora también el espesor del hielo.
 ```
 
-![[Cap1_Teoria_18_09_2018.pdf#page=11]]
+![[TAC_Slide_37_Extension_Artica.jpg]]
 
-*Figura 1.6.* El cambio porcentual de la cobertura es mayor en septiembre que en marzo, señal de que la pérdida de hielo depende de la estación.
+*Anomalías de la extensión del hielo marino ártico en marzo y septiembre respecto al período de referencia 1981–2020. Fuente: NOAA (2022).*
 
-El hielo **flotante** desplaza agua antes de fundirse; por el principio de Arquímedes, su fusión no aporta el aumento directo del nivel del mar que produce la pérdida de hielo continental. Su retroceso modifica el albedo y las condiciones de los ecosistemas marinos.[^base-clima]
+Los registros incorporados en las diapositivas permiten cuantificar la diferencia entre el retroceso invernal y el estival. Mientras que la extensión de marzo presenta una tendencia de disminución del 2,67 % por década, la de septiembre alcanza el 13,16 % por década.[^slides-instrumental]
 
-La proyección original, basada en las tasas consideradas entonces, situaba un Ártico sin hielo flotante al final del verano **hacia 2040**. También anticipaba posibles cambios en las especies y ahorro en las rutas marítimas entre el este de Asia y Europa, o la costa este de Estados Unidos.
+La pérdida de extensión al final del verano es, por tanto, aproximadamente cinco veces más rápida que al final del invierno, en términos porcentuales.
 
-La fecha de 2040 corresponde a la **proyección histórica** incluida en el PDF y depende de las tasas consideradas entonces.[^base-clima]
+![[TAC_Slide_38_Volumen_PIOMAS.png]]
+
+*Evolución del volumen de hielo marino ártico en abril y septiembre. Fuente: PIOMAS, Polar Science Center, University of Washington.*
+
+El retroceso resulta todavía más evidente cuando se estudia el volumen de hielo. Las estimaciones del modelo PIOMAS muestran cómo, a finales de los años setenta, el volumen de hielo marino en septiembre se situaba alrededor de los $17\,000\,\mathrm{km}^3$, mientras que a comienzos de la década de 2020 apenas alcanzaba los $5\,000\,\mathrm{km}^3$.
+
+La disminución porcentual del volumen es mayor que la de la cobertura superficial, puesto que el hielo no solo ocupa una superficie cada vez menor, sino que también pierde espesor.[^base-clima][^slides-instrumental]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Por qué la pérdida porcentual de volumen del hielo marino ártico puede ser mayor que la pérdida de área?
+===
+> [!important] Respuesta
+> Porque el volumen depende tanto del área cubierta como del espesor del hielo. La disminución simultánea de ambas magnitudes amplifica la pérdida de volumen.
+```
 
 ### Manto de hielo de Groenlandia
 
@@ -732,38 +1001,23 @@ Las diapositivas atribuyen al **manto de hielo de Groenlandia** una pérdida de 
 
 ### Nivel del mar
 
-Un **mareógrafo** mide la altura del mar respecto de una referencia fijada en tierra. El nivel que registra es relativo: cambia si asciende o desciende el terreno, si cambia la superficie del mar, o por ambos movimientos.
+#### Medición del nivel del mar
 
-Cascais y Lagos cuentan con registros portugueses desde comienzos del siglo XX. La corrección del movimiento vertical del terreno permite separar su contribución a la medida. Para estimar el nivel medio global se combinan registros costeros corregidos y, desde los años noventa, observaciones de altimetría satelital.[^base-clima]
+>[!definicion]
+>Un **mareógrafo** es un instrumento que registra continuamente las variaciones de altura de la superficie del mar respecto a una referencia fija situada en tierra firme.
 
-```anki
-deck: Física::Terra, Ambiente e Clima::Sistema climático
-tags:
-  - fisica
-  - clima
----
-> [!note] Pregunta
-> ¿Qué mide un mareógrafo y por qué su nivel es relativo?
-===
-> [!important] Respuesta
-> La altura del mar respecto de una referencia terrestre local; registra tanto cambios del mar como movimientos verticales del terreno.
-```
+La magnitud que mide es, por tanto, relativa. Una variación en el registro puede deberse tanto a un cambio en la altura de la superficie oceánica como a un movimiento vertical del propio terreno.
 
-Los indicios geológicos sitúan el cambio del nivel del mar entre **0 y 0,2 mm/año** durante los dos milenios previos al registro moderno. Al terminar el último máximo glacial, el nivel medio estaba unos **120 m** por debajo del actual. La mayor parte del ascenso tuvo lugar entre **18 y 8 ka** antes del presente.
+Si denotamos por $h_m$ la altura de la superficie del mar y por $h_t$ la altura de la referencia terrestre, la variación relativa del nivel del mar viene dada por:
 
-Una vez descontado el movimiento vertical del continente, las tasas del registro instrumental son **0,6 mm/año entre 1900–1930**, **1,4 mm/año entre 1930–1992** y **3,3 mm/año entre 1993–2015**. El aumento de la pendiente indica una aceleración en los intervalos comparados. Las diapositivas presentan también unos 10 cm en tres décadas de altimetría y cerca de 22 cm en 120 años de una serie combinada. Estas últimas cifras describen ascensos acumulados en períodos distintos.[^base-clima][^slides-instrumental]
+$$
+\Delta h_{\mathrm{rel}}=\Delta h_m-\Delta h_t.
+$$
 
-Como escenario para discutir impactos costeros, el material plantea **50 cm hasta finales del siglo XXI**. Es una proyección histórica, no una proyección vigente para el curso 2026/27[^base-clima].
+> [!ejemplo] Qué ve el mareógrafo si el puerto se eleva
+> Si la superficie del mar sube 3 mm y el terreno bajo el mareógrafo sube 5 mm, el registro local cambia $3-5=-2$ mm. En el puerto se ve una bajada relativa. El movimiento de la costa puede explicarse, por ejemplo, por el [[Física/Grado/1º/Terra, Ambiente e Clima/wiki/Ajuste isostático|ajuste isostático]] que sigue a la desaparición de un manto de hielo (véase [[Física/Grado/1º/Terra, Ambiente e Clima/04 Dinámica de la geosfera#Rebote isostático tras el deshielo|el caso del rebote posglacial]]).
 
-![[Cap1_Teoria_18_09_2018.pdf#page=13]]
-
-*Figura 1.7.* La serie representa la anomalía media del nivel del mar, en mm, desde 1900, a partir de mareógrafos ajustados y altimetría satelital.
-
-Los tramos de la curva tienen pendientes distintas: el ascenso acumulado no avanza a un ritmo uniforme[^base-clima].
-
-Hay dos mecanismos principales que elevan el nivel medio del mar. Al calentarse, el agua se expande; además, llega agua procedente del hielo **sobre tierra**, como los glaciares y los mantos de Groenlandia o la Antártida.
-
-El hielo marino flotante ya desplaza agua cuyo peso iguala al suyo, mientras que el hielo continental permanece fuera del océano hasta que su agua llega a él. Esta diferencia explica la contribución de los glaciares y los mantos al ascenso del nivel medio. Junto con la expansión térmica, ese aporte amenaza estuarios, manglares, islas bajas, puertos y poblaciones costeras.[^base-clima]
+Desde comienzos de la década de 1990, la altimetría satelital complementa estas observaciones, proporcionando mediciones con una cobertura geográfica mucho más amplia y permitiendo estimar la evolución del nivel medio global del mar.[^base-clima]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -772,31 +1026,10 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿Cuáles son los dos mecanismos principales que elevan el nivel medio del mar?
+> ¿Qué mide un mareógrafo y por qué se considera una medición relativa?
 ===
 > [!important] Respuesta
-> La expansión térmica del agua oceánica y el aporte de agua por la pérdida de hielo asentado sobre tierra.
-```
-
-### Dióxido de carbono atmosférico
-
-**Charles Keeling** inició la serie de $\mathrm{CO}_2$ en Mauna Loa, Hawái, a unos **3400 m** de altura y lejos de grandes fuentes emisoras locales. Las medidas muestran dos señales superpuestas: un aumento persistente y un ciclo anual.
-
-En primavera y verano boreales, la vegetación del hemisferio norte capta más dióxido de carbono mediante la fotosíntesis. La concentración desciende hacia **septiembre–octubre**. Durante otoño, invierno y primavera aumenta la concentración, que alcanza un máximo hacia **mayo**.[^noaa-co2]
-
-La oscilación anual se superpone al aumento sostenido de la concentración. El PDF sitúa las primeras medidas por encima de **400 ppm en 2013**. La unidad ppm significa partes por millón en volumen.[^base-clima]
-
-```anki
-deck: Física::Terra, Ambiente e Clima::Sistema climático
-tags:
-  - fisica
-  - clima
----
-> [!note] Pregunta
-> ¿Qué causa el ciclo estacional de CO₂ de Mauna Loa y en qué meses alcanza mínimos y máximos aproximados?
-===
-> [!important] Respuesta
-> La captación fotosintética boreal reduce el CO₂ hacia septiembre–octubre; la concentración aumenta desde entonces y alcanza un máximo aproximado en mayo.
+> Mide la altura de la superficie del mar respecto a una referencia terrestre local. Su registro depende tanto de las variaciones de la superficie oceánica como de los movimientos verticales del terreno.
 ```
 
 ```anki
@@ -806,23 +1039,27 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿Qué significa ppm al expresar la concentración atmosférica de CO₂?
+> ¿Puede un mareógrafo registrar un ascenso del nivel del mar sin que aumente la altura de la superficie oceánica?
 ===
 > [!important] Respuesta
-> Partes por millón en volumen: una fracción de volumen de CO₂ por cada millón de partes de aire.
+> Sí. Si el terreno sobre el que se encuentra el mareógrafo experimenta un hundimiento, aumenta la altura relativa del mar respecto a la referencia terrestre.
 ```
 
-![[Cap1_Teoria_18_09_2018.pdf#page=14]]
+#### Evolución desde el último máximo glacial
 
-*Figura 1.8.* La serie de Mauna Loa sube de unos 315 a 400 ppm entre 1960 y diciembre de 2015, con oscilaciones estacionales. El eje representa concentración atmosférica, no emisiones anuales[^base-clima].
+Las evidencias geológicas permiten reconstruir la evolución del nivel del mar mucho antes de que existieran instrumentos capaces de medirlo directamente.
 
-Parte del dióxido de carbono emitido permanece en el sistema durante mucho tiempo. Por eso, dejar de emitir no devuelve enseguida la concentración atmosférica a su nivel preindustrial.
+Durante el último máximo glacial (*Last Glacial Maximum*, LGM), hace aproximadamente 20 000 años, el nivel medio del mar se encontraba unos **120 metros por debajo del actual**. Una parte considerable del agua del planeta permanecía almacenada en los grandes mantos de hielo continentales.
 
-La proyección del material estima que, incluso si las actividades emisoras cesaran de inmediato, el retorno a niveles preindustriales tardaría más de mil años. También plantea que la concentración no bajaría de 400 ppm durante el próximo milenio. Es un escenario condicionado, no un resultado medido ni actualizado.[^base-clima]
+![[TAC_Slide_41_Ascenso_Posglacial.png]]
 
-La presentación de 2025 sitúa el hito de 400 ppm en 2014.[^slides-instrumental] La distinción temporal importa: NOAA sitúa en 2014 la primera media mensual superior a 400 ppm en Mauna Loa; una medida diaria puede cruzar ese umbral antes que la media mensual.[^noaa-co2]
+*Reconstrucción del ascenso del nivel del mar desde el último máximo glacial a partir de evidencias geológicas obtenidas en distintas regiones del planeta.*
 
-El océano absorbe y retiene gran parte del exceso de energía del sistema. Su elevada capacidad calorífica hace que el contenido oceánico de calor acumule la señal durante períodos largos, incluso cuando la temperatura del aire fluctúa más. En las series de 1850–2022, las temperaturas terrestres y oceánicas ascienden; la curva oceánica varía con más suavidad. La comparación también muestra **amplificación ártica**: el calentamiento regional puede superar la media global.[^slides-instrumental]
+Con el final de la última glaciación, la pérdida progresiva de estas masas de hielo devolvió grandes cantidades de agua a los océanos. La mayor parte del ascenso del nivel del mar tuvo lugar entre hace 18 000 y 8 000 años.
+
+La gráfica muestra que este proceso no se desarrolló a un ritmo constante. Se distinguen períodos de ascenso especialmente rápido, como el denominado *Meltwater Pulse 1A*, asociados a grandes aportes de agua procedente del deshielo continental.
+
+Posteriormente, el nivel del mar experimentó una relativa estabilización. Durante los dos milenios anteriores al registro instrumental moderno, las evidencias geológicas indican tasas medias de variación comprendidas entre 0 y 0,2 mm/año.[^base-clima][^slides-instrumental]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -831,10 +1068,117 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿Qué significa amplificación ártica?
+> ¿Por qué el nivel medio del mar se encontraba aproximadamente 120 metros por debajo del actual durante el último máximo glacial?
 ===
 > [!important] Respuesta
-> Que el calentamiento regional del Ártico puede ser mayor que la tendencia media global.
+> Porque una gran cantidad de agua permanecía almacenada en los mantos de hielo continentales, reduciendo el volumen de agua presente en los océanos.
+```
+
+#### Evolución durante el período instrumental
+
+Las primeras series instrumentales suficientemente consistentes para reconstruir la evolución del nivel medio del mar se remontan aproximadamente a 1900.
+
+![[TAC_Fig_1_7_Nivel_Mar.jpg|*Evolución del nivel medio global del mar a partir de registros de mareógrafos ajustados y observaciones de altimetría satelital.*|674]]
+
+El eje vertical representa la anomalía del nivel medio del mar, expresada en milímetros, mientras que el eje horizontal recoge su evolución temporal.
+
+La pendiente de la curva representa la tasa de variación del nivel medio del mar. Cuanto mayor es esta pendiente, más rápido se produce su ascenso.
+
+Una vez descontada la influencia de los movimientos verticales del terreno, el documento teórico establece las siguientes tasas medias:
+
+| Período | Tasa de ascenso |
+| --- | ---: |
+| 1900–1930 | 0,6 mm/año |
+| 1930–1992 | 1,4 mm/año |
+| 1993–2015 | 3,3 mm/año |
+
+La comparación de estos intervalos muestra que el nivel medio del mar no solo ha aumentado, sino que también lo ha hecho a un ritmo progresivamente mayor.[^base-clima]
+
+![[TAC_Slide_41_Serie_Combinada.png|Reconstrucción del nivel medio global del mar mediante mareógrafos y altimetría satelital, ampliada hasta 2023|427]] 
+
+
+#### Observaciones mediante altimetría satelital
+
+La altimetría satelital permite estudiar con mayor precisión la evolución reciente del nivel medio del mar. Al medir la distancia entre el satélite y la superficie oceánica, y conocer la posición orbital del instrumento, es posible determinar la altura de dicha superficie respecto a una referencia geodésica.
+
+![[TAC_Slide_41_Altimetria.png|*Evolución del nivel medio global del mar mediante altimetría satelital entre 1993 y 2022.*|628]]
+
+En esta serie, el ascenso acumulado alcanza aproximadamente 10 cm en tres décadas. Al dividir el registro en intervalos más cortos, se obtienen las siguientes tasas:
+
+| Período | Tasa de ascenso |
+| --- | ---: |
+| 1993–2002 | 2,1 mm/año |
+| 2003–2012 | 2,9 mm/año |
+| 2013–2022 | 4,5 mm/año |
+
+Para el conjunto de la serie, el gráfico indica una tendencia media de:
+
+$$
+3,33\pm0,4\ \mathrm{mm/año}.
+$$
+
+El aumento de las pendientes pone de manifiesto la aceleración del ascenso del nivel del mar durante los intervalos considerados.[^slides-instrumental]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Qué significado físico tiene la pendiente de una gráfica del nivel medio del mar frente al tiempo?
+===
+> [!important] Respuesta
+> Representa la tasa de variación del nivel medio del mar. Una pendiente positiva indica un ascenso, mientras que un aumento de la pendiente indica una aceleración de dicho ascenso.
+```
+
+#### Mecanismos físicos del ascenso del nivel del mar
+
+>[!idea]
+>Existen dos mecanismos fundamentales responsables del aumento del nivel medio global del mar: la expansión térmica del agua oceánica y el aporte de agua procedente de la pérdida de hielo continental.
+
+##### Expansión térmica
+
+Cuando aumenta la temperatura del océano, su densidad tiende a disminuir y, para una misma masa de agua, aumenta el volumen que ocupa.
+
+Esta relación puede comprenderse a partir de la definición de densidad:
+
+$$
+\rho=\frac{m}{V}.
+$$
+
+Si la masa permanece constante, una disminución de la densidad implica necesariamente un aumento del volumen:
+
+$$
+V=\frac{m}{\rho}.
+$$
+
+Por tanto, el nivel medio del mar puede aumentar como consecuencia del calentamiento oceánico sin que se incorpore al océano una cantidad adicional de agua.
+
+>[!consecuencia]
+>Este mecanismo se conoce como **expansión térmica** o contribución *termostérica* al ascenso del nivel del mar.
+
+##### Pérdida de hielo continental
+
+El segundo mecanismo está asociado a la pérdida de masa de los glaciares de montaña y de los grandes mantos de hielo de Groenlandia y la Antártida.
+
+>[!consecuencia]
+>A diferencia de la expansión térmica, este proceso sí aumenta la masa de agua contenida en los océanos. El agua que anteriormente permanecía almacenada sobre los continentes pasa a formar parte de la hidrosfera oceánica.
+
+Como vimos en el apartado dedicado al hielo marino ártico, la fusión del hielo flotante no produce, en primera aproximación, este mismo efecto. La diferencia se explica mediante el principio de Arquímedes.[^base-clima]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Cuáles son los dos mecanismos principales responsables del ascenso del nivel medio global del mar?
+===
+> [!important] Respuesta
+> - La expansión térmica del agua como consecuencia del calentamiento oceánico.
+> - El aporte de agua procedente de la pérdida de hielo continental.
 ```
 
 ```anki
@@ -844,13 +1188,48 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿Por qué el contenido oceánico de calor sirve como indicador del cambio climático?
+> ¿Puede aumentar el nivel medio del mar sin que aumente la masa de agua de los océanos?
 ===
 > [!important] Respuesta
-> Porque el océano tiene gran capacidad calorífica y respuesta lenta, por lo que integra la acumulación de energía durante períodos largos.
+> Sí. El calentamiento oceánico puede reducir la densidad del agua y aumentar su volumen, aun cuando su masa permanezca constante. Este mecanismo se denomina expansión térmica.
 ```
 
-Las diapositivas reúnen estas influencias mediante el **forzamiento radiativo efectivo**, una modificación del balance de energía expresada en W m$^{-2}$ respecto de una referencia. Un valor positivo favorece la acumulación de energía; uno negativo actúa en sentido contrario. La figura compara 2011 con 1750 y muestra aportes positivos de CO₂ y otros gases bien mezclados, ozono troposférico, vapor de agua estratosférico, hollín sobre nieve y estelas de condensación. Entre los negativos figuran aerosoles, cambios de uso del suelo, ozono estratosférico y vulcanismo. El total antropogénico, representado por la línea roja, es positivo en 2011. La figura se atribuye al IPCC (2014).[^slides-instrumental]
+#### Consecuencias ambientales y económicas
+
+La importancia del ascenso del nivel del mar no reside únicamente en su magnitud, sino también en la distribución geográfica de las poblaciones humanas y los ecosistemas.
+
+>[!consecuencia]
+>Un aumento de varias decenas de centímetros puede modificar considerablemente las condiciones de las regiones costeras de baja altitud, amenazando estuarios, manglares, islas, infraestructuras portuarias y núcleos de población. Además, eleva el nivel de partida sobre el que actúan las mareas y los temporales marítimos, favoreciendo las inundaciones costeras.
+
+> [!info] El escenario de 50 cm
+> En 2018 se usaron 50 cm de ascenso hasta finales del siglo XXI para ilustrar el orden de magnitud del impacto costero. Toma la cifra como un escenario histórico al leer esta sección.[^base-clima]
+
+### Concentración atmosférica de CO₂
+
+#### La curva de Keeling
+
+En 1958, el científico estadounidense Charles David Keeling inició un programa de medición sistemática de la concentración atmosférica de dióxido de carbono en el observatorio de Mauna Loa, situado a unos 3400 metros de altitud, en el archipiélago de Hawái.
+
+Su localización en medio del océano Pacífico, alejada de los principales núcleos industriales y urbanos, permite obtener mediciones representativas de la concentración atmosférica de fondo, reduciendo la influencia de las fuentes locales de emisión.
+
+De este programa surgió la denominada **curva de Keeling**, uno de los registros instrumentales más importantes para el estudio del cambio climático.[^base-clima]
+
+![[TAC_Fig_1_8_Keeling.jpg|Evolución de la concentración atmosférica de CO₂ en el observatorio de Mauna Loa]]
+
+>[!note]
+>La concentración se expresa en partes por millón (*ppm*), una unidad adimensional que indica la proporción de moléculas de una determinada especie química respecto al conjunto de moléculas presentes en el aire seco.
+
+Si denotamos por $N_{\mathrm{CO_2}}$ el número de moléculas de dióxido de carbono y por $N_{\mathrm{aire}}$ el número total de moléculas de aire seco, podemos expresar esta concentración como:
+
+$$
+C_{\mathrm{CO_2}}=\frac{N_{\mathrm{CO_2}}}{N_{\mathrm{aire}}}\cdot 10^6\ \mathrm{ppm}.
+$$
+
+Una concentración de 400 ppm equivale, por tanto, a una fracción molar del 0,04 %.
+
+En la gráfica se distinguen dos fenómenos superpuestos: una tendencia creciente a largo plazo y una oscilación que se repite anualmente.
+
+Cuando comenzaron las observaciones en 1958, la concentración atmosférica de CO₂ se situaba alrededor de las 315 ppm. En 2019, la serie mostraba valores superiores a las 410 ppm. La pendiente de la curva también aumenta con el tiempo, lo que refleja una aceleración del crecimiento de la concentración atmosférica.[^slides-instrumental]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -859,19 +1238,166 @@ tags:
   - clima
 ---
 > [!note] Pregunta
-> ¿Qué representa el forzamiento radiativo efectivo total de la figura y qué signo tenía el antropogénico en 2011?
+> ¿Qué dos fenómenos se distinguen en la curva de Keeling?
 ===
 > [!important] Respuesta
-> El balance de contribuciones radiativas positivas y negativas respecto de 1750; el total antropogénico era positivo en 2011.
+> Una tendencia creciente de la concentración atmosférica de CO₂ a largo plazo y una oscilación anual asociada principalmente al ciclo estacional de la vegetación del hemisferio norte.
 ```
 
+#### Ciclo estacional del CO₂ atmosférico
+
+La concentración de dióxido de carbono no aumenta de manera uniforme a lo largo del año. Las oscilaciones que confieren a la curva de Keeling su característica forma dentada se deben principalmente a la actividad biológica de la vegetación terrestre.
+
+![[TAC_49_mean_co2.png|*Medias mensuales de la concentración atmosférica de CO₂ en Mauna Loa entre 2015 y 2019. En rojo, las observaciones mensuales; en negro, la serie corregida de su componente estacional.*]]
+
+Durante la primavera y el verano boreales, el aumento de la actividad fotosintética favorece la absorción de CO₂ atmosférico. La vegetación incorpora parte de este carbono a su materia orgánica, reduciendo progresivamente su concentración en la atmósfera.
+
+La fotosíntesis puede representarse, de forma simplificada, mediante la siguiente reacción química:
+
+$$
+6\mathrm{CO_2}+6\mathrm{H_2O}
+\xrightarrow{\text{luz}}
+\mathrm{C_6H_{12}O_6}+6\mathrm{O_2}.
+$$
+
+<mark style="background:#d3f8b6">Durante el otoño y el invierno, la actividad fotosintética disminuye</mark>, mientras que la respiración de los organismos y la descomposición de materia orgánica continúan liberando CO₂. **El balance entre estos procesos vuelve a elevar la concentración atmosférica.**
+
+Aunque ambos hemisferios experimentan ciclos estacionales opuestos, el hemisferio norte posee una mayor superficie continental y una mayor extensión de vegetación terrestre. Su actividad biológica ejerce, por ello, una influencia dominante sobre la oscilación anual observada.
+
+En Mauna Loa, el máximo del ciclo estacional suele caer hacia mayo y el mínimo entre septiembre y octubre.[^base-clima][^slides-instrumental][^noaa-co2]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Por qué disminuye la concentración atmosférica de CO₂ durante la primavera y el verano del hemisferio norte?
+===
+> [!important] Respuesta
+> Porque aumenta la actividad fotosintética de la vegetación y la absorción de CO₂ supera, en conjunto, su liberación mediante la respiración y la descomposición de materia orgánica.
+```
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Por qué el ciclo estacional de la vegetación del hemisferio norte domina las oscilaciones anuales de la curva de Keeling?
+===
+> [!important] Respuesta
+> Porque el hemisferio norte contiene una mayor superficie continental y extensión de vegetación terrestre, por lo que sus intercambios estacionales de carbono con la atmósfera tienen mayor influencia.
+```
+
+#### Crecimiento de la concentración atmosférica
+
+>[!opcional]
+>A pesar de las oscilaciones estacionales, la concentración media de CO₂ aumenta de un año a otro. Esto indica que los mecanismos naturales de absorción de carbono no compensan completamente las emisiones.
+>
+> Podemos representar este desequilibrio mediante un balance simplificado de carbono atmosférico:
+>
+>$$ \frac{dM_{\mathrm{CO_2}}}{dt} = E-A$$
+>
+>donde:
+>
+>- $M_{\mathrm{CO_2}}$ es la masa de CO₂ presente en la atmósfera.
+>- $E$ representa la tasa total de emisión.
+>- $A$ representa la tasa total de absorción.
+>
+>Mientras las emisiones superen a la absorción, la cantidad de CO₂ almacenada en la atmósfera seguirá aumentando.
+>
+El 9 de mayo de 2013, la concentración media diaria registrada en Mauna Loa superó por primera vez las 400 ppm desde el inicio de las mediciones. En 2014, este umbral se superó también en varias medias mensuales, y en 2015 se superó en la media anual.[^noaa-400ppm]
+
+> [!idea] Un umbral, tres fechas
+> Una media mensual puede superar 400 ppm durante la primavera y caer por debajo en los meses siguientes. Por eso el primer día, el primer mes y el primer año que pasan de 400 ppm corresponden a fechas distintas.
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Por qué puede continuar aumentando la concentración atmosférica de CO₂ aunque disminuyan las emisiones anuales?
+===
+> [!important] Respuesta
+> Porque la concentración depende del balance entre las emisiones y la absorción, no únicamente de la cantidad emitida cada año. Mientras las emisiones superen a la absorción, seguirá acumulándose CO₂ en la atmósfera.
+```
+
+#### Evolución paleoclimática del CO₂
+
+El registro instrumental de Mauna Loa abarca apenas unas décadas, una fracción insignificante de la historia climática terrestre. Para determinar si las concentraciones observadas durante este período son habituales en la historia reciente del planeta, necesitamos ampliar considerablemente la escala temporal.
+
+Los testigos de hielo extraídos de las regiones polares contienen pequeñas burbujas de aire que quedaron atrapadas durante la formación del hielo. El análisis de su composición permite reconstruir la concentración atmosférica de diferentes gases en épocas anteriores a las primeras observaciones instrumentales.
+
+![[TAC_Slide_50_CO2_800ka.jpg|Reconstrucción de la concentración atmosférica de CO₂ durante los últimos 800 000 años mediante testigos de hielo, complementada con las observaciones instrumentales de Mauna Loa desde 1958.]]
+
+La gráfica muestra una sucesión de oscilaciones asociadas a los períodos glaciares e interglaciares. Durante los primeros, las concentraciones de CO₂ descendían hasta valores próximos a las 180 ppm, mientras que durante los períodos interglaciares alcanzaban aproximadamente las 280–300 ppm.
+
+Estas oscilaciones guardan relación con los ciclos glaciares estudiados anteriormente y con las interacciones entre los océanos, la atmósfera, la criosfera y la biosfera.
+
+El extremo derecho de la gráfica muestra un incremento que destaca tanto por su magnitud como por la rapidez con la que se ha producido. Las concentraciones superiores a las 400 ppm representadas en el registro instrumental exceden los valores observados durante los 800 000 años anteriores.[^slides-instrumental]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Cómo podemos conocer la concentración atmosférica de CO₂ anterior al registro instrumental?
+===
+> [!important] Respuesta
+> Mediante el análisis de las burbujas de aire conservadas en los testigos de hielo polar, que contienen muestras de la atmósfera del pasado.
+```
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Entre qué valores oscilaba aproximadamente la concentración atmosférica de CO₂ durante los ciclos glaciares e interglaciares de los últimos 800 ka?
+===
+> [!important] Respuesta
+> Alrededor de 180 ppm durante los períodos glaciares y entre 280 y 300 ppm durante los interglaciares.
+```
+
+#### Persistencia del CO₂ atmosférico
+
+Una de las dificultades asociadas al incremento de la concentración atmosférica de CO₂ reside en las diferentes escalas temporales de los procesos que regulan el ciclo del carbono.
+
+Parte del carbono emitido es absorbido relativamente rápido por la vegetación y las capas superficiales del océano. Sin embargo, otros mecanismos, como el transporte hacia el océano profundo y la [[Física/Grado/1º/Terra, Ambiente e Clima/wiki/Meteorización química de silicatos|meteorización química de silicatos]], actúan en escalas temporales mucho mayores.
+
+>[!note]
+>Por este motivo, el exceso de CO₂ atmosférico no posee un único tiempo característico de eliminación. Una fracción de la perturbación puede persistir durante siglos o incluso milenios.
+
+>[!conclusion]
+>Incluso si cesaran las emisiones antropogénicas, la recuperación de las concentraciones preindustriales podría requerir más de mil años. Esta estimación ilustra la persistencia de las perturbaciones introducidas en el ciclo global del carbono, aunque su evolución concreta depende de las emisiones futuras y de la respuesta de los sumideros naturales.[^base-clima]
+
+```anki
+deck: Física::Terra, Ambiente e Clima::Sistema climático
+tags:
+  - fisica
+  - clima
+---
+> [!note] Pregunta
+> ¿Por qué el cese de las emisiones antropogénicas de CO₂ no restablecería inmediatamente las concentraciones preindustriales?
+===
+> [!important] Respuesta
+> Porque los mecanismos naturales de eliminación del exceso de carbono operan en distintas escalas temporales. Algunos procesos oceánicos y geoquímicos requieren siglos o milenios.
+```
 ## Proxies climáticos
 
 ### De la señal conservada a una inferencia
 
-Las mediciones instrumentales abarcan una parte muy breve de la historia del clima. Las reconstrucciones de los últimos **800 000 años** muestran variaciones importantes que se produjeron sin una intervención humana significativa. Para estudiarlas se recurre a las huellas conservadas en documentos, árboles, sedimentos y hielo.
+Una burbuja atrapada en el hielo conserva una muestra de aire antiguo. Un anillo de árbol conserva la madera que pudo crecer en una temporada. De la primera se puede medir la composición de aquel aire. Para interpretar el segundo hay que averiguar qué condicionó el crecimiento del árbol. En un lugar seco, por ejemplo, el ancho del anillo puede dar una pista de cuánta agua tuvo disponible ese año.[^base-proxies]
 
-Cada archivo conserva propiedades relacionadas con las condiciones en que se formó. La anchura de un anillo puede responder al agua disponible durante el crecimiento; la composición del polen de un sedimento, a la vegetación de su entorno. Estas propiedades se utilizan como **proxies** o indicadores indirectos del clima. Su interpretación exige conocer el mecanismo de respuesta, contrastarlo con observaciones conocidas y establecer una cronología. Así se puede reconstruir qué cambió y cuándo ocurrió.[^base-proxies]
+Antes de reconstruir el clima a partir de una de estas señales, tenemos que poder fecharla y entender cómo responde a la variable que queremos recuperar. Cuando hay mediciones del período en que coinciden el archivo y el registro instrumental, podemos usarlas para comprobar y calibrar esa relación. Así, con señales de documentos, árboles, sedimentos y hielo, podemos extender el registro mucho más allá de los instrumentos, como en la [[#Evolución paleoclimática del CO₂|reconstrucción del CO₂ de los últimos 800 000 años]].[^base-proxies][^slides-proxies]
 
 > [!definicion] Proxy climático
 > Magnitud medida en un archivo natural o documental que permite inferir **indirectamente** una propiedad del clima pasado por una relación física, química, biológica o histórica justificable. Su alcance temporal, resolución, sensibilidad y datación limitan la inferencia[^base-proxies].
@@ -889,19 +1415,19 @@ tags:
 > Una relación física, química, biológica o histórica justificable y calibrada que la conecte con una variable del clima pasado.
 ```
 
-La erupción del **Tambora**, en Indonesia, ocurrió en abril de **1815**. Lava, ceniza, materiales piroclásticos y maremotos causaron víctimas en la región. A mayor escala, los aerosoles que alcanzaron la estratosfera alteraron temporalmente el balance radiativo.
+La erupción del **Tambora**, en Indonesia, ocurrió en abril de **1815**. Lava, ceniza, materiales piroclásticos y maremotos causaron víctimas en la región. A mayor escala, los [[Física/Grado/1º/Terra, Ambiente e Clima/wiki/Aerosoles volcánicos estratosféricos|aerosoles volcánicos estratosféricos]] alteraron temporalmente el balance radiativo. En [[Física/Grado/1º/Terra, Ambiente e Clima/04 Dinámica de la geosfera#Ejemplos de grandes erupciones|los casos de Tambora y Pinatubo]] se puede seguir ese efecto desde la erupción hasta la respuesta de la temperatura.
 
-El año **1816** se recuerda como el «año sin verano». El capítulo recoge nevadas en Nueva Inglaterra durante junio y agosto, un julio frío y migraciones hacia Ohio; también señala la falta de monzones en India. En Europa occidental, las bajas temperaturas provocaron malas cosechas y hambre. Para la Península Ibérica describe veranos alrededor de **2 °C** más fríos y húmedos, pérdidas agrícolas y enfermedades fuera de temporada. Los documentos que registran estas consecuencias permiten estudiar la extensión y la duración del episodio.[^base-proxies]
+El año **1816** se recuerda como el «año sin verano». Los testimonios de la época describen nevadas en Nueva Inglaterra durante junio y agosto, un julio frío y migraciones hacia Ohio; también hay indicios de un monzón débil en India. En Europa occidental, las bajas temperaturas provocaron malas cosechas y hambre. En la península ibérica, una reconstrucción sitúa el enfriamiento estival en torno a **2 °C**, con más humedad; se documentaron pérdidas agrícolas y enfermedades fuera de temporada. Los documentos que registran estas consecuencias permiten estudiar la extensión y la duración del episodio.[^base-proxies]
 
-Las diapositivas comparan la irradiancia solar y el índice de explosividad volcánica durante los últimos cuatro siglos. Al situar ambas series en una misma escala temporal, se pueden contrastar sus variaciones con las reconstrucciones climáticas y examinar la contribución de estos forzamientos.[^slides-proxies]
+La irradiancia solar y el índice de explosividad volcánica ofrecen dos series para comparar a lo largo de los últimos cuatro siglos. Al situar ambas series en una misma escala temporal, se pueden contrastar sus variaciones con las reconstrucciones climáticas y examinar la contribución de estos forzamientos.[^slides-proxies]
 
-![[Cap1_Teoria_18_09_2018.pdf#page=15]]
+![[assets/tac01-fig-1-09-proxies.png]]
 
 *Figura 1.9.* El eje horizontal logarítmico cubre aproximadamente $10^{-1}$–$10^6$ años. Los círculos indican resolución temporal; el alcance hacia el pasado es otra propiedad del archivo.
 
 El esquema sitúa los documentos históricos cerca de $10^{-1}$–$10^3$ años; los anillos, de $10^0$–$10^4$; los sedimentos terrestres, de $10^1$ a más de $10^5$; los marinos, de $10^3$–$10^6$; y los testigos de hielo, de $10^{-1}$–$10^5$. Son rangos aproximados de la figura, no límites universales de cada técnica[^base-proxies].
 
-Otro ejemplo incluido en las diapositivas es el estudio «Climate change facilitated the early colonization of the Azores Archipelago during medieval times», que relaciona cambios del clima regional con las condiciones para la colonización medieval de las Azores.[^slides-proxies]
+A escala regional, el estudio «Climate change facilitated the early colonization of the Azores Archipelago during medieval times» relaciona cambios del clima regional con las condiciones para la colonización medieval de las Azores.[^slides-proxies]
 
 ### Documentos históricos
 
@@ -926,7 +1452,7 @@ tags:
 > Crónicas, pinturas, fechas de fenología, cosechas, procesiones y diarios pueden documentar episodios o categorías locales; no miden directamente una variable climática continua en unidades instrumentales.
 ```
 
-![[Cap1_Teoria_18_09_2018.pdf#page=16]]
+![[assets/tac01-fig-1-10-tamesis.png]]
 
 *Figura 1.10.* La escena del Támesis helado registra condiciones locales durante un episodio; para reconstruir una serie climática más amplia habría que combinarla con otros documentos[^base-proxies].
 
@@ -992,11 +1518,11 @@ tags:
 > Fecha del anillo, mecanismo de respuesta, factor limitante local y calibración de la señal frente a temperatura observada.
 ```
 
-![[Cap1_Teoria_18_09_2018.pdf#page=17]]
+![[assets/tac01-fig-1-11-anillos.png]]
 
 *Figura 1.11.* En el corte de *Pseudotsuga menziesii*, A marca la médula, B la madera temprana y C la tardía. La sucesión permite identificar anillos anuales; para interpretar su anchura hace falta conocer la respuesta del árbol a su ambiente[^base-proxies].
 
-Las diapositivas presentan una aplicación de esta técnica a la reconstrucción de cambios de temperatura y precipitación en Europa durante unos **2500 años**.[^slides-proxies]
+La técnica se ha aplicado en Europa para reconstruir cambios de temperatura y precipitación durante unos **2500 años**.[^slides-proxies]
 
 ### Palinología y sedimentos terrestres
 
@@ -1004,7 +1530,7 @@ La temperatura y la precipitación, entre otros factores, condicionan dónde cre
 
 Se extraen testigos de sedimento de unos **5 cm** de diámetro y se tratan mediante disolución ácida para eliminar otros materiales y recuperar el polen resistente. Después se identifican los granos preservados en cada estrato y se cuentan sus abundancias relativas. La sucesión de tipos de polen permite reconstruir cambios de vegetación; las condiciones ambientales asociadas a esas plantas proporcionan la relación con el clima.
 
-Los estratos se fechan, por ejemplo, mediante métodos radiométricos. Al combinar la composición polínica con esta cronología se obtiene una reconstrucción de la evolución ambiental. La precisión de las temperaturas o precipitaciones inferidas depende de la calibración ecológica empleada.[^base-proxies]
+Los estratos se pueden fechar, por ejemplo, mediante [[#Radiocarbono y condiciones iniciales|radiocarbono]] en material orgánico apropiado. Al combinar la composición polínica con esta cronología se obtiene una reconstrucción de la evolución ambiental. La precisión de las temperaturas o precipitaciones inferidas depende de la calibración ecológica empleada.[^base-proxies]
 
 ```anki
 deck: Física::Terra, Ambiente e Clima::Sistema climático
@@ -1029,13 +1555,13 @@ La secuencia polínica permite reconstruir la distribución de la vegetación pa
 | Azul | *Achyrocline satureioides* | macela | Microfotografía en la p. 18. |
 | Negro | *Pinus* sp. | pino (*pinus*) | Microfotografía en la p. 18. |
 
-![[Cap1_Teoria_18_09_2018.pdf#page=18]]
+![[assets/tac01-tab-1-04-polen.png]]
 
 *Tabla 1.4 y fotografías originales.* Las filas asocian color del fósil, especie y nombre común con microfotografías de polen a **1000×**. Las formas permiten comparar granos; el color asignado a cada fósil es una clave de identificación, no una escala térmica[^base-proxies].
 
 ### Sedimentos marinos y detritos transportados por hielo
 
-El sedimento marino es material insoluble que termina depositado en el fondo oceánico. El capítulo distingue cinco procedencias: roca y suelo continentales llevados por viento, hielo o ríos; restos de organismos; actividad volcánica submarina; precipitados químicos; y material extraterrestre, como meteoritos.
+El sedimento marino es material insoluble que termina depositado en el fondo oceánico. Se distinguen cinco procedencias: roca y suelo continentales llevados por viento, hielo o ríos; restos de organismos; actividad volcánica submarina; precipitados químicos; y material extraterrestre, como meteoritos.
 
 Los depósitos cercanos a los continentes ocupan alrededor del **25 % del fondo**, pero reúnen cerca del **90 % del volumen** sedimentario estimado. Esta acumulación se debe al aporte continental: los cañones submarinos transportan materiales desde las plataformas y los taludes hacia zonas profundas.[^base-proxies]
 
@@ -1067,7 +1593,7 @@ tags:
 > Que material rocoso fue transportado por icebergs y depositado en el fondo; no constituye por sí solo una medición directa de temperatura.
 ```
 
-Los **eventos Heinrich** son episodios glaciales de grandes descargas de icebergs, principalmente desde el manto Laurentino de Norteamérica. Al fundirse en el Atlántico Norte, los icebergs depositaron detritos erosionados por el hielo. Estos sedimentos registran la ruta y el lugar de depósito; el agua fría y dulce pudo alterar la densidad superficial y la circulación oceánica.[^slides-proxies][^heinrich]
+Los [[Física/Grado/1º/Terra, Ambiente e Clima/03 Circulación atmosférica y oceánica#Eventos Heinrich y cambios abruptos|eventos Heinrich]] son episodios glaciales de grandes descargas de icebergs, principalmente desde el manto Laurentino de Norteamérica. Al fundirse en el Atlántico Norte, los icebergs depositaron detritos erosionados por el hielo. Estos sedimentos registran la ruta y el lugar de depósito; el agua fría y dulce pudo alterar la densidad superficial y la circulación oceánica.[^slides-proxies][^heinrich]
 
 
 ```anki
@@ -1083,9 +1609,9 @@ tags:
 > Una descarga masiva de icebergs, principalmente del manto Laurentino, deja detritos en el Atlántico Norte; el aporte de agua fría y dulce pudo modificar la densidad superficial y la circulación oceánica.
 ```
 
-El capítulo presenta dos posibles contextos para estas descargas. En uno, la pérdida de hielo durante veranos de alta insolación precede a una mayor extensión del hielo marino invernal. En el otro, crece el manto continental y el desprendimiento de icebergs reduce la salinidad superficial. Ambos esquemas proponen que el agua polar se extiende hacia el sur. Para distinguirlos hacen falta la secuencia de estratos y una cronología que permita ordenar los cambios[^base-proxies].
+Hay dos esquemas que ayudan a pensar qué pudo preceder a estas descargas. En uno, la pérdida de hielo durante veranos de alta insolación precede a una mayor extensión del hielo marino invernal. En el otro, crece el manto continental y el desprendimiento de icebergs reduce la salinidad superficial. Ambos esquemas proponen que el agua polar se extiende hacia el sur. Para distinguirlos hacen falta la secuencia de estratos y una cronología que permita ordenar los cambios[^base-proxies].
 
-![[Cap1_Teoria_18_09_2018.pdf#page=19]]
+![[assets/tac01-fig-1-12-ird.png]]
 
 *Figura 1.12.* El esquema sigue los IRD desde su erosión glaciar, transporte en iceberg y depósito lejos de la fuente hasta su conservación en el testigo oceánico[^base-proxies].
 
@@ -1216,7 +1742,7 @@ Esta forma produce la misma curva exponencial, pues $2^{-t/T_{1/2}}=e^{-\lambda 
 
 Como todos los núcleos del isótopo tienen la misma masa, la fracción de masa restante coincide con la fracción de núcleos que no han decaído[^base-radio].
 
-![[Cap1_Teoria_18_09_2018.pdf#page=20]]
+![[assets/tac01-fig-1-13-desintegracion.png]]
 
 *Figura 1.13.* El eje vertical indica cuántos núcleos padre quedan sin desintegrar; el horizontal, el tiempo. Tras $P$, $2P$, $3P$ y $4P$ semividas quedan, respectivamente, $N_0/2$, $N_0/4$, $N_0/8$ y $N_0/16$.
 
@@ -1249,7 +1775,9 @@ tags:
 > Si no había hijo radiogénico inicial relevante y, desde el cierre, cada padre perdido queda contabilizado en el hijo medido, sin entradas ni pérdidas isotópicas.
 ```
 
-La razón que se mide compara los hijos radiogénicos acumulados con los padres que quedan. Puesto que $N_0/N=1+N_R/N$, la ley exponencial se puede despejar para obtener
+Si medimos un hijo por cada dos padres restantes, tenemos $N_R/N=1/2$. Al contar también el padre que dio lugar a ese hijo, vemos que había tres en total, así que $N_0/N=3/2$. El **1** que aparece dentro del logaritmo representa la parte que aportan los padres que aún quedan, $N/N$.
+
+En general, dividimos $N_0=N+N_R$ por $N$ y obtenemos $N_0/N=1+N_R/N$. La ley de desintegración da también $N_0/N=e^{\lambda t}$. Igualamos las dos expresiones y tomamos logaritmos para despejar $t$
 
 $$
 t=\frac1\lambda\ln\left(1+\frac{N_R}{N}\right).\tag{1.11}
@@ -1424,14 +1952,14 @@ Un sistema isotópico **idealizado**, cerrado y sin hijo radiogénico inicial, c
 >
 > **Aplicación al radiocarbono.** En materia orgánica, el $^{14}\mathrm N$ producido por decaimiento no suele retenerse ni medirse como hijo radiogénico. Se utiliza la fracción de $^{14}\mathrm C$ remanente, aquí $N/N_0=1/4$, respecto de una referencia inicial apropiada. La edad radiocarbónica debe calibrarse para tener en cuenta las variaciones históricas del $^{14}\mathrm C$ atmosférico antes de asignar un intervalo de fechas de calendario.[^base-ejercicios][^intcal]
 
-La unidad siguiente, [[Física/Grado/1º/Terra, Ambiente e Clima/02 Balance radiativo y atmósfera|Balance radiativo y atmósfera]], desarrolla los flujos de energía que explican la respuesta térmica del sistema.
+El caso del Tambora reúne lo que vamos a usar en los siguientes temas. El [[Física/Grado/1º/Terra, Ambiente e Clima/04 Dinámica de la geosfera#Efecto radiativo de las grandes erupciones|vulcanismo]] explica cómo se formaron aerosoles en la estratosfera. La [[Física/Grado/1º/Terra, Ambiente e Clima/03 Circulación atmosférica y oceánica|circulación atmosférica]] ayuda a entender cómo se dispersaron y el [[Física/Grado/1º/Terra, Ambiente e Clima/02 Balance radiativo y atmósfera#El presupuesto energético de la Tierra|balance radiativo]] explica por qué pudo enfriarse la superficie. En este capítulo, las [[#Documentos históricos|crónicas y los registros de cosechas]] nos permiten buscar señales de ese enfriamiento.
 
 ## 📚 Fuentes
 
 ### Material base aportado
 
-- Ricardo Machado Trigo, *Terra, Ambiente e Clima*, capítulo 1, «Conceitos fundamentais», PDF del curso, 22 pp. Fuente para definiciones, tablas, figuras, datos históricos y ecuaciones (1.5)–(1.11). El archivo privado se conserva adjunto en esta carpeta.
-- Ricardo Machado Trigo, *Terra, Ambiente e Clima: Introdução à Ciência do Sistema Terrestre*, capítulo 1, presentación docente de 2025, 82 diapositivas. Fuente para ejemplos, registros observacionales y reconstrucciones mostrados en clase. Las cifras se atribuyen aquí a las diapositivas cuando no se abrió el estudio original.
+- Ricardo Machado Trigo, *Terra, Ambiente e Clima*, capítulo 1, «Conceitos fundamentais», [PDF del curso](Cap1_Teoria_18_09_2018.pdf), 22 pp. Fuente para definiciones, tablas, figuras, datos históricos y ecuaciones (1.5)–(1.11). El archivo privado se conserva adjunto en esta carpeta.
+- Ricardo Machado Trigo, *Terra, Ambiente e Clima: Introdução à Ciência do Sistema Terrestre*, capítulo 1, [presentación docente de 2025](../Cap1_Slides_16_09_2025.pptx), 82 diapositivas. Fuente para ejemplos, registros observacionales y reconstrucciones mostrados en clase. Las cifras se atribuyen aquí a las diapositivas cuando no se abrió el estudio original.
 
 [^base-sistema]: Ricardo Machado Trigo, *Terra, Ambiente e Clima*, capítulo 1, «Conceitos fundamentais», PDF del curso, pp. 1–3. Fuente base para la definición del sistema terrestre, sus componentes, intercambios, escalas e hipótesis sobre variabilidad interna y forzamientos.
 [^base-clima]: Ricardo Machado Trigo, *Terra, Ambiente e Clima*, capítulo 1, «Conceitos fundamentais», PDF del curso, pp. 3–14. Fuente base para clima y cambio climático, clasificación de Köppen y registros instrumentales que ilustran su evolución.
@@ -1446,7 +1974,16 @@ La unidad siguiente, [[Física/Grado/1º/Terra, Ambiente e Clima/02 Balance radi
 [^slides-proxies]: Ricardo Machado Trigo, misma presentación, slides 52–72. Fuente para archivos paleoclimáticos, ejemplos de reconstrucción, eventos Heinrich y testigos de hielo. Los estudios citados en las diapositivas no se presentan como consultados directamente.
 [^slides-radio]: Ricardo Machado Trigo, misma presentación, slides 73–82. Fuente para datación radiométrica, radiocarbono y el efecto de los ensayos nucleares atmosféricos.
 
+### Bibliografía audiovisual
+
+- **Ciclo estacional del CO₂.** Sigue en la animación la absorción y la liberación de carbono conforme avanzan las estaciones en el hemisferio norte. [NASA Scientific Visualization Studio · Seasonal Changes in Carbon Dioxide](https://www.youtube.com/watch?v=X2TOrKdJsqs).
+- **Nivel del mar.** Fíjate en las dos contribuciones al ascenso, la expansión del agua al calentarse y la entrada de agua procedente del hielo continental. [NASA/JPL · Rising Tides: Understanding Sea Level Rise](https://www.youtube.com/watch?v=cXzfOpZSmk8).
+- **Anillos de árboles.** Valerie Trouet explica cómo una secuencia de anillos se convierte en un registro al fecharla e interpretarla. [University of Arizona · Tree Story](https://www.youtube.com/watch?v=etVUy_tjUYw).
+
 ### Ampliación externa consultada
+
+[^milankovic]: NASA, «Milankovitch (Orbital) Cycles and Their Role in Earth's Climate» (2020). Excentricidad, oblicuidad, precesión y distribución estacional de la insolación. [Artículo](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/).
+[^noaa-400ppm]: NOAA, «2014 State of the Climate: Carbon Dioxide» (2015), para las medias diarias y mensuales; NOAA/NCEI, *State of Environmental Conditions in Hawaii and the U.S. Affiliated Pacific Islands* (2017), para la primera media anual superior a 400 ppm en Mauna Loa. [Serie hasta 2014](https://content-drupal.climate.gov/news-features/understanding-climate/2014-state-climate-carbon-dioxide). [Media anual de 2015](https://coralreefwatch.noaa.gov/satellite/publications/state_of_the_environment_2017_hawaii-usapi_noaa-nesdis-ncei_oct2017.pdf#page=13).
 
 - NOAA, «Carbon dioxide levels in atmosphere hit record high in May» (4 de junio de 2019), apartado «CO2 and the Keeling Curve». Fuente para el máximo estacional aproximado de mayo. [Fuente oficial](https://www.noaa.gov/news/carbon-dioxide-levels-in-atmosphere-hit-record-high-in-may).
 - Edwards et al., «Terrestrial evidence for ocean forcing of Heinrich events and subglacial hydrologic connectivity of the Laurentide Ice Sheet», *Science Advances* 8, eabp9329 (2022). DOI: 10.1126/sciadv.abp9329 · [PDF del artículo](https://gavinpiccione.github.io/files/Edwards_2022_SciAdv.pdf). Evidencia terrestre y marina sobre el predominio de la descarga del manto Laurentino en los eventos Heinrich.

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288">
+<title>La placa oceánica se curva bajo la placa superior; el arco se forma sobre la trayectoria descendente, detrás de la fosa.</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#405f76"/></marker></defs>
+<rect width="720" height="288" rx="14" fill="#fff"/>
+<rect x="49" y="62" width="230" height="71" fill="#e1f1f8" stroke="#7194a6" stroke-width="2"/>
+<polyline points="48,133 270,133 482,241 454,262 267,157 48,157 48,133" fill="#dfbea0" stroke="#846447" stroke-width="2"/>
+<polyline points="270,133 329,126 442,126 468,92 493,126 671,126 671,162 324,162 270,133" fill="#ead2a4" stroke="#8d6948" stroke-width="2"/>
+<text x="75" y="84" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Océano</text>
+<text x="238" y="107" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Fosa</text>
+<text x="499" y="79" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="15" fill="#193247">Arco volcánico</text>
+<text x="543" y="137" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="13" fill="#193247">Placa superior</text>
+<text x="130" y="192" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="14" fill="#193247">Placa oceánica descendente</text>
+<polyline points="293,152 411,212" fill="none" stroke="#745344" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="405,208 437,164" fill="none" stroke="#357190" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="450" y="183" dominant-baseline="hanging" font-family="Arial,sans-serif" font-size="13" fill="#193247">Agua hacia el manto</text>
+</svg>

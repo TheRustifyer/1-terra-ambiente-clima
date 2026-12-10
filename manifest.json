@@ -2,19 +2,19 @@
   "schema": 1,
   "recipe": "40e2166d1009f1064eff23b4b4e768b84b32a094f51d59d20ea9b4e533bb125e",
   "engine": "Argos Translate",
-  "sourceCommit": "c1aec0ca62d18c27370a71080cad539b30b85a1e",
+  "sourceCommit": "ccb2906160a5dfe51f1c8a00bd6678a15b1ac29c",
   "documents": [
     {
       "path": "01 Sistema climático y registro del clima/01 Ejercicios resueltos — Sistema climático y registro del clima.md",
-      "sourceHash": "11d1e46515e3db11c2e71354771a218e6035753f145dc80c29856b5d3fb9e55a"
+      "sourceHash": "0b2ea4017fd25d09f3234d5041bcc5e8a4b9cda07e38094771d4a59e362e94da"
     },
     {
       "path": "01 Sistema climático y registro del clima/01 Sistema climático y registro del clima — preparación.md",
-      "sourceHash": "784240b1b954fa3384b7e3c1c555377386ab39d562d8649c96ea645f5738a36b"
+      "sourceHash": "abd1d999511ba63e8a287c182cf2f2e53f4f62ad5c0c08bd0979950857fb64a4"
     },
     {
       "path": "01 Sistema climático y registro del clima/01 Sistema climático y registro del clima.md",
-      "sourceHash": "3d26691a9a8a39b748905c13eb91271e5a6184cbea84b06df62cc25f8d7ea253"
+      "sourceHash": "8abdc6c250e8d618b1308b86d08cf494c8ac5740d5927d8c31105cb5e777d04b"
     },
     {
       "path": "01 Sistema climático y registro del clima/Componentes del Sistema Climático.md",
@@ -26,23 +26,23 @@
     },
     {
       "path": "02 Balance radiativo y atmósfera — preparación.md",
-      "sourceHash": "b6aadaaf8eb4e62c35d721b1cbe5115ea2d3ce093abf014e68a887af6fe23927"
+      "sourceHash": "3ca121395de7b1d84a29026562e51f6e84b615064db56dc63ed71c450b5b06a3"
     },
     {
       "path": "02 Balance radiativo y atmósfera.md",
-      "sourceHash": "003b27837bb76cef33598b88e2603299fe1908d65a7d5a34a47866be146718aa"
+      "sourceHash": "77a7d8ad8379784411eac1e50713a96afa98f07e8290141264bf6b9bfcdc735a"
     },
     {
       "path": "02 Ejercicios resueltos — Balance radiativo y atmósfera.md",
-      "sourceHash": "b629bc483c156dd66f09e2bcbc60308a3f76940993c2f1ca7d9e58c0e1851c75"
+      "sourceHash": "737b371560b06ef89adb9340a9ee03b688e9264012ef4dce8266b414d68a2961"
     },
     {
       "path": "03 Circulación atmosférica y oceánica.md",
-      "sourceHash": "424c75670f18f1dcdcaed43c821b74a8d0a3b0fd114598d2ea82afaeedf87145"
+      "sourceHash": "f2272e025b6bd9ea26a5f2241a5d97356c701a5b119fd51ac3c88df3adc3c5e0"
     },
     {
       "path": "04 Dinámica de la geosfera.md",
-      "sourceHash": "e9d74f9ab4f4901e9d23634e95fa523664a833824501bab58b7473bb55b121a7"
+      "sourceHash": "5bb2c4cdf4d33cb31fc5cbdfcb8d1a3ad26b51e179b551e0be18d4a6f82921ba"
     },
     {
       "path": "04 Ejercicios resueltos — Dinámica de la geosfera.md",
@@ -50,7 +50,7 @@
     },
     {
       "path": "Preparación del examen — Terra, Ambiente e Clima.md",
-      "sourceHash": "74a42bd62075a6120aac75f456929715fbc3c72a917c09f9401c84961c01be3e"
+      "sourceHash": "7ac2ea8d13046b8b9dea7c7b64034c0f36ce89381848f683109dc23b297bbdbb"
     },
     {
       "path": "index.md",
@@ -62,70 +62,70 @@
     },
     {
       "path": "wiki/Aerosoles volcánicos estratosféricos.md",
-      "sourceHash": "fed3628a41e3c238cefb572cadab36b57f99cab5a0805c9e7480d7e1168752cf"
+      "sourceHash": "09cb08d7f90f32ffe6a5edc6bb98a649abe8d142aff077e427e18d18dfe2fc9d"
     },
     {
       "path": "wiki/Ajuste isostático.md",
-      "sourceHash": "7ed9ea23d3720d9b40474f578bf4cd97004b755b25531abda15891d39b04f753"
+      "sourceHash": "41315ed9916b6102420809ca4b0d32b3698f6815f45b79577c10a64b37d25a60"
     },
     {
       "path": "wiki/Astenosfera.md",
-      "sourceHash": "81b9a5208c2da8e7e8f1d72138b65bb71e7d6edd4edb4a15a76433b577869350"
+      "sourceHash": "08657e98fa66443b9db71818b7ed1635b9a36c16bbcac927de0d9b6dd4d2ff8b"
     },
     {
       "path": "wiki/Deriva continental.md",
-      "sourceHash": "d263fd1ce610b4d78285ec697762593e09790da824a02d289510365930f89e3e"
+      "sourceHash": "2ab079e94dc8470e4a651683239a2917a7dc5ee0e0d974cba1dd43a6c8dd77ec"
     },
     {
       "path": "wiki/Expansión del fondo oceánico.md",
-      "sourceHash": "2fd4de67fa27019aef3801a0408918206ed55db7d8c8117863548458673c79cc"
+      "sourceHash": "21a159dd24c5c16ebcb3b8ac7c79a01a361d2619fc62629414d1b35cff6aab52"
     },
     {
       "path": "wiki/Isostasia.md",
-      "sourceHash": "3bf08bedef839c6e6b62b941545370318cc93fb9baab6bbc4d88077c469620be"
+      "sourceHash": "3ab908069ce4c46beea1e75c9b636eb0f75a3fe645f70047a3b80f3cda7fea07"
     },
     {
       "path": "wiki/Litosfera.md",
-      "sourceHash": "823bb2c41ce8518a76f1253e07f4e652376e9bd102963857c5bfae35e6150af0"
+      "sourceHash": "e9927e361593b2432a54ccc6c460c3f396a95059817683103cec82c7b0096ddc"
     },
     {
       "path": "wiki/Meteorización química de silicatos.md",
-      "sourceHash": "2f0cbdfb7da5ed5db8c1d05f75ec91c83f4e7fdf0117d944de6bcb37e40fa284"
+      "sourceHash": "643b70e47d9df01714c36e2dc4fc1138b150c0324d20d36201daf2ec0abde4be"
     },
     {
       "path": "wiki/Meteorización.md",
-      "sourceHash": "ba1ef154a344f2fee5322814c6fca3e3f0d98207c5db7071b543d468a381fd6f"
+      "sourceHash": "5258c03969892ef018bed9dfd41dae681bcc06a4ec10c39e1eb17bb996087f01"
     },
     {
       "path": "wiki/Modelo de Airy.md",
-      "sourceHash": "ce4f9f3d2b9048eccc1b73ed84100cc588418183b5415534024d0af6cca37fba"
+      "sourceHash": "a5ba0fad9bacbda06a26db931c306cff40ae19e20917df078345570b33854e2e"
     },
     {
       "path": "wiki/Modelo de Pratt.md",
-      "sourceHash": "f1eed5d83810057813971de0aad2547088d11a534ead701a41ebe998c15ae91f"
+      "sourceHash": "f288e746e7e9c9fc299817c8c6677d6df6445263fa3567b9359b46f68bdf6325"
     },
     {
       "path": "wiki/Subducción.md",
-      "sourceHash": "46b70432d83c29d88241a4cef8a4e3dc0f1debef7467354b09cbe37193dfd6cf"
+      "sourceHash": "464d79ddc040339e7f1dc6f6271e569e92e4f17c3521a02505aef83f4cd6b25d"
     },
     {
       "path": "wiki/Tectónica de placas.md",
-      "sourceHash": "5adab323a2db11456f05129271db6a1f42ac702ddf9a1f198d1a52ad1e0f1a47"
+      "sourceHash": "ff01b99211bc9cae9152e12b6543f6a704d4f1c0ed6eb76c39d52096d97b85c0"
     },
     {
       "path": "wiki/Vulcanismo.md",
-      "sourceHash": "6d0a9f0ec078f2d0f5394d76c95a67c61d1b84349342c7f1aecd5e9832cc9a44"
+      "sourceHash": "6b589726aa56c9c1481d6619ef8165181293a7c067b7f65e081f958dacc4f099"
     }
   ],
   "stats": {
     "en": {
-      "translated": 2886,
-      "reused": 2197,
+      "translated": 0,
+      "reused": 5083,
       "total": 5083
     },
     "pt": {
-      "translated": 2886,
-      "reused": 2197,
+      "translated": 0,
+      "reused": 5083,
       "total": 5083
     }
   }

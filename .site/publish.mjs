@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 import { spawn } from "node:child_process";
 import { setDefaultResultOrder } from "node:dns";
 import { root, cache, source as stage, editions, engine, output, publicBase } from "./paths.mjs";
+import { renderAnki } from "./anki.mjs";
 
 setDefaultResultOrder("ipv4first");
 const nodeOptions = process.env.NODE_OPTIONS || "";
@@ -101,14 +102,8 @@ async function prepare() {
   const missing = [];
   function render(entry) {
     const tick = String.fromCharCode(96);
-    const unsupported = new RegExp("^[ \\t]*(" + tick + "{3,}|~{3,})(?:dataviewjs|dataview|anki)\\b[^\\n]*\\n[\\s\\S]*?^[ \\t]*\\1[ \\t]*$", "gm");
-    const anki = new RegExp("^[ \t]*" + tick + "{3}anki[^\\n]*\\n[\\s\\S]*?^[ \t]*" + tick + "{3}[ \t]*$", "gm");
-    let text = entry.text.replace(anki, block => {
-      const body = block.slice(block.indexOf("\n") + 1, block.lastIndexOf(tick.repeat(3)));
-      const separator = body.indexOf("\n---\n");
-      if (separator < 0) throw new Error("Unsupported Anki block in " + entry.source);
-      return body.slice(separator + 5).replace(/^===\s*$/m, "").replace(/^> \[!important\] Respuesta/m, "> [!success]- Respuesta").trim();
-    }).replace(unsupported, "");
+    const unsupported = new RegExp("^[ \\t]*(" + tick + "{3,}|~{3,})(?:dataviewjs|dataview)\\b[^\\n]*\\n[\\s\\S]*?^[ \\t]*\\1[ \\t]*$", "gm");
+    let text = renderAnki(entry.text, entry.source).replace(unsupported, "");
     text = text.replace(/(!?)\[\[([^\]\n]+)\]\]/g, (_, embed, raw) => {
       const split = raw.indexOf("|");
       const target = split >= 0 ? raw.slice(0, split) : raw;

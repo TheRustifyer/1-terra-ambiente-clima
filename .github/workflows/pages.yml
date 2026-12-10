@@ -59,6 +59,8 @@ jobs:
           restore-keys: ${{ runner.os }}-argos-models-v1-
       - name: Install publication tools
         run: npm ci --ignore-scripts
+      - name: Check Anki publication regressions
+        run: npm test
       - name: Prepare original notes outside the checkout
         run: npm run site:prepare
       - name: Restore durable translation memory
@@ -122,6 +124,8 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 24
+      - name: Install publication tools
+        run: npm ci --ignore-scripts
       - name: Download prepared editions
         uses: actions/download-artifact@v4
         with:

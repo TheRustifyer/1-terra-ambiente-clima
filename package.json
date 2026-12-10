@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "test": "node --test .site/anki.test.mjs",
     "preview": "node .site/publish.mjs --serve",
     "build": "node .site/publish.mjs",
     "site:prepare": "node .site/publish.mjs --prepare",
